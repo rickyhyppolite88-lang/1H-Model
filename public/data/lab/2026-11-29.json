@@ -531,7 +531,7 @@
     ]
   },
   "startedAt": "2026-11-05T16:08:14.757Z",
-  "updatedAt": "2026-11-30T00:35:05.997Z",
+  "updatedAt": "2026-11-30T01:59:14.226Z",
   "forecasts": [
     {
       "id": "2026-27_shooting-paper-v6_401920776_v1",
@@ -165005,6 +165005,74 @@
         "city": "Idaho Falls",
         "state": "ID"
       }
+    },
+    {
+      "id": "2026-27:401925898_result1",
+      "season": "2026-27",
+      "gameId": "401925898",
+      "observedAt": "2026-11-30T01:59:08.801Z",
+      "sourceCapturedAt": "2026-11-30T01:58:57.720438Z",
+      "startsAt": "2026-11-30T00:30:00Z",
+      "awayPoints": 24,
+      "homePoints": 31,
+      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard?dates=20261129&groups=50&limit=1000",
+      "participants": {
+        "away": {
+          "espnId": "2450",
+          "modelId": "norfolk-state-spartans",
+          "name": "Norfolk State Spartans"
+        },
+        "home": {
+          "espnId": "264",
+          "modelId": "washington-huskies",
+          "name": "Washington Huskies"
+        }
+      },
+      "context": {
+        "neutralSite": false,
+        "conferenceGame": false,
+        "matchupType": "nonconference_regular",
+        "eventLabel": null,
+        "venueId": "782",
+        "venueKey": "id:782",
+        "venueName": "Alaska Airlines Arena",
+        "city": "Seattle",
+        "state": "WA"
+      }
+    },
+    {
+      "id": "2026-27:401911348_result1",
+      "season": "2026-27",
+      "gameId": "401911348",
+      "observedAt": "2026-11-30T01:59:08.801Z",
+      "sourceCapturedAt": "2026-11-30T01:58:57.720438Z",
+      "startsAt": "2026-11-30T01:00:00Z",
+      "awayPoints": 29,
+      "homePoints": 47,
+      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard?dates=20261129&groups=50&limit=1000",
+      "participants": {
+        "away": {
+          "espnId": "2916",
+          "modelId": "incarnate-word-cardinals",
+          "name": "Incarnate Word Cardinals"
+        },
+        "home": {
+          "espnId": "2253",
+          "modelId": "grand-canyon-lopes",
+          "name": "Grand Canyon Lopes"
+        }
+      },
+      "context": {
+        "neutralSite": false,
+        "conferenceGame": false,
+        "matchupType": "nonconference_regular",
+        "eventLabel": null,
+        "venueId": "4534",
+        "venueKey": "id:4534",
+        "venueName": "Global Credit Union Arena",
+        "city": "Phoenix",
+        "state": "AZ"
+      }
     }
   ],
   "halves": [
@@ -166791,6 +166859,82 @@
           "threeAttempted": 7,
           "turnovers": 5,
           "offensiveRebounds": 2
+        }
+      ]
+    },
+    {
+      "id": "401911348_85415f17ca62fd7ea3b4b37c03d8fe0c7c15fc8d9c6f2e460f82dfe78ae6112b",
+      "gameId": "401911348",
+      "season": "2026-27",
+      "startsAt": "2026-11-30T01:00:00Z",
+      "observedAt": "2026-11-30T01:59:00.357559Z",
+      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401911348",
+      "sourceSha256": "029de5bc48bc6da7e4a524ec25a0c303a9455fa9a9e8ad9b9bf421f9fd08e4ae",
+      "bothD1": true,
+      "teams": [
+        {
+          "espnId": "2253",
+          "points": 47,
+          "fouls": 7,
+          "bonusMinutes": 9.083333333333334,
+          "fga": 32,
+          "fta": 9,
+          "freeThrowsMade": 8,
+          "threeMade": 5,
+          "threeAttempted": 14,
+          "turnovers": 6,
+          "offensiveRebounds": 5
+        },
+        {
+          "espnId": "2916",
+          "points": 29,
+          "fouls": 11,
+          "bonusMinutes": 3.6,
+          "fga": 25,
+          "fta": 6,
+          "freeThrowsMade": 5,
+          "threeMade": 2,
+          "threeAttempted": 8,
+          "turnovers": 7,
+          "offensiveRebounds": 1
+        }
+      ]
+    },
+    {
+      "id": "401925898_8c814cf0c9c20221b4827b4a735799bb985c262fcab8c6bc0e78736b34f76c8c",
+      "gameId": "401925898",
+      "season": "2026-27",
+      "startsAt": "2026-11-30T00:30:00Z",
+      "observedAt": "2026-11-30T01:59:00.357559Z",
+      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401925898",
+      "sourceSha256": "50967fff90bc046d0177e07828bb93eb3e16037042e913b4f78f01c88a4da5af",
+      "bothD1": true,
+      "teams": [
+        {
+          "espnId": "2450",
+          "points": 24,
+          "fouls": 13,
+          "bonusMinutes": 0,
+          "fga": 32,
+          "fta": 4,
+          "freeThrowsMade": 3,
+          "threeMade": 3,
+          "threeAttempted": 15,
+          "turnovers": 6,
+          "offensiveRebounds": 7
+        },
+        {
+          "espnId": "264",
+          "points": 31,
+          "fouls": 5,
+          "bonusMinutes": 7.466666666666667,
+          "fga": 22,
+          "fta": 16,
+          "freeThrowsMade": 11,
+          "threeMade": 2,
+          "threeAttempted": 10,
+          "turnovers": 5,
+          "offensiveRebounds": 0
         }
       ]
     }
