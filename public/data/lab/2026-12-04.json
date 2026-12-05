@@ -531,7 +531,7 @@
     ]
   },
   "startedAt": "2026-11-05T16:08:14.757Z",
-  "updatedAt": "2026-12-05T01:58:35.219Z",
+  "updatedAt": "2026-12-05T10:12:25.482Z",
   "forecasts": [
     {
       "id": "2026-27_shooting-paper-v6_401926079_v1",
@@ -15189,6 +15189,74 @@
         "city": "Chicago",
         "state": "IL"
       }
+    },
+    {
+      "id": "2026-27:401925899_result1",
+      "season": "2026-27",
+      "gameId": "401925899",
+      "observedAt": "2026-12-05T10:12:19.131Z",
+      "sourceCapturedAt": "2026-12-05T10:11:57.836681Z",
+      "startsAt": "2026-12-05T01:30:00Z",
+      "awayPoints": 25,
+      "homePoints": 37,
+      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard?dates=20261204&groups=50&limit=1000",
+      "participants": {
+        "away": {
+          "espnId": "50",
+          "modelId": "florida-am-rattlers",
+          "name": "Florida A&M Rattlers"
+        },
+        "home": {
+          "espnId": "2450",
+          "modelId": "norfolk-state-spartans",
+          "name": "Norfolk State Spartans"
+        }
+      },
+      "context": {
+        "neutralSite": true,
+        "conferenceGame": false,
+        "matchupType": "nonconference_regular",
+        "eventLabel": "Chris Paul HBCU Classic",
+        "venueId": "5946",
+        "venueKey": "id:5946",
+        "venueName": "CareFirst Arena",
+        "city": "Washington",
+        "state": "DC"
+      }
+    },
+    {
+      "id": "2026-27:401917557_result1",
+      "season": "2026-27",
+      "gameId": "401917557",
+      "observedAt": "2026-12-05T10:12:19.131Z",
+      "sourceCapturedAt": "2026-12-05T10:11:57.836681Z",
+      "startsAt": "2026-12-05T03:00:00Z",
+      "awayPoints": 35,
+      "homePoints": 26,
+      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard?dates=20261204&groups=50&limit=1000",
+      "participants": {
+        "away": {
+          "espnId": "62",
+          "modelId": "hawaii-rainbow-warriors",
+          "name": "Hawai'i Rainbow Warriors"
+        },
+        "home": {
+          "espnId": "2351",
+          "modelId": "loyola-marymount-lions",
+          "name": "Loyola Marymount Lions"
+        }
+      },
+      "context": {
+        "neutralSite": false,
+        "conferenceGame": false,
+        "matchupType": "nonconference_regular",
+        "eventLabel": null,
+        "venueId": "2173",
+        "venueKey": "id:2173",
+        "venueName": "Gersten Pavilion",
+        "city": "Los Angeles",
+        "state": "CA"
+      }
     }
   ],
   "halves": [
@@ -15911,6 +15979,82 @@
           "threeAttempted": 14,
           "turnovers": 6,
           "offensiveRebounds": 7
+        }
+      ]
+    },
+    {
+      "id": "401917557_821a199c13bdfe01b67d006d2e1e4f26887a34c73f6dba7bd893aaddd26c403d",
+      "gameId": "401917557",
+      "season": "2026-27",
+      "startsAt": "2026-12-05T03:00:00Z",
+      "observedAt": "2026-12-05T10:12:04.125782Z",
+      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401917557",
+      "sourceSha256": "c003283ef4f6636050e9e33b080c154a6a8a926b0629e56b392e853fca9ccf7e",
+      "bothD1": true,
+      "teams": [
+        {
+          "espnId": "2351",
+          "points": 26,
+          "fouls": 7,
+          "bonusMinutes": 1.15,
+          "fga": 27,
+          "fta": 6,
+          "freeThrowsMade": 6,
+          "threeMade": 2,
+          "threeAttempted": 8,
+          "turnovers": 5,
+          "offensiveRebounds": 2
+        },
+        {
+          "espnId": "62",
+          "points": 35,
+          "fouls": 7,
+          "bonusMinutes": 0.7833333333333333,
+          "fga": 29,
+          "fta": 6,
+          "freeThrowsMade": 4,
+          "threeMade": 3,
+          "threeAttempted": 11,
+          "turnovers": 2,
+          "offensiveRebounds": 2
+        }
+      ]
+    },
+    {
+      "id": "401925899_e98eb94abe3f2c07ecba2f6897eebe437c5f2e9b679d28d8ebe48b9946cf58bf",
+      "gameId": "401925899",
+      "season": "2026-27",
+      "startsAt": "2026-12-05T01:30:00Z",
+      "observedAt": "2026-12-05T10:12:04.125782Z",
+      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401925899",
+      "sourceSha256": "43ce789ad0abc4de5ad51fdf03a9a4d267da75b08809b37a9baeab99c3e28624",
+      "bothD1": true,
+      "teams": [
+        {
+          "espnId": "2450",
+          "points": 37,
+          "fouls": 8,
+          "bonusMinutes": 11.6,
+          "fga": 33,
+          "fta": 10,
+          "freeThrowsMade": 9,
+          "threeMade": 2,
+          "threeAttempted": 12,
+          "turnovers": 6,
+          "offensiveRebounds": 4
+        },
+        {
+          "espnId": "50",
+          "points": 25,
+          "fouls": 10,
+          "bonusMinutes": 1.7,
+          "fga": 32,
+          "fta": 6,
+          "freeThrowsMade": 3,
+          "threeMade": 2,
+          "threeAttempted": 10,
+          "turnovers": 11,
+          "offensiveRebounds": 6
         }
       ]
     }
