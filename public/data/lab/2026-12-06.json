@@ -531,7 +531,7 @@
     ]
   },
   "startedAt": "2026-11-05T16:08:14.757Z",
-  "updatedAt": "2026-12-06T17:01:12.715Z",
+  "updatedAt": "2026-12-06T19:24:59.043Z",
   "forecasts": [
     {
       "id": "2026-27_shooting-paper-v6_401906776_v1",
@@ -15873,8 +15873,4143 @@
           "name": "California Golden Bears"
         }
       }
+    },
+    {
+      "id": "2026-27_shooting-paper-v6_401902284_v3",
+      "season": "2026-27",
+      "methodId": "shooting-paper-v6",
+      "gameId": "401902284",
+      "gameDate": "2026-12-06",
+      "startsAt": "2026-12-06T20:00:00Z",
+      "recordedAt": "2026-12-06T19:24:59.043Z",
+      "version": 3,
+      "revision": "a0fe0a55d67d6cf9e0e61b63f9e8bf9eb452a8fd",
+      "awayTeam": "Butler Bulldogs",
+      "homeTeam": "North Carolina Tar Heels",
+      "sportsbook": "draftkings",
+      "line": 74.5,
+      "overPrice": -110,
+      "underPrice": -120,
+      "total": 77.11435672239219,
+      "baselineTotal": 77.42371054801094,
+      "simpleTotal": 77.63319675316562,
+      "paceTotal": 76.33609667623206,
+      "side": "OVER",
+      "signalStrength": 33,
+      "status": "paper_test",
+      "reason": "Isolated component test: 1u paper on the latest usable pre-tip forecast. Saved confidence is a model score, not a win probability. No numerical weights are promoted to Actual.",
+      "bonusMinutes": null,
+      "bonusBaselineMinutes": null,
+      "inputs": {
+        "modelPolicy": "isolated-half-features-v1",
+        "selectionPolicy": "component-paper-v1",
+        "modelPath": "data/lab-feature-models/48ef5a8b550780f393cf8653075b4ebdfee35a2142fbed8078c078a183dc2bbb.json",
+        "baselineFeatureCapturedAt": "2026-12-06T08:07:21.573Z",
+        "statsRetrievedAt": "2026-12-06T08:07:06.904119Z",
+        "entryQuoteCapturedAt": "2026-12-06T19:24:37.755206Z",
+        "quoteCapturedAt": "2026-12-06T19:24:37.755206Z",
+        "marketCheckedAt": "2026-12-06T19:24:37.755206Z",
+        "sourceBoard": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-06",
+        "historyAsOf": "2026-12-06T08:07:31.408Z",
+        "opponentPriorHalves": 4,
+        "shootingPriorAttempts": 50,
+        "scoringWeight": 0.6,
+        "pointCap": 3,
+        "interpretation": "Regress observed three-point conversion toward the earlier league rate while retaining attempt volume; pace/efficiency branch unchanged."
+      },
+      "feature": {
+        "policy": "isolated-half-features-v1",
+        "selectionPolicy": "component-paper-v1",
+        "modelPath": "data/lab-feature-models/48ef5a8b550780f393cf8653075b4ebdfee35a2142fbed8078c078a183dc2bbb.json",
+        "fittedAt": "2026-12-06T08:07:31.408Z",
+        "trainingGames": 1533,
+        "expectedPossessions": 36.21797632957292,
+        "unboundedAdjustment": -0.3093538256187548,
+        "adjustment": -0.3093538256187548,
+        "paperUnits": 1,
+        "away": {
+          "espnId": "2086",
+          "games": 9,
+          "currentWeight": 0.5294117647058824,
+          "deltaRate": -0.017494806793440468,
+          "weightedPoints": -0.20126959358885313
+        },
+        "home": {
+          "espnId": "153",
+          "games": 8,
+          "currentWeight": 0.5,
+          "deltaRate": -0.009947567753497784,
+          "weightedPoints": -0.1080842320299017
+        }
+      },
+      "participants": {
+        "away": {
+          "espnId": "2086",
+          "modelId": "butler-bulldogs",
+          "name": "Butler Bulldogs"
+        },
+        "home": {
+          "espnId": "153",
+          "modelId": "north-carolina-tar-heels",
+          "name": "North Carolina Tar Heels"
+        }
+      }
+    },
+    {
+      "id": "2026-27_market-paper-v3_401902284_v3",
+      "season": "2026-27",
+      "methodId": "market-paper-v3",
+      "gameId": "401902284",
+      "gameDate": "2026-12-06",
+      "startsAt": "2026-12-06T20:00:00Z",
+      "recordedAt": "2026-12-06T19:24:59.043Z",
+      "version": 3,
+      "revision": "a0fe0a55d67d6cf9e0e61b63f9e8bf9eb452a8fd",
+      "awayTeam": "Butler Bulldogs",
+      "homeTeam": "North Carolina Tar Heels",
+      "sportsbook": "draftkings",
+      "line": 74.5,
+      "overPrice": -110,
+      "underPrice": -120,
+      "total": 77.42371054801094,
+      "baselineTotal": 77.42371054801094,
+      "simpleTotal": 78.14878646253021,
+      "paceTotal": 76.33609667623206,
+      "side": "OVER",
+      "signalStrength": 51.5,
+      "status": "paper_test",
+      "reason": "1u paper trial on every usable pregame forecast; latest usable pre-tip snapshot counts once. No estimated-return or final-15-minute selection gate. Research only, not a qualified bet.",
+      "bonusMinutes": null,
+      "bonusBaselineMinutes": null,
+      "inputs": {
+        "quoteCapturedAt": "2026-12-06T19:24:37.755206Z",
+        "entryQuoteCapturedAt": "2026-12-06T19:24:37.755206Z",
+        "modelPolicy": "market-offset-ridge20-v1",
+        "paperPolicy": "lab-flat-paper-v1",
+        "sourceBoard": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-06",
+        "minimumExpectedReturn": null,
+        "selectionPolicy": "all-usable-paper-v1",
+        "refereeAttribution": "Crew and games-worked associations; individual caller unavailable."
+      },
+      "research": {
+        "selectionPolicy": "all-usable-paper-v1",
+        "modelPath": "data/lab-research-models/c51bb56e8e78dbddddac46cf6d5ee7f1f2be25295d58f9ca15599bb07ddc32b2.json",
+        "fittedAt": "2026-12-06T08:07:31.408Z",
+        "trainingGames": 1208,
+        "probability": 0.5154322956494061,
+        "marketProbability": 0.48987854251012153,
+        "expectedReturn": -0.01599289012386118,
+        "paperUnits": 1,
+        "crewAssignmentId": null,
+        "crewObservedAt": null,
+        "crew": [],
+        "refereePointsEquivalent": null,
+        "refereeBaselineProbability": 0.5154322956494061
+      },
+      "participants": {
+        "away": {
+          "espnId": "2086",
+          "modelId": "butler-bulldogs",
+          "name": "Butler Bulldogs"
+        },
+        "home": {
+          "espnId": "153",
+          "modelId": "north-carolina-tar-heels",
+          "name": "North Carolina Tar Heels"
+        }
+      }
+    },
+    {
+      "id": "2026-27_referee-paper-v4_401902284_v3",
+      "season": "2026-27",
+      "methodId": "referee-paper-v4",
+      "gameId": "401902284",
+      "gameDate": "2026-12-06",
+      "startsAt": "2026-12-06T20:00:00Z",
+      "recordedAt": "2026-12-06T19:24:59.043Z",
+      "version": 3,
+      "revision": "a0fe0a55d67d6cf9e0e61b63f9e8bf9eb452a8fd",
+      "awayTeam": "Butler Bulldogs",
+      "homeTeam": "North Carolina Tar Heels",
+      "sportsbook": "draftkings",
+      "line": 74.5,
+      "overPrice": -110,
+      "underPrice": -120,
+      "total": 77.42371054801094,
+      "baselineTotal": 77.42371054801094,
+      "simpleTotal": 78.14878646253021,
+      "paceTotal": 76.33609667623206,
+      "side": "OVER",
+      "signalStrength": 53.4,
+      "status": "paper_test",
+      "reason": "1u paper trial on every usable pregame forecast; latest usable pre-tip snapshot counts once. No estimated-return or final-15-minute selection gate. Research only, not a qualified bet.",
+      "bonusMinutes": null,
+      "bonusBaselineMinutes": null,
+      "inputs": {
+        "quoteCapturedAt": "2026-12-06T19:24:37.755206Z",
+        "entryQuoteCapturedAt": "2026-12-06T19:24:37.755206Z",
+        "modelPolicy": "market-offset-ridge20-v1",
+        "paperPolicy": "lab-flat-paper-v1",
+        "sourceBoard": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-06",
+        "minimumExpectedReturn": null,
+        "selectionPolicy": "all-usable-paper-v1",
+        "refereeAttribution": "Crew and games-worked associations; individual caller unavailable."
+      },
+      "research": {
+        "selectionPolicy": "all-usable-paper-v1",
+        "modelPath": "data/lab-research-models/c51bb56e8e78dbddddac46cf6d5ee7f1f2be25295d58f9ca15599bb07ddc32b2.json",
+        "fittedAt": "2026-12-06T08:07:31.408Z",
+        "trainingGames": 1208,
+        "probability": 0.5342857426338977,
+        "marketProbability": 0.48987854251012153,
+        "expectedReturn": 0.02000005411925926,
+        "paperUnits": 1,
+        "crewAssignmentId": "crew:1a037edd92ab8a17b4b8e82c5accdb35b92fb06045157814748776117901c069",
+        "crewObservedAt": "2026-12-06T19:24:43.868065Z",
+        "crew": [
+          {
+            "id": "name:bert smith",
+            "name": "Bert Smith",
+            "pricedGames": 20,
+            "pointsAssociation": 1.4630259623992843
+          },
+          {
+            "id": "name:brian oconnell",
+            "name": "Brian  O'Connell",
+            "pricedGames": 19,
+            "pointsAssociation": -0.7232054725340308
+          },
+          {
+            "id": "name:tony chiazza",
+            "name": "Tony Chiazza",
+            "pricedGames": 22,
+            "pointsAssociation": 0.7374557701325835
+          }
+        ],
+        "refereePointsEquivalent": 0.49242541999927897,
+        "refereeBaselineProbability": 0.5154322956494061
+      },
+      "participants": {
+        "away": {
+          "espnId": "2086",
+          "modelId": "butler-bulldogs",
+          "name": "Butler Bulldogs"
+        },
+        "home": {
+          "espnId": "153",
+          "modelId": "north-carolina-tar-heels",
+          "name": "North Carolina Tar Heels"
+        }
+      }
+    },
+    {
+      "id": "2026-27_shooting-paper-v6_401928860_v3",
+      "season": "2026-27",
+      "methodId": "shooting-paper-v6",
+      "gameId": "401928860",
+      "gameDate": "2026-12-06",
+      "startsAt": "2026-12-06T20:00:00Z",
+      "recordedAt": "2026-12-06T19:24:59.043Z",
+      "version": 3,
+      "revision": "a0fe0a55d67d6cf9e0e61b63f9e8bf9eb452a8fd",
+      "awayTeam": "Calumet St. Joseph Crimson Wave",
+      "homeTeam": "UIC Flames",
+      "sportsbook": "draftkings",
+      "line": null,
+      "overPrice": null,
+      "underPrice": null,
+      "total": null,
+      "baselineTotal": null,
+      "simpleTotal": null,
+      "paceTotal": null,
+      "side": null,
+      "signalStrength": null,
+      "status": "data_gap",
+      "reason": "A frozen pregame core projection is required.",
+      "bonusMinutes": null,
+      "bonusBaselineMinutes": null,
+      "inputs": {
+        "modelPolicy": "isolated-half-features-v1",
+        "selectionPolicy": "component-paper-v1",
+        "modelPath": "data/lab-feature-models/48ef5a8b550780f393cf8653075b4ebdfee35a2142fbed8078c078a183dc2bbb.json",
+        "baselineFeatureCapturedAt": null,
+        "statsRetrievedAt": null,
+        "entryQuoteCapturedAt": null,
+        "quoteCapturedAt": null,
+        "marketCheckedAt": "2026-12-06T19:24:37.755206Z",
+        "sourceBoard": null,
+        "historyAsOf": "2026-12-06T08:07:31.408Z",
+        "opponentPriorHalves": 4,
+        "shootingPriorAttempts": 50,
+        "scoringWeight": 0.6,
+        "pointCap": 3,
+        "interpretation": "Regress observed three-point conversion toward the earlier league rate while retaining attempt volume; pace/efficiency branch unchanged."
+      },
+      "participants": {
+        "away": {
+          "espnId": "502",
+          "modelId": null,
+          "name": "Calumet St. Joseph Crimson Wave"
+        },
+        "home": {
+          "espnId": "82",
+          "modelId": "illinois-chicago-flames",
+          "name": "UIC Flames"
+        }
+      }
+    },
+    {
+      "id": "2026-27_shooting-paper-v6_401929382_v3",
+      "season": "2026-27",
+      "methodId": "shooting-paper-v6",
+      "gameId": "401929382",
+      "gameDate": "2026-12-06",
+      "startsAt": "2026-12-06T20:00:00Z",
+      "recordedAt": "2026-12-06T19:24:59.043Z",
+      "version": 3,
+      "revision": "a0fe0a55d67d6cf9e0e61b63f9e8bf9eb452a8fd",
+      "awayTeam": "Little Rock Trojans",
+      "homeTeam": "Arkansas State Red Wolves",
+      "sportsbook": "draftkings",
+      "line": 80.5,
+      "overPrice": -120,
+      "underPrice": -110,
+      "total": 76.30308664970437,
+      "baselineTotal": 76.35638811312941,
+      "simpleTotal": 73.63633031232364,
+      "paceTotal": 80.30322115577546,
+      "side": "UNDER",
+      "signalStrength": 52,
+      "status": "paper_test",
+      "reason": "Isolated component test: 1u paper on the latest usable pre-tip forecast. Saved confidence is a model score, not a win probability. No numerical weights are promoted to Actual.",
+      "bonusMinutes": null,
+      "bonusBaselineMinutes": null,
+      "inputs": {
+        "modelPolicy": "isolated-half-features-v1",
+        "selectionPolicy": "component-paper-v1",
+        "modelPath": "data/lab-feature-models/48ef5a8b550780f393cf8653075b4ebdfee35a2142fbed8078c078a183dc2bbb.json",
+        "baselineFeatureCapturedAt": "2026-12-06T08:07:21.573Z",
+        "statsRetrievedAt": "2026-12-06T08:07:06.904119Z",
+        "entryQuoteCapturedAt": "2026-12-06T19:24:37.755206Z",
+        "quoteCapturedAt": "2026-12-06T19:24:37.755206Z",
+        "marketCheckedAt": "2026-12-06T19:24:37.755206Z",
+        "sourceBoard": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-06",
+        "historyAsOf": "2026-12-06T08:07:31.408Z",
+        "opponentPriorHalves": 4,
+        "shootingPriorAttempts": 50,
+        "scoringWeight": 0.6,
+        "pointCap": 3,
+        "interpretation": "Regress observed three-point conversion toward the earlier league rate while retaining attempt volume; pace/efficiency branch unchanged."
+      },
+      "feature": {
+        "policy": "isolated-half-features-v1",
+        "selectionPolicy": "component-paper-v1",
+        "modelPath": "data/lab-feature-models/48ef5a8b550780f393cf8653075b4ebdfee35a2142fbed8078c078a183dc2bbb.json",
+        "fittedAt": "2026-12-06T08:07:31.408Z",
+        "trainingGames": 1533,
+        "expectedPossessions": 37.54102739726028,
+        "unboundedAdjustment": -0.05330146342504507,
+        "adjustment": -0.05330146342504507,
+        "paperUnits": 1,
+        "away": {
+          "espnId": "2031",
+          "games": 6,
+          "currentWeight": 0.5294117647058824,
+          "deltaRate": -0.003379950822561438,
+          "weightedPoints": -0.04030522721931325
+        },
+        "home": {
+          "espnId": "2032",
+          "games": 9,
+          "currentWeight": 0.5555555555555556,
+          "deltaRate": -0.0010385626425354793,
+          "weightedPoints": -0.01299623620573182
+        }
+      },
+      "participants": {
+        "away": {
+          "espnId": "2031",
+          "modelId": "little-rock-trojans",
+          "name": "Little Rock Trojans"
+        },
+        "home": {
+          "espnId": "2032",
+          "modelId": "arkansas-st-red-wolves",
+          "name": "Arkansas State Red Wolves"
+        }
+      }
+    },
+    {
+      "id": "2026-27_market-paper-v3_401929382_v3",
+      "season": "2026-27",
+      "methodId": "market-paper-v3",
+      "gameId": "401929382",
+      "gameDate": "2026-12-06",
+      "startsAt": "2026-12-06T20:00:00Z",
+      "recordedAt": "2026-12-06T19:24:59.043Z",
+      "version": 3,
+      "revision": "a0fe0a55d67d6cf9e0e61b63f9e8bf9eb452a8fd",
+      "awayTeam": "Little Rock Trojans",
+      "homeTeam": "Arkansas State Red Wolves",
+      "sportsbook": "draftkings",
+      "line": 80.5,
+      "overPrice": -120,
+      "underPrice": -110,
+      "total": 76.35638811312941,
+      "baselineTotal": 76.35638811312941,
+      "simpleTotal": 73.72516608469871,
+      "paceTotal": 80.30322115577546,
+      "side": "UNDER",
+      "signalStrength": 44.9,
+      "status": "paper_test",
+      "reason": "1u paper trial on every usable pregame forecast; latest usable pre-tip snapshot counts once. No estimated-return or final-15-minute selection gate. Research only, not a qualified bet.",
+      "bonusMinutes": null,
+      "bonusBaselineMinutes": null,
+      "inputs": {
+        "quoteCapturedAt": "2026-12-06T19:24:37.755206Z",
+        "entryQuoteCapturedAt": "2026-12-06T19:24:37.755206Z",
+        "modelPolicy": "market-offset-ridge20-v1",
+        "paperPolicy": "lab-flat-paper-v1",
+        "sourceBoard": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-06",
+        "minimumExpectedReturn": null,
+        "selectionPolicy": "all-usable-paper-v1",
+        "refereeAttribution": "Crew and games-worked associations; individual caller unavailable."
+      },
+      "research": {
+        "selectionPolicy": "all-usable-paper-v1",
+        "modelPath": "data/lab-research-models/c51bb56e8e78dbddddac46cf6d5ee7f1f2be25295d58f9ca15599bb07ddc32b2.json",
+        "fittedAt": "2026-12-06T08:07:31.408Z",
+        "trainingGames": 1208,
+        "probability": 0.44942200476839655,
+        "marketProbability": 0.5101214574898786,
+        "expectedReturn": -0.14201253635124295,
+        "paperUnits": 1,
+        "crewAssignmentId": null,
+        "crewObservedAt": null,
+        "crew": [],
+        "refereePointsEquivalent": null,
+        "refereeBaselineProbability": 0.44942200476839655
+      },
+      "participants": {
+        "away": {
+          "espnId": "2031",
+          "modelId": "little-rock-trojans",
+          "name": "Little Rock Trojans"
+        },
+        "home": {
+          "espnId": "2032",
+          "modelId": "arkansas-st-red-wolves",
+          "name": "Arkansas State Red Wolves"
+        }
+      }
+    },
+    {
+      "id": "2026-27_referee-paper-v4_401929382_v3",
+      "season": "2026-27",
+      "methodId": "referee-paper-v4",
+      "gameId": "401929382",
+      "gameDate": "2026-12-06",
+      "startsAt": "2026-12-06T20:00:00Z",
+      "recordedAt": "2026-12-06T19:24:59.043Z",
+      "version": 3,
+      "revision": "a0fe0a55d67d6cf9e0e61b63f9e8bf9eb452a8fd",
+      "awayTeam": "Little Rock Trojans",
+      "homeTeam": "Arkansas State Red Wolves",
+      "sportsbook": "draftkings",
+      "line": 80.5,
+      "overPrice": -120,
+      "underPrice": -110,
+      "total": 76.35638811312941,
+      "baselineTotal": 76.35638811312941,
+      "simpleTotal": 73.72516608469871,
+      "paceTotal": 80.30322115577546,
+      "side": "UNDER",
+      "signalStrength": 46.4,
+      "status": "paper_test",
+      "reason": "1u paper trial on every usable pregame forecast; latest usable pre-tip snapshot counts once. No estimated-return or final-15-minute selection gate. Research only, not a qualified bet.",
+      "bonusMinutes": null,
+      "bonusBaselineMinutes": null,
+      "inputs": {
+        "quoteCapturedAt": "2026-12-06T19:24:37.755206Z",
+        "entryQuoteCapturedAt": "2026-12-06T19:24:37.755206Z",
+        "modelPolicy": "market-offset-ridge20-v1",
+        "paperPolicy": "lab-flat-paper-v1",
+        "sourceBoard": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-06",
+        "minimumExpectedReturn": null,
+        "selectionPolicy": "all-usable-paper-v1",
+        "refereeAttribution": "Crew and games-worked associations; individual caller unavailable."
+      },
+      "research": {
+        "selectionPolicy": "all-usable-paper-v1",
+        "modelPath": "data/lab-research-models/c51bb56e8e78dbddddac46cf6d5ee7f1f2be25295d58f9ca15599bb07ddc32b2.json",
+        "fittedAt": "2026-12-06T08:07:31.408Z",
+        "trainingGames": 1208,
+        "probability": 0.46420447857280234,
+        "marketProbability": 0.5101214574898786,
+        "expectedReturn": -0.11379144999737739,
+        "paperUnits": 1,
+        "crewAssignmentId": "crew:c65cae2b231160d4ce496d32ab138587b743b2ba08a277ab0336f1d0dd356ea7",
+        "crewObservedAt": "2026-12-06T19:24:43.923794Z",
+        "crew": [
+          {
+            "id": "name:anthony jordan",
+            "name": "Anthony Jordan",
+            "pricedGames": 12,
+            "pointsAssociation": 0.178519471799463
+          },
+          {
+            "id": "name:jeb hartness",
+            "name": "Jeb Hartness",
+            "pricedGames": 19,
+            "pointsAssociation": -0.33859008791864637
+          },
+          {
+            "id": "name:nick meyer",
+            "name": "Nick Meyer",
+            "pricedGames": 4,
+            "pointsAssociation": -1.0039913458669052
+          }
+        ],
+        "refereePointsEquivalent": -0.38802065399536284,
+        "refereeBaselineProbability": 0.44942200476839655
+      },
+      "participants": {
+        "away": {
+          "espnId": "2031",
+          "modelId": "little-rock-trojans",
+          "name": "Little Rock Trojans"
+        },
+        "home": {
+          "espnId": "2032",
+          "modelId": "arkansas-st-red-wolves",
+          "name": "Arkansas State Red Wolves"
+        }
+      }
+    },
+    {
+      "id": "2026-27_shooting-paper-v6_401911315_v3",
+      "season": "2026-27",
+      "methodId": "shooting-paper-v6",
+      "gameId": "401911315",
+      "gameDate": "2026-12-06",
+      "startsAt": "2026-12-06T20:30:00Z",
+      "recordedAt": "2026-12-06T19:24:59.043Z",
+      "version": 3,
+      "revision": "a0fe0a55d67d6cf9e0e61b63f9e8bf9eb452a8fd",
+      "awayTeam": "Brown Bears",
+      "homeTeam": "Central Connecticut Blue Devils",
+      "sportsbook": "draftkings",
+      "line": 61.5,
+      "overPrice": -120,
+      "underPrice": -110,
+      "total": 66.87572375272451,
+      "baselineTotal": 66.61667830370939,
+      "simpleTotal": 64.66714883599302,
+      "paceTotal": 70.18858612782176,
+      "side": "OVER",
+      "signalStrength": 67,
+      "status": "paper_test",
+      "reason": "Isolated component test: 1u paper on the latest usable pre-tip forecast. Saved confidence is a model score, not a win probability. No numerical weights are promoted to Actual.",
+      "bonusMinutes": null,
+      "bonusBaselineMinutes": null,
+      "inputs": {
+        "modelPolicy": "isolated-half-features-v1",
+        "selectionPolicy": "component-paper-v1",
+        "modelPath": "data/lab-feature-models/48ef5a8b550780f393cf8653075b4ebdfee35a2142fbed8078c078a183dc2bbb.json",
+        "baselineFeatureCapturedAt": "2026-12-06T08:07:21.573Z",
+        "statsRetrievedAt": "2026-12-06T08:07:06.904119Z",
+        "entryQuoteCapturedAt": "2026-12-06T19:24:37.755206Z",
+        "quoteCapturedAt": "2026-12-06T19:24:37.755206Z",
+        "marketCheckedAt": "2026-12-06T19:24:37.755206Z",
+        "sourceBoard": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-06",
+        "historyAsOf": "2026-12-06T08:07:31.408Z",
+        "opponentPriorHalves": 4,
+        "shootingPriorAttempts": 50,
+        "scoringWeight": 0.6,
+        "pointCap": 3,
+        "interpretation": "Regress observed three-point conversion toward the earlier league rate while retaining attempt volume; pace/efficiency branch unchanged."
+      },
+      "feature": {
+        "policy": "isolated-half-features-v1",
+        "selectionPolicy": "component-paper-v1",
+        "modelPath": "data/lab-feature-models/48ef5a8b550780f393cf8653075b4ebdfee35a2142fbed8078c078a183dc2bbb.json",
+        "fittedAt": "2026-12-06T08:07:31.408Z",
+        "trainingGames": 1533,
+        "expectedPossessions": 34.25294673226176,
+        "unboundedAdjustment": 0.2590454490151257,
+        "adjustment": 0.2590454490151257,
+        "paperUnits": 1,
+        "away": {
+          "espnId": "225",
+          "games": 10,
+          "currentWeight": 0.5789473684210527,
+          "deltaRate": -0.0037392448109889636,
+          "weightedPoints": -0.04449100063031378
+        },
+        "home": {
+          "espnId": "2115",
+          "games": 7,
+          "currentWeight": 0.5294117647058824,
+          "deltaRate": 0.027897678973900535,
+          "weightedPoints": 0.3035364496454395
+        }
+      },
+      "participants": {
+        "away": {
+          "espnId": "225",
+          "modelId": "brown-bears",
+          "name": "Brown Bears"
+        },
+        "home": {
+          "espnId": "2115",
+          "modelId": "central-conn-st-blue-devils",
+          "name": "Central Connecticut Blue Devils"
+        }
+      }
+    },
+    {
+      "id": "2026-27_market-paper-v3_401911315_v3",
+      "season": "2026-27",
+      "methodId": "market-paper-v3",
+      "gameId": "401911315",
+      "gameDate": "2026-12-06",
+      "startsAt": "2026-12-06T20:30:00Z",
+      "recordedAt": "2026-12-06T19:24:59.043Z",
+      "version": 3,
+      "revision": "a0fe0a55d67d6cf9e0e61b63f9e8bf9eb452a8fd",
+      "awayTeam": "Brown Bears",
+      "homeTeam": "Central Connecticut Blue Devils",
+      "sportsbook": "draftkings",
+      "line": 61.5,
+      "overPrice": -120,
+      "underPrice": -110,
+      "total": 66.61667830370939,
+      "baselineTotal": 66.61667830370939,
+      "simpleTotal": 64.2354064209678,
+      "paceTotal": 70.18858612782176,
+      "side": "OVER",
+      "signalStrength": 52.1,
+      "status": "paper_test",
+      "reason": "1u paper trial on every usable pregame forecast; latest usable pre-tip snapshot counts once. No estimated-return or final-15-minute selection gate. Research only, not a qualified bet.",
+      "bonusMinutes": null,
+      "bonusBaselineMinutes": null,
+      "inputs": {
+        "quoteCapturedAt": "2026-12-06T19:24:37.755206Z",
+        "entryQuoteCapturedAt": "2026-12-06T19:24:37.755206Z",
+        "modelPolicy": "market-offset-ridge20-v1",
+        "paperPolicy": "lab-flat-paper-v1",
+        "sourceBoard": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-06",
+        "minimumExpectedReturn": null,
+        "selectionPolicy": "all-usable-paper-v1",
+        "refereeAttribution": "Crew and games-worked associations; individual caller unavailable."
+      },
+      "research": {
+        "selectionPolicy": "all-usable-paper-v1",
+        "modelPath": "data/lab-research-models/c51bb56e8e78dbddddac46cf6d5ee7f1f2be25295d58f9ca15599bb07ddc32b2.json",
+        "fittedAt": "2026-12-06T08:07:31.408Z",
+        "trainingGames": 1208,
+        "probability": 0.5211659199273203,
+        "marketProbability": 0.5101214574898786,
+        "expectedReturn": -0.04452914679991277,
+        "paperUnits": 1,
+        "crewAssignmentId": null,
+        "crewObservedAt": null,
+        "crew": [],
+        "refereePointsEquivalent": null,
+        "refereeBaselineProbability": 0.5211659199273203
+      },
+      "participants": {
+        "away": {
+          "espnId": "225",
+          "modelId": "brown-bears",
+          "name": "Brown Bears"
+        },
+        "home": {
+          "espnId": "2115",
+          "modelId": "central-conn-st-blue-devils",
+          "name": "Central Connecticut Blue Devils"
+        }
+      }
+    },
+    {
+      "id": "2026-27_referee-paper-v4_401911315_v3",
+      "season": "2026-27",
+      "methodId": "referee-paper-v4",
+      "gameId": "401911315",
+      "gameDate": "2026-12-06",
+      "startsAt": "2026-12-06T20:30:00Z",
+      "recordedAt": "2026-12-06T19:24:59.043Z",
+      "version": 3,
+      "revision": "a0fe0a55d67d6cf9e0e61b63f9e8bf9eb452a8fd",
+      "awayTeam": "Brown Bears",
+      "homeTeam": "Central Connecticut Blue Devils",
+      "sportsbook": "draftkings",
+      "line": 61.5,
+      "overPrice": -120,
+      "underPrice": -110,
+      "total": 66.61667830370939,
+      "baselineTotal": 66.61667830370939,
+      "simpleTotal": 64.2354064209678,
+      "paceTotal": 70.18858612782176,
+      "side": "OVER",
+      "signalStrength": null,
+      "status": "data_gap",
+      "reason": "The referee crew has not been verified before tipoff in the latest successful source check.",
+      "bonusMinutes": null,
+      "bonusBaselineMinutes": null,
+      "inputs": {
+        "quoteCapturedAt": "2026-12-06T19:24:37.755206Z",
+        "entryQuoteCapturedAt": "2026-12-06T19:24:37.755206Z",
+        "modelPolicy": "market-offset-ridge20-v1",
+        "paperPolicy": "lab-flat-paper-v1",
+        "sourceBoard": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-06",
+        "minimumExpectedReturn": null,
+        "selectionPolicy": "all-usable-paper-v1",
+        "refereeAttribution": "Crew and games-worked associations; individual caller unavailable."
+      },
+      "research": {
+        "selectionPolicy": "all-usable-paper-v1",
+        "modelPath": "data/lab-research-models/c51bb56e8e78dbddddac46cf6d5ee7f1f2be25295d58f9ca15599bb07ddc32b2.json",
+        "fittedAt": "2026-12-06T08:07:31.408Z",
+        "trainingGames": 1208,
+        "probability": null,
+        "marketProbability": 0.5101214574898786,
+        "expectedReturn": null,
+        "paperUnits": 0,
+        "crewAssignmentId": null,
+        "crewObservedAt": null,
+        "crew": [],
+        "refereePointsEquivalent": null,
+        "refereeBaselineProbability": 0.5211659199273203
+      },
+      "participants": {
+        "away": {
+          "espnId": "225",
+          "modelId": "brown-bears",
+          "name": "Brown Bears"
+        },
+        "home": {
+          "espnId": "2115",
+          "modelId": "central-conn-st-blue-devils",
+          "name": "Central Connecticut Blue Devils"
+        }
+      }
+    },
+    {
+      "id": "2026-27_shooting-paper-v6_401917561_v3",
+      "season": "2026-27",
+      "methodId": "shooting-paper-v6",
+      "gameId": "401917561",
+      "gameDate": "2026-12-06",
+      "startsAt": "2026-12-06T21:00:00Z",
+      "recordedAt": "2026-12-06T19:24:59.043Z",
+      "version": 3,
+      "revision": "a0fe0a55d67d6cf9e0e61b63f9e8bf9eb452a8fd",
+      "awayTeam": "Pacific Tigers",
+      "homeTeam": "Stanford Cardinal",
+      "sportsbook": "draftkings",
+      "line": 62.5,
+      "overPrice": -115,
+      "underPrice": -115,
+      "total": 70.67981749328473,
+      "baselineTotal": 70.66569257310715,
+      "simpleTotal": 70.3097028730509,
+      "paceTotal": 71.2349894236355,
+      "side": "OVER",
+      "signalStrength": null,
+      "status": "watch_only",
+      "reason": "An 8+ point model/line gap needs review; it is not automatically a stronger signal.",
+      "bonusMinutes": null,
+      "bonusBaselineMinutes": null,
+      "inputs": {
+        "modelPolicy": "isolated-half-features-v1",
+        "selectionPolicy": "component-paper-v1",
+        "modelPath": "data/lab-feature-models/48ef5a8b550780f393cf8653075b4ebdfee35a2142fbed8078c078a183dc2bbb.json",
+        "baselineFeatureCapturedAt": "2026-12-06T08:07:21.573Z",
+        "statsRetrievedAt": "2026-12-06T08:07:06.904119Z",
+        "entryQuoteCapturedAt": "2026-12-06T19:24:37.755206Z",
+        "quoteCapturedAt": "2026-12-06T19:24:37.755206Z",
+        "marketCheckedAt": "2026-12-06T19:24:37.755206Z",
+        "sourceBoard": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-06",
+        "historyAsOf": "2026-12-06T08:07:31.408Z",
+        "opponentPriorHalves": 4,
+        "shootingPriorAttempts": 50,
+        "scoringWeight": 0.6,
+        "pointCap": 3,
+        "interpretation": "Regress observed three-point conversion toward the earlier league rate while retaining attempt volume; pace/efficiency branch unchanged."
+      },
+      "feature": {
+        "policy": "isolated-half-features-v1",
+        "selectionPolicy": "component-paper-v1",
+        "modelPath": "data/lab-feature-models/48ef5a8b550780f393cf8653075b4ebdfee35a2142fbed8078c078a183dc2bbb.json",
+        "fittedAt": "2026-12-06T08:07:31.408Z",
+        "trainingGames": 1533,
+        "expectedPossessions": 34.43193455098935,
+        "unboundedAdjustment": 0.01412492017757963,
+        "adjustment": 0.01412492017757963,
+        "paperUnits": 0,
+        "away": {
+          "espnId": "279",
+          "games": 8,
+          "currentWeight": 0.5555555555555556,
+          "deltaRate": -0.018420119114498392,
+          "weightedPoints": -0.21141344525727881
+        },
+        "home": {
+          "espnId": "24",
+          "games": 10,
+          "currentWeight": 0.5555555555555556,
+          "deltaRate": 0.019650801069646374,
+          "weightedPoints": 0.22553836543485845
+        }
+      },
+      "participants": {
+        "away": {
+          "espnId": "279",
+          "modelId": "pacific-tigers",
+          "name": "Pacific Tigers"
+        },
+        "home": {
+          "espnId": "24",
+          "modelId": "stanford-cardinal",
+          "name": "Stanford Cardinal"
+        }
+      }
+    },
+    {
+      "id": "2026-27_market-paper-v3_401917561_v3",
+      "season": "2026-27",
+      "methodId": "market-paper-v3",
+      "gameId": "401917561",
+      "gameDate": "2026-12-06",
+      "startsAt": "2026-12-06T21:00:00Z",
+      "recordedAt": "2026-12-06T19:24:59.043Z",
+      "version": 3,
+      "revision": "a0fe0a55d67d6cf9e0e61b63f9e8bf9eb452a8fd",
+      "awayTeam": "Pacific Tigers",
+      "homeTeam": "Stanford Cardinal",
+      "sportsbook": "draftkings",
+      "line": 62.5,
+      "overPrice": -115,
+      "underPrice": -115,
+      "total": 70.66569257310715,
+      "baselineTotal": 70.66569257310715,
+      "simpleTotal": 70.2861613394216,
+      "paceTotal": 71.2349894236355,
+      "side": "OVER",
+      "signalStrength": 53.6,
+      "status": "paper_test",
+      "reason": "1u paper trial on every usable pregame forecast; latest usable pre-tip snapshot counts once. No estimated-return or final-15-minute selection gate. Research only, not a qualified bet.",
+      "bonusMinutes": null,
+      "bonusBaselineMinutes": null,
+      "inputs": {
+        "quoteCapturedAt": "2026-12-06T19:24:37.755206Z",
+        "entryQuoteCapturedAt": "2026-12-06T19:24:37.755206Z",
+        "modelPolicy": "market-offset-ridge20-v1",
+        "paperPolicy": "lab-flat-paper-v1",
+        "sourceBoard": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-06",
+        "minimumExpectedReturn": null,
+        "selectionPolicy": "all-usable-paper-v1",
+        "refereeAttribution": "Crew and games-worked associations; individual caller unavailable."
+      },
+      "research": {
+        "selectionPolicy": "all-usable-paper-v1",
+        "modelPath": "data/lab-research-models/c51bb56e8e78dbddddac46cf6d5ee7f1f2be25295d58f9ca15599bb07ddc32b2.json",
+        "fittedAt": "2026-12-06T08:07:31.408Z",
+        "trainingGames": 1208,
+        "probability": 0.5362644964843707,
+        "marketProbability": 0.5,
+        "expectedReturn": 0.0025814499490408593,
+        "paperUnits": 1,
+        "crewAssignmentId": null,
+        "crewObservedAt": null,
+        "crew": [],
+        "refereePointsEquivalent": null,
+        "refereeBaselineProbability": 0.5362644964843707
+      },
+      "participants": {
+        "away": {
+          "espnId": "279",
+          "modelId": "pacific-tigers",
+          "name": "Pacific Tigers"
+        },
+        "home": {
+          "espnId": "24",
+          "modelId": "stanford-cardinal",
+          "name": "Stanford Cardinal"
+        }
+      }
+    },
+    {
+      "id": "2026-27_referee-paper-v4_401917561_v3",
+      "season": "2026-27",
+      "methodId": "referee-paper-v4",
+      "gameId": "401917561",
+      "gameDate": "2026-12-06",
+      "startsAt": "2026-12-06T21:00:00Z",
+      "recordedAt": "2026-12-06T19:24:59.043Z",
+      "version": 3,
+      "revision": "a0fe0a55d67d6cf9e0e61b63f9e8bf9eb452a8fd",
+      "awayTeam": "Pacific Tigers",
+      "homeTeam": "Stanford Cardinal",
+      "sportsbook": "draftkings",
+      "line": 62.5,
+      "overPrice": -115,
+      "underPrice": -115,
+      "total": 70.66569257310715,
+      "baselineTotal": 70.66569257310715,
+      "simpleTotal": 70.2861613394216,
+      "paceTotal": 71.2349894236355,
+      "side": "OVER",
+      "signalStrength": null,
+      "status": "data_gap",
+      "reason": "The referee crew has not been verified before tipoff in the latest successful source check.",
+      "bonusMinutes": null,
+      "bonusBaselineMinutes": null,
+      "inputs": {
+        "quoteCapturedAt": "2026-12-06T19:24:37.755206Z",
+        "entryQuoteCapturedAt": "2026-12-06T19:24:37.755206Z",
+        "modelPolicy": "market-offset-ridge20-v1",
+        "paperPolicy": "lab-flat-paper-v1",
+        "sourceBoard": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-06",
+        "minimumExpectedReturn": null,
+        "selectionPolicy": "all-usable-paper-v1",
+        "refereeAttribution": "Crew and games-worked associations; individual caller unavailable."
+      },
+      "research": {
+        "selectionPolicy": "all-usable-paper-v1",
+        "modelPath": "data/lab-research-models/c51bb56e8e78dbddddac46cf6d5ee7f1f2be25295d58f9ca15599bb07ddc32b2.json",
+        "fittedAt": "2026-12-06T08:07:31.408Z",
+        "trainingGames": 1208,
+        "probability": null,
+        "marketProbability": 0.5,
+        "expectedReturn": null,
+        "paperUnits": 0,
+        "crewAssignmentId": null,
+        "crewObservedAt": null,
+        "crew": [],
+        "refereePointsEquivalent": null,
+        "refereeBaselineProbability": 0.5362644964843707
+      },
+      "participants": {
+        "away": {
+          "espnId": "279",
+          "modelId": "pacific-tigers",
+          "name": "Pacific Tigers"
+        },
+        "home": {
+          "espnId": "24",
+          "modelId": "stanford-cardinal",
+          "name": "Stanford Cardinal"
+        }
+      }
+    },
+    {
+      "id": "2026-27_shooting-paper-v6_401920311_v3",
+      "season": "2026-27",
+      "methodId": "shooting-paper-v6",
+      "gameId": "401920311",
+      "gameDate": "2026-12-06",
+      "startsAt": "2026-12-06T21:00:00Z",
+      "recordedAt": "2026-12-06T19:24:59.043Z",
+      "version": 3,
+      "revision": "a0fe0a55d67d6cf9e0e61b63f9e8bf9eb452a8fd",
+      "awayTeam": "Murray State Racers",
+      "homeTeam": "Georgia Tech Yellow Jackets",
+      "sportsbook": "draftkings",
+      "line": 80.5,
+      "overPrice": -105,
+      "underPrice": -125,
+      "total": 77.1236995770758,
+      "baselineTotal": 76.96111408423998,
+      "simpleTotal": 76.23749959254532,
+      "paceTotal": 78.4529995538715,
+      "side": "UNDER",
+      "signalStrength": 42,
+      "status": "paper_test",
+      "reason": "Isolated component test: 1u paper on the latest usable pre-tip forecast. Saved confidence is a model score, not a win probability. No numerical weights are promoted to Actual.",
+      "bonusMinutes": null,
+      "bonusBaselineMinutes": null,
+      "inputs": {
+        "modelPolicy": "isolated-half-features-v1",
+        "selectionPolicy": "component-paper-v1",
+        "modelPath": "data/lab-feature-models/48ef5a8b550780f393cf8653075b4ebdfee35a2142fbed8078c078a183dc2bbb.json",
+        "baselineFeatureCapturedAt": "2026-12-06T08:07:21.573Z",
+        "statsRetrievedAt": "2026-12-06T08:07:06.904119Z",
+        "entryQuoteCapturedAt": "2026-12-06T19:24:37.755206Z",
+        "quoteCapturedAt": "2026-12-06T19:24:37.755206Z",
+        "marketCheckedAt": "2026-12-06T19:24:37.755206Z",
+        "sourceBoard": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-06",
+        "historyAsOf": "2026-12-06T08:07:31.408Z",
+        "opponentPriorHalves": 4,
+        "shootingPriorAttempts": 50,
+        "scoringWeight": 0.6,
+        "pointCap": 3,
+        "interpretation": "Regress observed three-point conversion toward the earlier league rate while retaining attempt volume; pace/efficiency branch unchanged."
+      },
+      "feature": {
+        "policy": "isolated-half-features-v1",
+        "selectionPolicy": "component-paper-v1",
+        "modelPath": "data/lab-feature-models/48ef5a8b550780f393cf8653075b4ebdfee35a2142fbed8078c078a183dc2bbb.json",
+        "fittedAt": "2026-12-06T08:07:31.408Z",
+        "trainingGames": 1533,
+        "expectedPossessions": 37.857342465753426,
+        "unboundedAdjustment": 0.16258549283580984,
+        "adjustment": 0.16258549283580984,
+        "paperUnits": 1,
+        "away": {
+          "espnId": "93",
+          "games": 9,
+          "currentWeight": 0.5294117647058824,
+          "deltaRate": -0.002514813350690661,
+          "weightedPoints": -0.030241318316149655
+        },
+        "home": {
+          "espnId": "59",
+          "games": 9,
+          "currentWeight": 0.5294117647058824,
+          "deltaRate": 0.0160351289578898,
+          "weightedPoints": 0.1928268111519595
+        }
+      },
+      "participants": {
+        "away": {
+          "espnId": "93",
+          "modelId": "murray-st-racers",
+          "name": "Murray State Racers"
+        },
+        "home": {
+          "espnId": "59",
+          "modelId": "georgia-tech-yellow-jackets",
+          "name": "Georgia Tech Yellow Jackets"
+        }
+      }
+    },
+    {
+      "id": "2026-27_market-paper-v3_401920311_v3",
+      "season": "2026-27",
+      "methodId": "market-paper-v3",
+      "gameId": "401920311",
+      "gameDate": "2026-12-06",
+      "startsAt": "2026-12-06T21:00:00Z",
+      "recordedAt": "2026-12-06T19:24:59.043Z",
+      "version": 3,
+      "revision": "a0fe0a55d67d6cf9e0e61b63f9e8bf9eb452a8fd",
+      "awayTeam": "Murray State Racers",
+      "homeTeam": "Georgia Tech Yellow Jackets",
+      "sportsbook": "draftkings",
+      "line": 80.5,
+      "overPrice": -105,
+      "underPrice": -125,
+      "total": 76.96111408423998,
+      "baselineTotal": 76.96111408423998,
+      "simpleTotal": 75.9665237711523,
+      "paceTotal": 78.4529995538715,
+      "side": "UNDER",
+      "signalStrength": 52.9,
+      "status": "paper_test",
+      "reason": "1u paper trial on every usable pregame forecast; latest usable pre-tip snapshot counts once. No estimated-return or final-15-minute selection gate. Research only, not a qualified bet.",
+      "bonusMinutes": null,
+      "bonusBaselineMinutes": null,
+      "inputs": {
+        "quoteCapturedAt": "2026-12-06T19:24:37.755206Z",
+        "entryQuoteCapturedAt": "2026-12-06T19:24:37.755206Z",
+        "modelPolicy": "market-offset-ridge20-v1",
+        "paperPolicy": "lab-flat-paper-v1",
+        "sourceBoard": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-06",
+        "minimumExpectedReturn": null,
+        "selectionPolicy": "all-usable-paper-v1",
+        "refereeAttribution": "Crew and games-worked associations; individual caller unavailable."
+      },
+      "research": {
+        "selectionPolicy": "all-usable-paper-v1",
+        "modelPath": "data/lab-research-models/c51bb56e8e78dbddddac46cf6d5ee7f1f2be25295d58f9ca15599bb07ddc32b2.json",
+        "fittedAt": "2026-12-06T08:07:31.408Z",
+        "trainingGames": 1208,
+        "probability": 0.5292835179824978,
+        "marketProbability": 0.4796954314720812,
+        "expectedReturn": -0.047289667631503884,
+        "paperUnits": 1,
+        "crewAssignmentId": null,
+        "crewObservedAt": null,
+        "crew": [],
+        "refereePointsEquivalent": null,
+        "refereeBaselineProbability": 0.5292835179824978
+      },
+      "participants": {
+        "away": {
+          "espnId": "93",
+          "modelId": "murray-st-racers",
+          "name": "Murray State Racers"
+        },
+        "home": {
+          "espnId": "59",
+          "modelId": "georgia-tech-yellow-jackets",
+          "name": "Georgia Tech Yellow Jackets"
+        }
+      }
+    },
+    {
+      "id": "2026-27_referee-paper-v4_401920311_v3",
+      "season": "2026-27",
+      "methodId": "referee-paper-v4",
+      "gameId": "401920311",
+      "gameDate": "2026-12-06",
+      "startsAt": "2026-12-06T21:00:00Z",
+      "recordedAt": "2026-12-06T19:24:59.043Z",
+      "version": 3,
+      "revision": "a0fe0a55d67d6cf9e0e61b63f9e8bf9eb452a8fd",
+      "awayTeam": "Murray State Racers",
+      "homeTeam": "Georgia Tech Yellow Jackets",
+      "sportsbook": "draftkings",
+      "line": 80.5,
+      "overPrice": -105,
+      "underPrice": -125,
+      "total": 76.96111408423998,
+      "baselineTotal": 76.96111408423998,
+      "simpleTotal": 75.9665237711523,
+      "paceTotal": 78.4529995538715,
+      "side": "UNDER",
+      "signalStrength": null,
+      "status": "data_gap",
+      "reason": "The referee crew has not been verified before tipoff in the latest successful source check.",
+      "bonusMinutes": null,
+      "bonusBaselineMinutes": null,
+      "inputs": {
+        "quoteCapturedAt": "2026-12-06T19:24:37.755206Z",
+        "entryQuoteCapturedAt": "2026-12-06T19:24:37.755206Z",
+        "modelPolicy": "market-offset-ridge20-v1",
+        "paperPolicy": "lab-flat-paper-v1",
+        "sourceBoard": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-06",
+        "minimumExpectedReturn": null,
+        "selectionPolicy": "all-usable-paper-v1",
+        "refereeAttribution": "Crew and games-worked associations; individual caller unavailable."
+      },
+      "research": {
+        "selectionPolicy": "all-usable-paper-v1",
+        "modelPath": "data/lab-research-models/c51bb56e8e78dbddddac46cf6d5ee7f1f2be25295d58f9ca15599bb07ddc32b2.json",
+        "fittedAt": "2026-12-06T08:07:31.408Z",
+        "trainingGames": 1208,
+        "probability": null,
+        "marketProbability": 0.4796954314720812,
+        "expectedReturn": null,
+        "paperUnits": 0,
+        "crewAssignmentId": null,
+        "crewObservedAt": null,
+        "crew": [],
+        "refereePointsEquivalent": null,
+        "refereeBaselineProbability": 0.5292835179824978
+      },
+      "participants": {
+        "away": {
+          "espnId": "93",
+          "modelId": "murray-st-racers",
+          "name": "Murray State Racers"
+        },
+        "home": {
+          "espnId": "59",
+          "modelId": "georgia-tech-yellow-jackets",
+          "name": "Georgia Tech Yellow Jackets"
+        }
+      }
+    },
+    {
+      "id": "2026-27_shooting-paper-v6_401920800_v3",
+      "season": "2026-27",
+      "methodId": "shooting-paper-v6",
+      "gameId": "401920800",
+      "gameDate": "2026-12-06",
+      "startsAt": "2026-12-06T21:00:00Z",
+      "recordedAt": "2026-12-06T19:24:59.043Z",
+      "version": 3,
+      "revision": "a0fe0a55d67d6cf9e0e61b63f9e8bf9eb452a8fd",
+      "awayTeam": "Eastern Kentucky Colonels",
+      "homeTeam": "Auburn Tigers",
+      "sportsbook": "draftkings",
+      "line": 72.5,
+      "overPrice": -110,
+      "underPrice": -120,
+      "total": 73.98270071565287,
+      "baselineTotal": 74.15986819915221,
+      "simpleTotal": 72.63904506174765,
+      "paceTotal": 75.99818419651066,
+      "side": "OVER",
+      "signalStrength": 19,
+      "status": "paper_test",
+      "reason": "Isolated component test: 1u paper on the latest usable pre-tip forecast. Saved confidence is a model score, not a win probability. No numerical weights are promoted to Actual.",
+      "bonusMinutes": null,
+      "bonusBaselineMinutes": null,
+      "inputs": {
+        "modelPolicy": "isolated-half-features-v1",
+        "selectionPolicy": "component-paper-v1",
+        "modelPath": "data/lab-feature-models/48ef5a8b550780f393cf8653075b4ebdfee35a2142fbed8078c078a183dc2bbb.json",
+        "baselineFeatureCapturedAt": "2026-12-06T08:07:21.573Z",
+        "statsRetrievedAt": "2026-12-06T08:07:06.904119Z",
+        "entryQuoteCapturedAt": "2026-12-06T19:24:37.755206Z",
+        "quoteCapturedAt": "2026-12-06T19:24:37.755206Z",
+        "marketCheckedAt": "2026-12-06T19:24:37.755206Z",
+        "sourceBoard": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-06",
+        "historyAsOf": "2026-12-06T08:07:31.408Z",
+        "opponentPriorHalves": 4,
+        "shootingPriorAttempts": 50,
+        "scoringWeight": 0.6,
+        "pointCap": 3,
+        "interpretation": "Regress observed three-point conversion toward the earlier league rate while retaining attempt volume; pace/efficiency branch unchanged."
+      },
+      "feature": {
+        "policy": "isolated-half-features-v1",
+        "selectionPolicy": "component-paper-v1",
+        "modelPath": "data/lab-feature-models/48ef5a8b550780f393cf8653075b4ebdfee35a2142fbed8078c078a183dc2bbb.json",
+        "fittedAt": "2026-12-06T08:07:31.408Z",
+        "trainingGames": 1533,
+        "expectedPossessions": 35.88438184931507,
+        "unboundedAdjustment": -0.17716748349935146,
+        "adjustment": -0.17716748349935146,
+        "paperUnits": 1,
+        "away": {
+          "espnId": "2198",
+          "games": 6,
+          "currentWeight": 0.5555555555555556,
+          "deltaRate": -0.02133867187181886,
+          "weightedPoints": -0.2552416832018622
+        },
+        "home": {
+          "espnId": "2",
+          "games": 8,
+          "currentWeight": 0.5,
+          "deltaRate": 0.007252384433833291,
+          "weightedPoints": 0.07807419970251074
+        }
+      },
+      "participants": {
+        "away": {
+          "espnId": "2198",
+          "modelId": "eastern-kentucky-colonels",
+          "name": "Eastern Kentucky Colonels"
+        },
+        "home": {
+          "espnId": "2",
+          "modelId": "auburn-tigers",
+          "name": "Auburn Tigers"
+        }
+      }
+    },
+    {
+      "id": "2026-27_market-paper-v3_401920800_v3",
+      "season": "2026-27",
+      "methodId": "market-paper-v3",
+      "gameId": "401920800",
+      "gameDate": "2026-12-06",
+      "startsAt": "2026-12-06T21:00:00Z",
+      "recordedAt": "2026-12-06T19:24:59.043Z",
+      "version": 3,
+      "revision": "a0fe0a55d67d6cf9e0e61b63f9e8bf9eb452a8fd",
+      "awayTeam": "Eastern Kentucky Colonels",
+      "homeTeam": "Auburn Tigers",
+      "sportsbook": "draftkings",
+      "line": 72.5,
+      "overPrice": -110,
+      "underPrice": -120,
+      "total": 74.15986819915221,
+      "baselineTotal": 74.15986819915221,
+      "simpleTotal": 72.93432420091324,
+      "paceTotal": 75.99818419651066,
+      "side": "OVER",
+      "signalStrength": 51,
+      "status": "paper_test",
+      "reason": "1u paper trial on every usable pregame forecast; latest usable pre-tip snapshot counts once. No estimated-return or final-15-minute selection gate. Research only, not a qualified bet.",
+      "bonusMinutes": null,
+      "bonusBaselineMinutes": null,
+      "inputs": {
+        "quoteCapturedAt": "2026-12-06T19:24:37.755206Z",
+        "entryQuoteCapturedAt": "2026-12-06T19:24:37.755206Z",
+        "modelPolicy": "market-offset-ridge20-v1",
+        "paperPolicy": "lab-flat-paper-v1",
+        "sourceBoard": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-06",
+        "minimumExpectedReturn": null,
+        "selectionPolicy": "all-usable-paper-v1",
+        "refereeAttribution": "Crew and games-worked associations; individual caller unavailable."
+      },
+      "research": {
+        "selectionPolicy": "all-usable-paper-v1",
+        "modelPath": "data/lab-research-models/c51bb56e8e78dbddddac46cf6d5ee7f1f2be25295d58f9ca15599bb07ddc32b2.json",
+        "fittedAt": "2026-12-06T08:07:31.408Z",
+        "trainingGames": 1208,
+        "probability": 0.5099009980590048,
+        "marketProbability": 0.48987854251012153,
+        "expectedReturn": -0.026552640069172684,
+        "paperUnits": 1,
+        "crewAssignmentId": null,
+        "crewObservedAt": null,
+        "crew": [],
+        "refereePointsEquivalent": null,
+        "refereeBaselineProbability": 0.5099009980590048
+      },
+      "participants": {
+        "away": {
+          "espnId": "2198",
+          "modelId": "eastern-kentucky-colonels",
+          "name": "Eastern Kentucky Colonels"
+        },
+        "home": {
+          "espnId": "2",
+          "modelId": "auburn-tigers",
+          "name": "Auburn Tigers"
+        }
+      }
+    },
+    {
+      "id": "2026-27_referee-paper-v4_401920800_v3",
+      "season": "2026-27",
+      "methodId": "referee-paper-v4",
+      "gameId": "401920800",
+      "gameDate": "2026-12-06",
+      "startsAt": "2026-12-06T21:00:00Z",
+      "recordedAt": "2026-12-06T19:24:59.043Z",
+      "version": 3,
+      "revision": "a0fe0a55d67d6cf9e0e61b63f9e8bf9eb452a8fd",
+      "awayTeam": "Eastern Kentucky Colonels",
+      "homeTeam": "Auburn Tigers",
+      "sportsbook": "draftkings",
+      "line": 72.5,
+      "overPrice": -110,
+      "underPrice": -120,
+      "total": 74.15986819915221,
+      "baselineTotal": 74.15986819915221,
+      "simpleTotal": 72.93432420091324,
+      "paceTotal": 75.99818419651066,
+      "side": "OVER",
+      "signalStrength": null,
+      "status": "data_gap",
+      "reason": "The referee crew has not been verified before tipoff in the latest successful source check.",
+      "bonusMinutes": null,
+      "bonusBaselineMinutes": null,
+      "inputs": {
+        "quoteCapturedAt": "2026-12-06T19:24:37.755206Z",
+        "entryQuoteCapturedAt": "2026-12-06T19:24:37.755206Z",
+        "modelPolicy": "market-offset-ridge20-v1",
+        "paperPolicy": "lab-flat-paper-v1",
+        "sourceBoard": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-06",
+        "minimumExpectedReturn": null,
+        "selectionPolicy": "all-usable-paper-v1",
+        "refereeAttribution": "Crew and games-worked associations; individual caller unavailable."
+      },
+      "research": {
+        "selectionPolicy": "all-usable-paper-v1",
+        "modelPath": "data/lab-research-models/c51bb56e8e78dbddddac46cf6d5ee7f1f2be25295d58f9ca15599bb07ddc32b2.json",
+        "fittedAt": "2026-12-06T08:07:31.408Z",
+        "trainingGames": 1208,
+        "probability": null,
+        "marketProbability": 0.48987854251012153,
+        "expectedReturn": null,
+        "paperUnits": 0,
+        "crewAssignmentId": null,
+        "crewObservedAt": null,
+        "crew": [],
+        "refereePointsEquivalent": null,
+        "refereeBaselineProbability": 0.5099009980590048
+      },
+      "participants": {
+        "away": {
+          "espnId": "2198",
+          "modelId": "eastern-kentucky-colonels",
+          "name": "Eastern Kentucky Colonels"
+        },
+        "home": {
+          "espnId": "2",
+          "modelId": "auburn-tigers",
+          "name": "Auburn Tigers"
+        }
+      }
+    },
+    {
+      "id": "2026-27_shooting-paper-v6_401920812_v3",
+      "season": "2026-27",
+      "methodId": "shooting-paper-v6",
+      "gameId": "401920812",
+      "gameDate": "2026-12-06",
+      "startsAt": "2026-12-06T21:00:00Z",
+      "recordedAt": "2026-12-06T19:24:59.043Z",
+      "version": 3,
+      "revision": "a0fe0a55d67d6cf9e0e61b63f9e8bf9eb452a8fd",
+      "awayTeam": "Arkansas-Pine Bluff Golden Lions",
+      "homeTeam": "Texas A&M Aggies",
+      "sportsbook": "draftkings",
+      "line": 81.5,
+      "overPrice": -120,
+      "underPrice": -110,
+      "total": 74.17880793001478,
+      "baselineTotal": 73.88990544486944,
+      "simpleTotal": 70.50685144247295,
+      "paceTotal": 79.68674266132753,
+      "side": "UNDER",
+      "signalStrength": 92,
+      "status": "paper_test",
+      "reason": "Isolated component test: 1u paper on the latest usable pre-tip forecast. Saved confidence is a model score, not a win probability. No numerical weights are promoted to Actual.",
+      "bonusMinutes": null,
+      "bonusBaselineMinutes": null,
+      "inputs": {
+        "modelPolicy": "isolated-half-features-v1",
+        "selectionPolicy": "component-paper-v1",
+        "modelPath": "data/lab-feature-models/48ef5a8b550780f393cf8653075b4ebdfee35a2142fbed8078c078a183dc2bbb.json",
+        "baselineFeatureCapturedAt": "2026-12-06T08:07:21.573Z",
+        "statsRetrievedAt": "2026-12-06T08:07:06.904119Z",
+        "entryQuoteCapturedAt": "2026-12-06T19:24:37.755206Z",
+        "quoteCapturedAt": "2026-12-06T19:24:37.755206Z",
+        "marketCheckedAt": "2026-12-06T19:24:37.755206Z",
+        "sourceBoard": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-06",
+        "historyAsOf": "2026-12-06T08:07:31.408Z",
+        "opponentPriorHalves": 4,
+        "shootingPriorAttempts": 50,
+        "scoringWeight": 0.6,
+        "pointCap": 3,
+        "interpretation": "Regress observed three-point conversion toward the earlier league rate while retaining attempt volume; pace/efficiency branch unchanged."
+      },
+      "feature": {
+        "policy": "isolated-half-features-v1",
+        "selectionPolicy": "component-paper-v1",
+        "modelPath": "data/lab-feature-models/48ef5a8b550780f393cf8653075b4ebdfee35a2142fbed8078c078a183dc2bbb.json",
+        "fittedAt": "2026-12-06T08:07:31.408Z",
+        "trainingGames": 1533,
+        "expectedPossessions": 37.942930701047544,
+        "unboundedAdjustment": 0.2889024851453418,
+        "adjustment": 0.2889024851453418,
+        "paperUnits": 1,
+        "away": {
+          "espnId": "2029",
+          "games": 9,
+          "currentWeight": 0.5294117647058824,
+          "deltaRate": 0.04014325086983809,
+          "weightedPoints": 0.4838249390407517
+        },
+        "home": {
+          "espnId": "245",
+          "games": 9,
+          "currentWeight": 0.5294117647058824,
+          "deltaRate": -0.016172835121731535,
+          "weightedPoints": -0.19492245389540988
+        }
+      },
+      "participants": {
+        "away": {
+          "espnId": "2029",
+          "modelId": "arkansas-pine-bluff-golden-lions",
+          "name": "Arkansas-Pine Bluff Golden Lions"
+        },
+        "home": {
+          "espnId": "245",
+          "modelId": "texas-am-aggies",
+          "name": "Texas A&M Aggies"
+        }
+      }
+    },
+    {
+      "id": "2026-27_market-paper-v3_401920812_v3",
+      "season": "2026-27",
+      "methodId": "market-paper-v3",
+      "gameId": "401920812",
+      "gameDate": "2026-12-06",
+      "startsAt": "2026-12-06T21:00:00Z",
+      "recordedAt": "2026-12-06T19:24:59.043Z",
+      "version": 3,
+      "revision": "a0fe0a55d67d6cf9e0e61b63f9e8bf9eb452a8fd",
+      "awayTeam": "Arkansas-Pine Bluff Golden Lions",
+      "homeTeam": "Texas A&M Aggies",
+      "sportsbook": "draftkings",
+      "line": 81.5,
+      "overPrice": -120,
+      "underPrice": -110,
+      "total": 73.88990544486944,
+      "baselineTotal": 73.88990544486944,
+      "simpleTotal": 70.02534730056405,
+      "paceTotal": 79.68674266132753,
+      "side": "UNDER",
+      "signalStrength": 57,
+      "status": "paper_test",
+      "reason": "1u paper trial on every usable pregame forecast; latest usable pre-tip snapshot counts once. No estimated-return or final-15-minute selection gate. Research only, not a qualified bet.",
+      "bonusMinutes": null,
+      "bonusBaselineMinutes": null,
+      "inputs": {
+        "quoteCapturedAt": "2026-12-06T19:24:37.755206Z",
+        "entryQuoteCapturedAt": "2026-12-06T19:24:37.755206Z",
+        "modelPolicy": "market-offset-ridge20-v1",
+        "paperPolicy": "lab-flat-paper-v1",
+        "sourceBoard": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-06",
+        "minimumExpectedReturn": null,
+        "selectionPolicy": "all-usable-paper-v1",
+        "refereeAttribution": "Crew and games-worked associations; individual caller unavailable."
+      },
+      "research": {
+        "selectionPolicy": "all-usable-paper-v1",
+        "modelPath": "data/lab-research-models/c51bb56e8e78dbddddac46cf6d5ee7f1f2be25295d58f9ca15599bb07ddc32b2.json",
+        "fittedAt": "2026-12-06T08:07:31.408Z",
+        "trainingGames": 1208,
+        "probability": 0.5700271532698384,
+        "marketProbability": 0.5101214574898786,
+        "expectedReturn": 0.08823365624241886,
+        "paperUnits": 1,
+        "crewAssignmentId": null,
+        "crewObservedAt": null,
+        "crew": [],
+        "refereePointsEquivalent": null,
+        "refereeBaselineProbability": 0.5700271532698384
+      },
+      "participants": {
+        "away": {
+          "espnId": "2029",
+          "modelId": "arkansas-pine-bluff-golden-lions",
+          "name": "Arkansas-Pine Bluff Golden Lions"
+        },
+        "home": {
+          "espnId": "245",
+          "modelId": "texas-am-aggies",
+          "name": "Texas A&M Aggies"
+        }
+      }
+    },
+    {
+      "id": "2026-27_referee-paper-v4_401920812_v3",
+      "season": "2026-27",
+      "methodId": "referee-paper-v4",
+      "gameId": "401920812",
+      "gameDate": "2026-12-06",
+      "startsAt": "2026-12-06T21:00:00Z",
+      "recordedAt": "2026-12-06T19:24:59.043Z",
+      "version": 3,
+      "revision": "a0fe0a55d67d6cf9e0e61b63f9e8bf9eb452a8fd",
+      "awayTeam": "Arkansas-Pine Bluff Golden Lions",
+      "homeTeam": "Texas A&M Aggies",
+      "sportsbook": "draftkings",
+      "line": 81.5,
+      "overPrice": -120,
+      "underPrice": -110,
+      "total": 73.88990544486944,
+      "baselineTotal": 73.88990544486944,
+      "simpleTotal": 70.02534730056405,
+      "paceTotal": 79.68674266132753,
+      "side": "UNDER",
+      "signalStrength": null,
+      "status": "data_gap",
+      "reason": "The referee crew has not been verified before tipoff in the latest successful source check.",
+      "bonusMinutes": null,
+      "bonusBaselineMinutes": null,
+      "inputs": {
+        "quoteCapturedAt": "2026-12-06T19:24:37.755206Z",
+        "entryQuoteCapturedAt": "2026-12-06T19:24:37.755206Z",
+        "modelPolicy": "market-offset-ridge20-v1",
+        "paperPolicy": "lab-flat-paper-v1",
+        "sourceBoard": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-06",
+        "minimumExpectedReturn": null,
+        "selectionPolicy": "all-usable-paper-v1",
+        "refereeAttribution": "Crew and games-worked associations; individual caller unavailable."
+      },
+      "research": {
+        "selectionPolicy": "all-usable-paper-v1",
+        "modelPath": "data/lab-research-models/c51bb56e8e78dbddddac46cf6d5ee7f1f2be25295d58f9ca15599bb07ddc32b2.json",
+        "fittedAt": "2026-12-06T08:07:31.408Z",
+        "trainingGames": 1208,
+        "probability": null,
+        "marketProbability": 0.5101214574898786,
+        "expectedReturn": null,
+        "paperUnits": 0,
+        "crewAssignmentId": null,
+        "crewObservedAt": null,
+        "crew": [],
+        "refereePointsEquivalent": null,
+        "refereeBaselineProbability": 0.5700271532698384
+      },
+      "participants": {
+        "away": {
+          "espnId": "2029",
+          "modelId": "arkansas-pine-bluff-golden-lions",
+          "name": "Arkansas-Pine Bluff Golden Lions"
+        },
+        "home": {
+          "espnId": "245",
+          "modelId": "texas-am-aggies",
+          "name": "Texas A&M Aggies"
+        }
+      }
+    },
+    {
+      "id": "2026-27_shooting-paper-v6_401922050_v3",
+      "season": "2026-27",
+      "methodId": "shooting-paper-v6",
+      "gameId": "401922050",
+      "gameDate": "2026-12-06",
+      "startsAt": "2026-12-06T21:00:00Z",
+      "recordedAt": "2026-12-06T19:24:59.043Z",
+      "version": 3,
+      "revision": "a0fe0a55d67d6cf9e0e61b63f9e8bf9eb452a8fd",
+      "awayTeam": "Longwood Lancers",
+      "homeTeam": "James Madison Dukes",
+      "sportsbook": "draftkings",
+      "line": 75.5,
+      "overPrice": -115,
+      "underPrice": -115,
+      "total": 72.85894872017882,
+      "baselineTotal": 72.95825658423624,
+      "simpleTotal": 71.10448957924355,
+      "paceTotal": 75.49063743158175,
+      "side": "UNDER",
+      "signalStrength": 33,
+      "status": "paper_test",
+      "reason": "Isolated component test: 1u paper on the latest usable pre-tip forecast. Saved confidence is a model score, not a win probability. No numerical weights are promoted to Actual.",
+      "bonusMinutes": null,
+      "bonusBaselineMinutes": null,
+      "inputs": {
+        "modelPolicy": "isolated-half-features-v1",
+        "selectionPolicy": "component-paper-v1",
+        "modelPath": "data/lab-feature-models/48ef5a8b550780f393cf8653075b4ebdfee35a2142fbed8078c078a183dc2bbb.json",
+        "baselineFeatureCapturedAt": "2026-12-06T08:07:21.573Z",
+        "statsRetrievedAt": "2026-12-06T08:07:06.904119Z",
+        "entryQuoteCapturedAt": "2026-12-06T19:24:37.755206Z",
+        "quoteCapturedAt": "2026-12-06T19:24:37.755206Z",
+        "marketCheckedAt": "2026-12-06T19:24:37.755206Z",
+        "sourceBoard": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-06",
+        "historyAsOf": "2026-12-06T08:07:31.408Z",
+        "opponentPriorHalves": 4,
+        "shootingPriorAttempts": 50,
+        "scoringWeight": 0.6,
+        "pointCap": 3,
+        "interpretation": "Regress observed three-point conversion toward the earlier league rate while retaining attempt volume; pace/efficiency branch unchanged."
+      },
+      "feature": {
+        "policy": "isolated-half-features-v1",
+        "selectionPolicy": "component-paper-v1",
+        "modelPath": "data/lab-feature-models/48ef5a8b550780f393cf8653075b4ebdfee35a2142fbed8078c078a183dc2bbb.json",
+        "fittedAt": "2026-12-06T08:07:31.408Z",
+        "trainingGames": 1533,
+        "expectedPossessions": 36.095700599874654,
+        "unboundedAdjustment": -0.09930786405741827,
+        "adjustment": -0.09930786405741827,
+        "paperUnits": 1,
+        "away": {
+          "espnId": "2344",
+          "games": 8,
+          "currentWeight": 0.5555555555555556,
+          "deltaRate": -0.0002613303048041232,
+          "weightedPoints": -0.0031443001466278713
+        },
+        "home": {
+          "espnId": "256",
+          "games": 8,
+          "currentWeight": 0.5294117647058824,
+          "deltaRate": -0.00838706939092165,
+          "weightedPoints": -0.09616356391079041
+        }
+      },
+      "participants": {
+        "away": {
+          "espnId": "2344",
+          "modelId": "longwood-lancers",
+          "name": "Longwood Lancers"
+        },
+        "home": {
+          "espnId": "256",
+          "modelId": "james-madison-dukes",
+          "name": "James Madison Dukes"
+        }
+      }
+    },
+    {
+      "id": "2026-27_market-paper-v3_401922050_v3",
+      "season": "2026-27",
+      "methodId": "market-paper-v3",
+      "gameId": "401922050",
+      "gameDate": "2026-12-06",
+      "startsAt": "2026-12-06T21:00:00Z",
+      "recordedAt": "2026-12-06T19:24:59.043Z",
+      "version": 3,
+      "revision": "a0fe0a55d67d6cf9e0e61b63f9e8bf9eb452a8fd",
+      "awayTeam": "Longwood Lancers",
+      "homeTeam": "James Madison Dukes",
+      "sportsbook": "draftkings",
+      "line": 75.5,
+      "overPrice": -115,
+      "underPrice": -115,
+      "total": 72.95825658423624,
+      "baselineTotal": 72.95825658423624,
+      "simpleTotal": 71.27000268600591,
+      "paceTotal": 75.49063743158175,
+      "side": "UNDER",
+      "signalStrength": 46.2,
+      "status": "paper_test",
+      "reason": "1u paper trial on every usable pregame forecast; latest usable pre-tip snapshot counts once. No estimated-return or final-15-minute selection gate. Research only, not a qualified bet.",
+      "bonusMinutes": null,
+      "bonusBaselineMinutes": null,
+      "inputs": {
+        "quoteCapturedAt": "2026-12-06T19:24:37.755206Z",
+        "entryQuoteCapturedAt": "2026-12-06T19:24:37.755206Z",
+        "modelPolicy": "market-offset-ridge20-v1",
+        "paperPolicy": "lab-flat-paper-v1",
+        "sourceBoard": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-06",
+        "minimumExpectedReturn": null,
+        "selectionPolicy": "all-usable-paper-v1",
+        "refereeAttribution": "Crew and games-worked associations; individual caller unavailable."
+      },
+      "research": {
+        "selectionPolicy": "all-usable-paper-v1",
+        "modelPath": "data/lab-research-models/c51bb56e8e78dbddddac46cf6d5ee7f1f2be25295d58f9ca15599bb07ddc32b2.json",
+        "fittedAt": "2026-12-06T08:07:31.408Z",
+        "trainingGames": 1208,
+        "probability": 0.46218002229821253,
+        "marketProbability": 0.5,
+        "expectedReturn": -0.1359243061381244,
+        "paperUnits": 1,
+        "crewAssignmentId": null,
+        "crewObservedAt": null,
+        "crew": [],
+        "refereePointsEquivalent": null,
+        "refereeBaselineProbability": 0.46218002229821253
+      },
+      "participants": {
+        "away": {
+          "espnId": "2344",
+          "modelId": "longwood-lancers",
+          "name": "Longwood Lancers"
+        },
+        "home": {
+          "espnId": "256",
+          "modelId": "james-madison-dukes",
+          "name": "James Madison Dukes"
+        }
+      }
+    },
+    {
+      "id": "2026-27_referee-paper-v4_401922050_v3",
+      "season": "2026-27",
+      "methodId": "referee-paper-v4",
+      "gameId": "401922050",
+      "gameDate": "2026-12-06",
+      "startsAt": "2026-12-06T21:00:00Z",
+      "recordedAt": "2026-12-06T19:24:59.043Z",
+      "version": 3,
+      "revision": "a0fe0a55d67d6cf9e0e61b63f9e8bf9eb452a8fd",
+      "awayTeam": "Longwood Lancers",
+      "homeTeam": "James Madison Dukes",
+      "sportsbook": "draftkings",
+      "line": 75.5,
+      "overPrice": -115,
+      "underPrice": -115,
+      "total": 72.95825658423624,
+      "baselineTotal": 72.95825658423624,
+      "simpleTotal": 71.27000268600591,
+      "paceTotal": 75.49063743158175,
+      "side": "UNDER",
+      "signalStrength": null,
+      "status": "data_gap",
+      "reason": "The referee crew has not been verified before tipoff in the latest successful source check.",
+      "bonusMinutes": null,
+      "bonusBaselineMinutes": null,
+      "inputs": {
+        "quoteCapturedAt": "2026-12-06T19:24:37.755206Z",
+        "entryQuoteCapturedAt": "2026-12-06T19:24:37.755206Z",
+        "modelPolicy": "market-offset-ridge20-v1",
+        "paperPolicy": "lab-flat-paper-v1",
+        "sourceBoard": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-06",
+        "minimumExpectedReturn": null,
+        "selectionPolicy": "all-usable-paper-v1",
+        "refereeAttribution": "Crew and games-worked associations; individual caller unavailable."
+      },
+      "research": {
+        "selectionPolicy": "all-usable-paper-v1",
+        "modelPath": "data/lab-research-models/c51bb56e8e78dbddddac46cf6d5ee7f1f2be25295d58f9ca15599bb07ddc32b2.json",
+        "fittedAt": "2026-12-06T08:07:31.408Z",
+        "trainingGames": 1208,
+        "probability": null,
+        "marketProbability": 0.5,
+        "expectedReturn": null,
+        "paperUnits": 0,
+        "crewAssignmentId": null,
+        "crewObservedAt": null,
+        "crew": [],
+        "refereePointsEquivalent": null,
+        "refereeBaselineProbability": 0.46218002229821253
+      },
+      "participants": {
+        "away": {
+          "espnId": "2344",
+          "modelId": "longwood-lancers",
+          "name": "Longwood Lancers"
+        },
+        "home": {
+          "espnId": "256",
+          "modelId": "james-madison-dukes",
+          "name": "James Madison Dukes"
+        }
+      }
+    },
+    {
+      "id": "2026-27_shooting-paper-v6_401925833_v3",
+      "season": "2026-27",
+      "methodId": "shooting-paper-v6",
+      "gameId": "401925833",
+      "gameDate": "2026-12-06",
+      "startsAt": "2026-12-06T21:00:00Z",
+      "recordedAt": "2026-12-06T19:24:59.043Z",
+      "version": 3,
+      "revision": "a0fe0a55d67d6cf9e0e61b63f9e8bf9eb452a8fd",
+      "awayTeam": "Mississippi Valley State Delta Devils",
+      "homeTeam": "North Texas Mean Green",
+      "sportsbook": "draftkings",
+      "line": 67.5,
+      "overPrice": -115,
+      "underPrice": -115,
+      "total": 67.27056043746047,
+      "baselineTotal": 67.35756147946509,
+      "simpleTotal": 63.72164322706457,
+      "paceTotal": 72.59393625305434,
+      "side": "UNDER",
+      "signalStrength": 1,
+      "status": "paper_test",
+      "reason": "Isolated component test: 1u paper on the latest usable pre-tip forecast. Saved confidence is a model score, not a win probability. No numerical weights are promoted to Actual.",
+      "bonusMinutes": null,
+      "bonusBaselineMinutes": null,
+      "inputs": {
+        "modelPolicy": "isolated-half-features-v1",
+        "selectionPolicy": "component-paper-v1",
+        "modelPath": "data/lab-feature-models/48ef5a8b550780f393cf8653075b4ebdfee35a2142fbed8078c078a183dc2bbb.json",
+        "baselineFeatureCapturedAt": "2026-12-06T08:07:21.573Z",
+        "statsRetrievedAt": "2026-12-06T08:07:06.904119Z",
+        "entryQuoteCapturedAt": "2026-12-06T19:24:37.755206Z",
+        "quoteCapturedAt": "2026-12-06T19:24:37.755206Z",
+        "marketCheckedAt": "2026-12-06T19:24:37.755206Z",
+        "sourceBoard": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-06",
+        "historyAsOf": "2026-12-06T08:07:31.408Z",
+        "opponentPriorHalves": 4,
+        "shootingPriorAttempts": 50,
+        "scoringWeight": 0.6,
+        "pointCap": 3,
+        "interpretation": "Regress observed three-point conversion toward the earlier league rate while retaining attempt volume; pace/efficiency branch unchanged."
+      },
+      "feature": {
+        "policy": "isolated-half-features-v1",
+        "selectionPolicy": "component-paper-v1",
+        "modelPath": "data/lab-feature-models/48ef5a8b550780f393cf8653075b4ebdfee35a2142fbed8078c078a183dc2bbb.json",
+        "fittedAt": "2026-12-06T08:07:31.408Z",
+        "trainingGames": 1533,
+        "expectedPossessions": 35.15845941445071,
+        "unboundedAdjustment": -0.08700104200460887,
+        "adjustment": -0.08700104200460887,
+        "paperUnits": 1,
+        "away": {
+          "espnId": "2400",
+          "games": 7,
+          "currentWeight": 0.4666666666666667,
+          "deltaRate": -0.005861646825794085,
+          "weightedPoints": -0.05770421216742704
+        },
+        "home": {
+          "espnId": "249",
+          "games": 8,
+          "currentWeight": 0.5294117647058824,
+          "deltaRate": -0.002623287883900482,
+          "weightedPoints": -0.029296829837181827
+        }
+      },
+      "participants": {
+        "away": {
+          "espnId": "2400",
+          "modelId": "mississippi-valley-state-delta-devils",
+          "name": "Mississippi Valley State Delta Devils"
+        },
+        "home": {
+          "espnId": "249",
+          "modelId": "north-texas-mean-green",
+          "name": "North Texas Mean Green"
+        }
+      }
+    },
+    {
+      "id": "2026-27_market-paper-v3_401925833_v3",
+      "season": "2026-27",
+      "methodId": "market-paper-v3",
+      "gameId": "401925833",
+      "gameDate": "2026-12-06",
+      "startsAt": "2026-12-06T21:00:00Z",
+      "recordedAt": "2026-12-06T19:24:59.043Z",
+      "version": 3,
+      "revision": "a0fe0a55d67d6cf9e0e61b63f9e8bf9eb452a8fd",
+      "awayTeam": "Mississippi Valley State Delta Devils",
+      "homeTeam": "North Texas Mean Green",
+      "sportsbook": "draftkings",
+      "line": 67.5,
+      "overPrice": -115,
+      "underPrice": -115,
+      "total": 67.35756147946509,
+      "baselineTotal": 67.35756147946509,
+      "simpleTotal": 63.86664496373891,
+      "paceTotal": 72.59393625305434,
+      "side": "UNDER",
+      "signalStrength": 49.2,
+      "status": "paper_test",
+      "reason": "1u paper trial on every usable pregame forecast; latest usable pre-tip snapshot counts once. No estimated-return or final-15-minute selection gate. Research only, not a qualified bet.",
+      "bonusMinutes": null,
+      "bonusBaselineMinutes": null,
+      "inputs": {
+        "quoteCapturedAt": "2026-12-06T19:24:37.755206Z",
+        "entryQuoteCapturedAt": "2026-12-06T19:24:37.755206Z",
+        "modelPolicy": "market-offset-ridge20-v1",
+        "paperPolicy": "lab-flat-paper-v1",
+        "sourceBoard": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-06",
+        "minimumExpectedReturn": null,
+        "selectionPolicy": "all-usable-paper-v1",
+        "refereeAttribution": "Crew and games-worked associations; individual caller unavailable."
+      },
+      "research": {
+        "selectionPolicy": "all-usable-paper-v1",
+        "modelPath": "data/lab-research-models/c51bb56e8e78dbddddac46cf6d5ee7f1f2be25295d58f9ca15599bb07ddc32b2.json",
+        "fittedAt": "2026-12-06T08:07:31.408Z",
+        "trainingGames": 1208,
+        "probability": 0.4921868225691106,
+        "marketProbability": 0.5,
+        "expectedReturn": -0.07982463606644541,
+        "paperUnits": 1,
+        "crewAssignmentId": null,
+        "crewObservedAt": null,
+        "crew": [],
+        "refereePointsEquivalent": null,
+        "refereeBaselineProbability": 0.4921868225691106
+      },
+      "participants": {
+        "away": {
+          "espnId": "2400",
+          "modelId": "mississippi-valley-state-delta-devils",
+          "name": "Mississippi Valley State Delta Devils"
+        },
+        "home": {
+          "espnId": "249",
+          "modelId": "north-texas-mean-green",
+          "name": "North Texas Mean Green"
+        }
+      }
+    },
+    {
+      "id": "2026-27_referee-paper-v4_401925833_v3",
+      "season": "2026-27",
+      "methodId": "referee-paper-v4",
+      "gameId": "401925833",
+      "gameDate": "2026-12-06",
+      "startsAt": "2026-12-06T21:00:00Z",
+      "recordedAt": "2026-12-06T19:24:59.043Z",
+      "version": 3,
+      "revision": "a0fe0a55d67d6cf9e0e61b63f9e8bf9eb452a8fd",
+      "awayTeam": "Mississippi Valley State Delta Devils",
+      "homeTeam": "North Texas Mean Green",
+      "sportsbook": "draftkings",
+      "line": 67.5,
+      "overPrice": -115,
+      "underPrice": -115,
+      "total": 67.35756147946509,
+      "baselineTotal": 67.35756147946509,
+      "simpleTotal": 63.86664496373891,
+      "paceTotal": 72.59393625305434,
+      "side": "UNDER",
+      "signalStrength": null,
+      "status": "data_gap",
+      "reason": "The referee crew has not been verified before tipoff in the latest successful source check.",
+      "bonusMinutes": null,
+      "bonusBaselineMinutes": null,
+      "inputs": {
+        "quoteCapturedAt": "2026-12-06T19:24:37.755206Z",
+        "entryQuoteCapturedAt": "2026-12-06T19:24:37.755206Z",
+        "modelPolicy": "market-offset-ridge20-v1",
+        "paperPolicy": "lab-flat-paper-v1",
+        "sourceBoard": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-06",
+        "minimumExpectedReturn": null,
+        "selectionPolicy": "all-usable-paper-v1",
+        "refereeAttribution": "Crew and games-worked associations; individual caller unavailable."
+      },
+      "research": {
+        "selectionPolicy": "all-usable-paper-v1",
+        "modelPath": "data/lab-research-models/c51bb56e8e78dbddddac46cf6d5ee7f1f2be25295d58f9ca15599bb07ddc32b2.json",
+        "fittedAt": "2026-12-06T08:07:31.408Z",
+        "trainingGames": 1208,
+        "probability": null,
+        "marketProbability": 0.5,
+        "expectedReturn": null,
+        "paperUnits": 0,
+        "crewAssignmentId": null,
+        "crewObservedAt": null,
+        "crew": [],
+        "refereePointsEquivalent": null,
+        "refereeBaselineProbability": 0.4921868225691106
+      },
+      "participants": {
+        "away": {
+          "espnId": "2400",
+          "modelId": "mississippi-valley-state-delta-devils",
+          "name": "Mississippi Valley State Delta Devils"
+        },
+        "home": {
+          "espnId": "249",
+          "modelId": "north-texas-mean-green",
+          "name": "North Texas Mean Green"
+        }
+      }
+    },
+    {
+      "id": "2026-27_shooting-paper-v6_401926785_v3",
+      "season": "2026-27",
+      "methodId": "shooting-paper-v6",
+      "gameId": "401926785",
+      "gameDate": "2026-12-06",
+      "startsAt": "2026-12-06T21:00:00Z",
+      "recordedAt": "2026-12-06T19:24:59.043Z",
+      "version": 3,
+      "revision": "a0fe0a55d67d6cf9e0e61b63f9e8bf9eb452a8fd",
+      "awayTeam": "Louisiana Tech Bulldogs",
+      "homeTeam": "Jacksonville State Gamecocks",
+      "sportsbook": "draftkings",
+      "line": 62.5,
+      "overPrice": -105,
+      "underPrice": -125,
+      "total": 68.0133016263731,
+      "baselineTotal": 67.8844759431462,
+      "simpleTotal": 65.98928732144947,
+      "paceTotal": 71.0493230837586,
+      "side": "OVER",
+      "signalStrength": 69,
+      "status": "paper_test",
+      "reason": "Isolated component test: 1u paper on the latest usable pre-tip forecast. Saved confidence is a model score, not a win probability. No numerical weights are promoted to Actual.",
+      "bonusMinutes": null,
+      "bonusBaselineMinutes": null,
+      "inputs": {
+        "modelPolicy": "isolated-half-features-v1",
+        "selectionPolicy": "component-paper-v1",
+        "modelPath": "data/lab-feature-models/48ef5a8b550780f393cf8653075b4ebdfee35a2142fbed8078c078a183dc2bbb.json",
+        "baselineFeatureCapturedAt": "2026-12-06T08:07:21.573Z",
+        "statsRetrievedAt": "2026-12-06T08:07:06.904119Z",
+        "entryQuoteCapturedAt": "2026-12-06T19:24:37.755206Z",
+        "quoteCapturedAt": "2026-12-06T19:24:37.755206Z",
+        "marketCheckedAt": "2026-12-06T19:24:37.755206Z",
+        "sourceBoard": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-06",
+        "historyAsOf": "2026-12-06T08:07:31.408Z",
+        "opponentPriorHalves": 4,
+        "shootingPriorAttempts": 50,
+        "scoringWeight": 0.6,
+        "pointCap": 3,
+        "interpretation": "Regress observed three-point conversion toward the earlier league rate while retaining attempt volume; pace/efficiency branch unchanged."
+      },
+      "feature": {
+        "policy": "isolated-half-features-v1",
+        "selectionPolicy": "component-paper-v1",
+        "modelPath": "data/lab-feature-models/48ef5a8b550780f393cf8653075b4ebdfee35a2142fbed8078c078a183dc2bbb.json",
+        "fittedAt": "2026-12-06T08:07:31.408Z",
+        "trainingGames": 1533,
+        "expectedPossessions": 34.33694242994001,
+        "unboundedAdjustment": 0.12882568322691249,
+        "adjustment": 0.12882568322691249,
+        "paperUnits": 1,
+        "away": {
+          "espnId": "2348",
+          "games": 8,
+          "currentWeight": 0.5294117647058824,
+          "deltaRate": 0.02554688676079813,
+          "weightedPoints": 0.2786406289315588
+        },
+        "home": {
+          "espnId": "55",
+          "games": 9,
+          "currentWeight": 0.5555555555555556,
+          "deltaRate": -0.013089250390624373,
+          "weightedPoints": -0.1498149457046463
+        }
+      },
+      "participants": {
+        "away": {
+          "espnId": "2348",
+          "modelId": "louisiana-tech-bulldogs",
+          "name": "Louisiana Tech Bulldogs"
+        },
+        "home": {
+          "espnId": "55",
+          "modelId": "jacksonville-st-gamecocks",
+          "name": "Jacksonville State Gamecocks"
+        }
+      }
+    },
+    {
+      "id": "2026-27_market-paper-v3_401926785_v3",
+      "season": "2026-27",
+      "methodId": "market-paper-v3",
+      "gameId": "401926785",
+      "gameDate": "2026-12-06",
+      "startsAt": "2026-12-06T21:00:00Z",
+      "recordedAt": "2026-12-06T19:24:59.043Z",
+      "version": 3,
+      "revision": "a0fe0a55d67d6cf9e0e61b63f9e8bf9eb452a8fd",
+      "awayTeam": "Louisiana Tech Bulldogs",
+      "homeTeam": "Jacksonville State Gamecocks",
+      "sportsbook": "draftkings",
+      "line": 62.5,
+      "overPrice": -105,
+      "underPrice": -125,
+      "total": 67.8844759431462,
+      "baselineTotal": 67.8844759431462,
+      "simpleTotal": 65.77457784940461,
+      "paceTotal": 71.0493230837586,
+      "side": "OVER",
+      "signalStrength": 52.7,
+      "status": "paper_test",
+      "reason": "1u paper trial on every usable pregame forecast; latest usable pre-tip snapshot counts once. No estimated-return or final-15-minute selection gate. Research only, not a qualified bet.",
+      "bonusMinutes": null,
+      "bonusBaselineMinutes": null,
+      "inputs": {
+        "quoteCapturedAt": "2026-12-06T19:24:37.755206Z",
+        "entryQuoteCapturedAt": "2026-12-06T19:24:37.755206Z",
+        "modelPolicy": "market-offset-ridge20-v1",
+        "paperPolicy": "lab-flat-paper-v1",
+        "sourceBoard": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-06",
+        "minimumExpectedReturn": null,
+        "selectionPolicy": "all-usable-paper-v1",
+        "refereeAttribution": "Crew and games-worked associations; individual caller unavailable."
+      },
+      "research": {
+        "selectionPolicy": "all-usable-paper-v1",
+        "modelPath": "data/lab-research-models/c51bb56e8e78dbddddac46cf6d5ee7f1f2be25295d58f9ca15599bb07ddc32b2.json",
+        "fittedAt": "2026-12-06T08:07:31.408Z",
+        "trainingGames": 1208,
+        "probability": 0.526901643082984,
+        "marketProbability": 0.4796954314720812,
+        "expectedReturn": 0.02871273173344502,
+        "paperUnits": 1,
+        "crewAssignmentId": null,
+        "crewObservedAt": null,
+        "crew": [],
+        "refereePointsEquivalent": null,
+        "refereeBaselineProbability": 0.526901643082984
+      },
+      "participants": {
+        "away": {
+          "espnId": "2348",
+          "modelId": "louisiana-tech-bulldogs",
+          "name": "Louisiana Tech Bulldogs"
+        },
+        "home": {
+          "espnId": "55",
+          "modelId": "jacksonville-st-gamecocks",
+          "name": "Jacksonville State Gamecocks"
+        }
+      }
+    },
+    {
+      "id": "2026-27_referee-paper-v4_401926785_v3",
+      "season": "2026-27",
+      "methodId": "referee-paper-v4",
+      "gameId": "401926785",
+      "gameDate": "2026-12-06",
+      "startsAt": "2026-12-06T21:00:00Z",
+      "recordedAt": "2026-12-06T19:24:59.043Z",
+      "version": 3,
+      "revision": "a0fe0a55d67d6cf9e0e61b63f9e8bf9eb452a8fd",
+      "awayTeam": "Louisiana Tech Bulldogs",
+      "homeTeam": "Jacksonville State Gamecocks",
+      "sportsbook": "draftkings",
+      "line": 62.5,
+      "overPrice": -105,
+      "underPrice": -125,
+      "total": 67.8844759431462,
+      "baselineTotal": 67.8844759431462,
+      "simpleTotal": 65.77457784940461,
+      "paceTotal": 71.0493230837586,
+      "side": "OVER",
+      "signalStrength": null,
+      "status": "data_gap",
+      "reason": "The referee crew has not been verified before tipoff in the latest successful source check.",
+      "bonusMinutes": null,
+      "bonusBaselineMinutes": null,
+      "inputs": {
+        "quoteCapturedAt": "2026-12-06T19:24:37.755206Z",
+        "entryQuoteCapturedAt": "2026-12-06T19:24:37.755206Z",
+        "modelPolicy": "market-offset-ridge20-v1",
+        "paperPolicy": "lab-flat-paper-v1",
+        "sourceBoard": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-06",
+        "minimumExpectedReturn": null,
+        "selectionPolicy": "all-usable-paper-v1",
+        "refereeAttribution": "Crew and games-worked associations; individual caller unavailable."
+      },
+      "research": {
+        "selectionPolicy": "all-usable-paper-v1",
+        "modelPath": "data/lab-research-models/c51bb56e8e78dbddddac46cf6d5ee7f1f2be25295d58f9ca15599bb07ddc32b2.json",
+        "fittedAt": "2026-12-06T08:07:31.408Z",
+        "trainingGames": 1208,
+        "probability": null,
+        "marketProbability": 0.4796954314720812,
+        "expectedReturn": null,
+        "paperUnits": 0,
+        "crewAssignmentId": null,
+        "crewObservedAt": null,
+        "crew": [],
+        "refereePointsEquivalent": null,
+        "refereeBaselineProbability": 0.526901643082984
+      },
+      "participants": {
+        "away": {
+          "espnId": "2348",
+          "modelId": "louisiana-tech-bulldogs",
+          "name": "Louisiana Tech Bulldogs"
+        },
+        "home": {
+          "espnId": "55",
+          "modelId": "jacksonville-st-gamecocks",
+          "name": "Jacksonville State Gamecocks"
+        }
+      }
+    },
+    {
+      "id": "2026-27_shooting-paper-v6_401929364_v3",
+      "season": "2026-27",
+      "methodId": "shooting-paper-v6",
+      "gameId": "401929364",
+      "gameDate": "2026-12-06",
+      "startsAt": "2026-12-06T21:00:00Z",
+      "recordedAt": "2026-12-06T19:24:59.043Z",
+      "version": 3,
+      "revision": "a0fe0a55d67d6cf9e0e61b63f9e8bf9eb452a8fd",
+      "awayTeam": "North Dakota State Bison",
+      "homeTeam": "Washington State Cougars",
+      "sportsbook": "draftkings",
+      "line": 70.5,
+      "overPrice": -110,
+      "underPrice": -120,
+      "total": 72.44172592993156,
+      "baselineTotal": 72.57122112050284,
+      "simpleTotal": 70.11047239927616,
+      "paceTotal": 75.93860622591465,
+      "side": "OVER",
+      "signalStrength": 12,
+      "status": "paper_test",
+      "reason": "Isolated component test: 1u paper on the latest usable pre-tip forecast. Saved confidence is a model score, not a win probability. No numerical weights are promoted to Actual.",
+      "bonusMinutes": null,
+      "bonusBaselineMinutes": null,
+      "inputs": {
+        "modelPolicy": "isolated-half-features-v1",
+        "selectionPolicy": "component-paper-v1",
+        "modelPath": "data/lab-feature-models/48ef5a8b550780f393cf8653075b4ebdfee35a2142fbed8078c078a183dc2bbb.json",
+        "baselineFeatureCapturedAt": "2026-12-06T08:07:21.573Z",
+        "statsRetrievedAt": "2026-12-06T08:07:06.904119Z",
+        "entryQuoteCapturedAt": "2026-12-06T19:24:37.755206Z",
+        "quoteCapturedAt": "2026-12-06T19:24:37.755206Z",
+        "marketCheckedAt": "2026-12-06T19:24:37.755206Z",
+        "sourceBoard": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-06",
+        "historyAsOf": "2026-12-06T08:07:31.408Z",
+        "opponentPriorHalves": 4,
+        "shootingPriorAttempts": 50,
+        "scoringWeight": 0.6,
+        "pointCap": 3,
+        "interpretation": "Regress observed three-point conversion toward the earlier league rate while retaining attempt volume; pace/efficiency branch unchanged."
+      },
+      "feature": {
+        "policy": "isolated-half-features-v1",
+        "selectionPolicy": "component-paper-v1",
+        "modelPath": "data/lab-feature-models/48ef5a8b550780f393cf8653075b4ebdfee35a2142fbed8078c078a183dc2bbb.json",
+        "fittedAt": "2026-12-06T08:07:31.408Z",
+        "trainingGames": 1533,
+        "expectedPossessions": 35.26697671232877,
+        "unboundedAdjustment": -0.12949519057128095,
+        "adjustment": -0.12949519057128095,
+        "paperUnits": 1,
+        "away": {
+          "espnId": "2449",
+          "games": 8,
+          "currentWeight": 0.6,
+          "deltaRate": -0.015228798663728858,
+          "weightedPoints": -0.19334652761896887
+        },
+        "home": {
+          "espnId": "265",
+          "games": 9,
+          "currentWeight": 0.5555555555555556,
+          "deltaRate": 0.005431540466469858,
+          "weightedPoints": 0.06385133704768793
+        }
+      },
+      "participants": {
+        "away": {
+          "espnId": "2449",
+          "modelId": "north-dakota-state-bison",
+          "name": "North Dakota State Bison"
+        },
+        "home": {
+          "espnId": "265",
+          "modelId": "washington-st-cougars",
+          "name": "Washington State Cougars"
+        }
+      }
+    },
+    {
+      "id": "2026-27_market-paper-v3_401929364_v3",
+      "season": "2026-27",
+      "methodId": "market-paper-v3",
+      "gameId": "401929364",
+      "gameDate": "2026-12-06",
+      "startsAt": "2026-12-06T21:00:00Z",
+      "recordedAt": "2026-12-06T19:24:59.043Z",
+      "version": 3,
+      "revision": "a0fe0a55d67d6cf9e0e61b63f9e8bf9eb452a8fd",
+      "awayTeam": "North Dakota State Bison",
+      "homeTeam": "Washington State Cougars",
+      "sportsbook": "draftkings",
+      "line": 70.5,
+      "overPrice": -110,
+      "underPrice": -120,
+      "total": 72.57122112050284,
+      "baselineTotal": 72.57122112050284,
+      "simpleTotal": 70.32629771689497,
+      "paceTotal": 75.93860622591465,
+      "side": "OVER",
+      "signalStrength": 48.9,
+      "status": "paper_test",
+      "reason": "1u paper trial on every usable pregame forecast; latest usable pre-tip snapshot counts once. No estimated-return or final-15-minute selection gate. Research only, not a qualified bet.",
+      "bonusMinutes": null,
+      "bonusBaselineMinutes": null,
+      "inputs": {
+        "quoteCapturedAt": "2026-12-06T19:24:37.755206Z",
+        "entryQuoteCapturedAt": "2026-12-06T19:24:37.755206Z",
+        "modelPolicy": "market-offset-ridge20-v1",
+        "paperPolicy": "lab-flat-paper-v1",
+        "sourceBoard": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-06",
+        "minimumExpectedReturn": null,
+        "selectionPolicy": "all-usable-paper-v1",
+        "refereeAttribution": "Crew and games-worked associations; individual caller unavailable."
+      },
+      "research": {
+        "selectionPolicy": "all-usable-paper-v1",
+        "modelPath": "data/lab-research-models/c51bb56e8e78dbddddac46cf6d5ee7f1f2be25295d58f9ca15599bb07ddc32b2.json",
+        "fittedAt": "2026-12-06T08:07:31.408Z",
+        "trainingGames": 1208,
+        "probability": 0.4889188062267667,
+        "marketProbability": 0.48987854251012153,
+        "expectedReturn": -0.06660955174889999,
+        "paperUnits": 1,
+        "crewAssignmentId": null,
+        "crewObservedAt": null,
+        "crew": [],
+        "refereePointsEquivalent": null,
+        "refereeBaselineProbability": 0.4889188062267667
+      },
+      "participants": {
+        "away": {
+          "espnId": "2449",
+          "modelId": "north-dakota-state-bison",
+          "name": "North Dakota State Bison"
+        },
+        "home": {
+          "espnId": "265",
+          "modelId": "washington-st-cougars",
+          "name": "Washington State Cougars"
+        }
+      }
+    },
+    {
+      "id": "2026-27_referee-paper-v4_401929364_v3",
+      "season": "2026-27",
+      "methodId": "referee-paper-v4",
+      "gameId": "401929364",
+      "gameDate": "2026-12-06",
+      "startsAt": "2026-12-06T21:00:00Z",
+      "recordedAt": "2026-12-06T19:24:59.043Z",
+      "version": 3,
+      "revision": "a0fe0a55d67d6cf9e0e61b63f9e8bf9eb452a8fd",
+      "awayTeam": "North Dakota State Bison",
+      "homeTeam": "Washington State Cougars",
+      "sportsbook": "draftkings",
+      "line": 70.5,
+      "overPrice": -110,
+      "underPrice": -120,
+      "total": 72.57122112050284,
+      "baselineTotal": 72.57122112050284,
+      "simpleTotal": 70.32629771689497,
+      "paceTotal": 75.93860622591465,
+      "side": "OVER",
+      "signalStrength": null,
+      "status": "data_gap",
+      "reason": "The referee crew has not been verified before tipoff in the latest successful source check.",
+      "bonusMinutes": null,
+      "bonusBaselineMinutes": null,
+      "inputs": {
+        "quoteCapturedAt": "2026-12-06T19:24:37.755206Z",
+        "entryQuoteCapturedAt": "2026-12-06T19:24:37.755206Z",
+        "modelPolicy": "market-offset-ridge20-v1",
+        "paperPolicy": "lab-flat-paper-v1",
+        "sourceBoard": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-06",
+        "minimumExpectedReturn": null,
+        "selectionPolicy": "all-usable-paper-v1",
+        "refereeAttribution": "Crew and games-worked associations; individual caller unavailable."
+      },
+      "research": {
+        "selectionPolicy": "all-usable-paper-v1",
+        "modelPath": "data/lab-research-models/c51bb56e8e78dbddddac46cf6d5ee7f1f2be25295d58f9ca15599bb07ddc32b2.json",
+        "fittedAt": "2026-12-06T08:07:31.408Z",
+        "trainingGames": 1208,
+        "probability": null,
+        "marketProbability": 0.48987854251012153,
+        "expectedReturn": null,
+        "paperUnits": 0,
+        "crewAssignmentId": null,
+        "crewObservedAt": null,
+        "crew": [],
+        "refereePointsEquivalent": null,
+        "refereeBaselineProbability": 0.4889188062267667
+      },
+      "participants": {
+        "away": {
+          "espnId": "2449",
+          "modelId": "north-dakota-state-bison",
+          "name": "North Dakota State Bison"
+        },
+        "home": {
+          "espnId": "265",
+          "modelId": "washington-st-cougars",
+          "name": "Washington State Cougars"
+        }
+      }
+    },
+    {
+      "id": "2026-27_shooting-paper-v6_401909791_v3",
+      "season": "2026-27",
+      "methodId": "shooting-paper-v6",
+      "gameId": "401909791",
+      "gameDate": "2026-12-06",
+      "startsAt": "2026-12-06T22:00:00Z",
+      "recordedAt": "2026-12-06T19:24:59.043Z",
+      "version": 3,
+      "revision": "a0fe0a55d67d6cf9e0e61b63f9e8bf9eb452a8fd",
+      "awayTeam": "Kansas Jayhawks",
+      "homeTeam": "Missouri Tigers",
+      "sportsbook": "draftkings",
+      "line": 71.5,
+      "overPrice": -115,
+      "underPrice": -115,
+      "total": 77.47172418300624,
+      "baselineTotal": 77.43779070049442,
+      "simpleTotal": 78.85366781063279,
+      "paceTotal": 75.39880874156641,
+      "side": "OVER",
+      "signalStrength": 75,
+      "status": "paper_test",
+      "reason": "Isolated component test: 1u paper on the latest usable pre-tip forecast. Saved confidence is a model score, not a win probability. No numerical weights are promoted to Actual.",
+      "bonusMinutes": null,
+      "bonusBaselineMinutes": null,
+      "inputs": {
+        "modelPolicy": "isolated-half-features-v1",
+        "selectionPolicy": "component-paper-v1",
+        "modelPath": "data/lab-feature-models/48ef5a8b550780f393cf8653075b4ebdfee35a2142fbed8078c078a183dc2bbb.json",
+        "baselineFeatureCapturedAt": "2026-12-06T08:07:21.573Z",
+        "statsRetrievedAt": "2026-12-06T08:07:06.904119Z",
+        "entryQuoteCapturedAt": "2026-12-06T19:24:37.755206Z",
+        "quoteCapturedAt": "2026-12-06T19:24:37.755206Z",
+        "marketCheckedAt": "2026-12-06T19:24:37.755206Z",
+        "sourceBoard": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-06",
+        "historyAsOf": "2026-12-06T08:07:31.408Z",
+        "opponentPriorHalves": 4,
+        "shootingPriorAttempts": 50,
+        "scoringWeight": 0.6,
+        "pointCap": 3,
+        "interpretation": "Regress observed three-point conversion toward the earlier league rate while retaining attempt volume; pace/efficiency branch unchanged."
+      },
+      "feature": {
+        "policy": "isolated-half-features-v1",
+        "selectionPolicy": "component-paper-v1",
+        "modelPath": "data/lab-feature-models/48ef5a8b550780f393cf8653075b4ebdfee35a2142fbed8078c078a183dc2bbb.json",
+        "fittedAt": "2026-12-06T08:07:31.408Z",
+        "trainingGames": 1533,
+        "expectedPossessions": 35.89881305398872,
+        "unboundedAdjustment": 0.03393348251182382,
+        "adjustment": 0.03393348251182382,
+        "paperUnits": 1,
+        "away": {
+          "espnId": "2305",
+          "games": 9,
+          "currentWeight": 0.5294117647058824,
+          "deltaRate": 0.01795922993812679,
+          "weightedPoints": 0.20479183564523645
+        },
+        "home": {
+          "espnId": "142",
+          "games": 9,
+          "currentWeight": 0.5294117647058824,
+          "deltaRate": -0.014983431546989008,
+          "weightedPoints": -0.17085835313341263
+        }
+      },
+      "participants": {
+        "away": {
+          "espnId": "2305",
+          "modelId": "kansas-jayhawks",
+          "name": "Kansas Jayhawks"
+        },
+        "home": {
+          "espnId": "142",
+          "modelId": "missouri-tigers",
+          "name": "Missouri Tigers"
+        }
+      }
+    },
+    {
+      "id": "2026-27_market-paper-v3_401909791_v3",
+      "season": "2026-27",
+      "methodId": "market-paper-v3",
+      "gameId": "401909791",
+      "gameDate": "2026-12-06",
+      "startsAt": "2026-12-06T22:00:00Z",
+      "recordedAt": "2026-12-06T19:24:59.043Z",
+      "version": 3,
+      "revision": "a0fe0a55d67d6cf9e0e61b63f9e8bf9eb452a8fd",
+      "awayTeam": "Kansas Jayhawks",
+      "homeTeam": "Missouri Tigers",
+      "sportsbook": "draftkings",
+      "line": 71.5,
+      "overPrice": -115,
+      "underPrice": -115,
+      "total": 77.43779070049442,
+      "baselineTotal": 77.43779070049442,
+      "simpleTotal": 78.79711200644641,
+      "paceTotal": 75.39880874156641,
+      "side": "OVER",
+      "signalStrength": 51.5,
+      "status": "paper_test",
+      "reason": "1u paper trial on every usable pregame forecast; latest usable pre-tip snapshot counts once. No estimated-return or final-15-minute selection gate. Research only, not a qualified bet.",
+      "bonusMinutes": null,
+      "bonusBaselineMinutes": null,
+      "inputs": {
+        "quoteCapturedAt": "2026-12-06T19:24:37.755206Z",
+        "entryQuoteCapturedAt": "2026-12-06T19:24:37.755206Z",
+        "modelPolicy": "market-offset-ridge20-v1",
+        "paperPolicy": "lab-flat-paper-v1",
+        "sourceBoard": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-06",
+        "minimumExpectedReturn": null,
+        "selectionPolicy": "all-usable-paper-v1",
+        "refereeAttribution": "Crew and games-worked associations; individual caller unavailable."
+      },
+      "research": {
+        "selectionPolicy": "all-usable-paper-v1",
+        "modelPath": "data/lab-research-models/c51bb56e8e78dbddddac46cf6d5ee7f1f2be25295d58f9ca15599bb07ddc32b2.json",
+        "fittedAt": "2026-12-06T08:07:31.408Z",
+        "trainingGames": 1208,
+        "probability": 0.5153522932028244,
+        "marketProbability": 0.5,
+        "expectedReturn": -0.03651527792515441,
+        "paperUnits": 1,
+        "crewAssignmentId": null,
+        "crewObservedAt": null,
+        "crew": [],
+        "refereePointsEquivalent": null,
+        "refereeBaselineProbability": 0.5153522932028244
+      },
+      "participants": {
+        "away": {
+          "espnId": "2305",
+          "modelId": "kansas-jayhawks",
+          "name": "Kansas Jayhawks"
+        },
+        "home": {
+          "espnId": "142",
+          "modelId": "missouri-tigers",
+          "name": "Missouri Tigers"
+        }
+      }
+    },
+    {
+      "id": "2026-27_referee-paper-v4_401909791_v3",
+      "season": "2026-27",
+      "methodId": "referee-paper-v4",
+      "gameId": "401909791",
+      "gameDate": "2026-12-06",
+      "startsAt": "2026-12-06T22:00:00Z",
+      "recordedAt": "2026-12-06T19:24:59.043Z",
+      "version": 3,
+      "revision": "a0fe0a55d67d6cf9e0e61b63f9e8bf9eb452a8fd",
+      "awayTeam": "Kansas Jayhawks",
+      "homeTeam": "Missouri Tigers",
+      "sportsbook": "draftkings",
+      "line": 71.5,
+      "overPrice": -115,
+      "underPrice": -115,
+      "total": 77.43779070049442,
+      "baselineTotal": 77.43779070049442,
+      "simpleTotal": 78.79711200644641,
+      "paceTotal": 75.39880874156641,
+      "side": "OVER",
+      "signalStrength": null,
+      "status": "data_gap",
+      "reason": "The referee crew has not been verified before tipoff in the latest successful source check.",
+      "bonusMinutes": null,
+      "bonusBaselineMinutes": null,
+      "inputs": {
+        "quoteCapturedAt": "2026-12-06T19:24:37.755206Z",
+        "entryQuoteCapturedAt": "2026-12-06T19:24:37.755206Z",
+        "modelPolicy": "market-offset-ridge20-v1",
+        "paperPolicy": "lab-flat-paper-v1",
+        "sourceBoard": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-06",
+        "minimumExpectedReturn": null,
+        "selectionPolicy": "all-usable-paper-v1",
+        "refereeAttribution": "Crew and games-worked associations; individual caller unavailable."
+      },
+      "research": {
+        "selectionPolicy": "all-usable-paper-v1",
+        "modelPath": "data/lab-research-models/c51bb56e8e78dbddddac46cf6d5ee7f1f2be25295d58f9ca15599bb07ddc32b2.json",
+        "fittedAt": "2026-12-06T08:07:31.408Z",
+        "trainingGames": 1208,
+        "probability": null,
+        "marketProbability": 0.5,
+        "expectedReturn": null,
+        "paperUnits": 0,
+        "crewAssignmentId": null,
+        "crewObservedAt": null,
+        "crew": [],
+        "refereePointsEquivalent": null,
+        "refereeBaselineProbability": 0.5153522932028244
+      },
+      "participants": {
+        "away": {
+          "espnId": "2305",
+          "modelId": "kansas-jayhawks",
+          "name": "Kansas Jayhawks"
+        },
+        "home": {
+          "espnId": "142",
+          "modelId": "missouri-tigers",
+          "name": "Missouri Tigers"
+        }
+      }
+    },
+    {
+      "id": "2026-27_shooting-paper-v6_401929037_v3",
+      "season": "2026-27",
+      "methodId": "shooting-paper-v6",
+      "gameId": "401929037",
+      "gameDate": "2026-12-06",
+      "startsAt": "2026-12-06T22:00:00Z",
+      "recordedAt": "2026-12-06T19:24:59.043Z",
+      "version": 3,
+      "revision": "a0fe0a55d67d6cf9e0e61b63f9e8bf9eb452a8fd",
+      "awayTeam": "Medgar Evers Cougars",
+      "homeTeam": "New Haven Chargers",
+      "sportsbook": "draftkings",
+      "line": null,
+      "overPrice": null,
+      "underPrice": null,
+      "total": null,
+      "baselineTotal": null,
+      "simpleTotal": null,
+      "paceTotal": null,
+      "side": null,
+      "signalStrength": null,
+      "status": "data_gap",
+      "reason": "A frozen pregame core projection is required.",
+      "bonusMinutes": null,
+      "bonusBaselineMinutes": null,
+      "inputs": {
+        "modelPolicy": "isolated-half-features-v1",
+        "selectionPolicy": "component-paper-v1",
+        "modelPath": "data/lab-feature-models/48ef5a8b550780f393cf8653075b4ebdfee35a2142fbed8078c078a183dc2bbb.json",
+        "baselineFeatureCapturedAt": null,
+        "statsRetrievedAt": null,
+        "entryQuoteCapturedAt": null,
+        "quoteCapturedAt": null,
+        "marketCheckedAt": "2026-12-06T19:24:37.755206Z",
+        "sourceBoard": null,
+        "historyAsOf": "2026-12-06T08:07:31.408Z",
+        "opponentPriorHalves": 4,
+        "shootingPriorAttempts": 50,
+        "scoringWeight": 0.6,
+        "pointCap": 3,
+        "interpretation": "Regress observed three-point conversion toward the earlier league rate while retaining attempt volume; pace/efficiency branch unchanged."
+      },
+      "participants": {
+        "away": {
+          "espnId": "2380",
+          "modelId": null,
+          "name": "Medgar Evers Cougars"
+        },
+        "home": {
+          "espnId": "2441",
+          "modelId": "new-haven-chargers",
+          "name": "New Haven Chargers"
+        }
+      }
+    },
+    {
+      "id": "2026-27_shooting-paper-v6_401917907_v3",
+      "season": "2026-27",
+      "methodId": "shooting-paper-v6",
+      "gameId": "401917907",
+      "gameDate": "2026-12-06",
+      "startsAt": "2026-12-06T23:00:00Z",
+      "recordedAt": "2026-12-06T19:24:59.043Z",
+      "version": 3,
+      "revision": "a0fe0a55d67d6cf9e0e61b63f9e8bf9eb452a8fd",
+      "awayTeam": "Life University Running Eagles",
+      "homeTeam": "West Georgia Wolves",
+      "sportsbook": "draftkings",
+      "line": null,
+      "overPrice": null,
+      "underPrice": null,
+      "total": null,
+      "baselineTotal": null,
+      "simpleTotal": null,
+      "paceTotal": null,
+      "side": null,
+      "signalStrength": null,
+      "status": "data_gap",
+      "reason": "A frozen pregame core projection is required.",
+      "bonusMinutes": null,
+      "bonusBaselineMinutes": null,
+      "inputs": {
+        "modelPolicy": "isolated-half-features-v1",
+        "selectionPolicy": "component-paper-v1",
+        "modelPath": "data/lab-feature-models/48ef5a8b550780f393cf8653075b4ebdfee35a2142fbed8078c078a183dc2bbb.json",
+        "baselineFeatureCapturedAt": null,
+        "statsRetrievedAt": null,
+        "entryQuoteCapturedAt": null,
+        "quoteCapturedAt": null,
+        "marketCheckedAt": "2026-12-06T19:24:37.755206Z",
+        "sourceBoard": null,
+        "historyAsOf": "2026-12-06T08:07:31.408Z",
+        "opponentPriorHalves": 4,
+        "shootingPriorAttempts": 50,
+        "scoringWeight": 0.6,
+        "pointCap": 3,
+        "interpretation": "Regress observed three-point conversion toward the earlier league rate while retaining attempt volume; pace/efficiency branch unchanged."
+      },
+      "participants": {
+        "away": {
+          "espnId": "124721",
+          "modelId": null,
+          "name": "Life University Running Eagles"
+        },
+        "home": {
+          "espnId": "2698",
+          "modelId": "west-georgia-wolves",
+          "name": "West Georgia Wolves"
+        }
+      }
+    },
+    {
+      "id": "2026-27_shooting-paper-v6_401906855_v3",
+      "season": "2026-27",
+      "methodId": "shooting-paper-v6",
+      "gameId": "401906855",
+      "gameDate": "2026-12-06",
+      "startsAt": "2026-12-07T00:00:00Z",
+      "recordedAt": "2026-12-06T19:24:59.043Z",
+      "version": 3,
+      "revision": "a0fe0a55d67d6cf9e0e61b63f9e8bf9eb452a8fd",
+      "awayTeam": "NC State Wolfpack",
+      "homeTeam": "Tennessee Volunteers",
+      "sportsbook": "draftkings",
+      "line": 68.5,
+      "overPrice": -110,
+      "underPrice": -120,
+      "total": 73.75825180702454,
+      "baselineTotal": 74.0330039639916,
+      "simpleTotal": 73.3980152742464,
+      "paceTotal": 74.29860660619173,
+      "side": "OVER",
+      "signalStrength": 66,
+      "status": "paper_test",
+      "reason": "Isolated component test: 1u paper on the latest usable pre-tip forecast. Saved confidence is a model score, not a win probability. No numerical weights are promoted to Actual.",
+      "bonusMinutes": null,
+      "bonusBaselineMinutes": null,
+      "inputs": {
+        "modelPolicy": "isolated-half-features-v1",
+        "selectionPolicy": "component-paper-v1",
+        "modelPath": "data/lab-feature-models/48ef5a8b550780f393cf8653075b4ebdfee35a2142fbed8078c078a183dc2bbb.json",
+        "baselineFeatureCapturedAt": "2026-12-06T08:07:21.573Z",
+        "statsRetrievedAt": "2026-12-06T08:07:06.904119Z",
+        "entryQuoteCapturedAt": "2026-12-06T19:24:37.755206Z",
+        "quoteCapturedAt": "2026-12-06T19:24:37.755206Z",
+        "marketCheckedAt": "2026-12-06T19:24:37.755206Z",
+        "sourceBoard": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-06",
+        "historyAsOf": "2026-12-06T08:07:31.408Z",
+        "opponentPriorHalves": 4,
+        "shootingPriorAttempts": 50,
+        "scoringWeight": 0.6,
+        "pointCap": 3,
+        "interpretation": "Regress observed three-point conversion toward the earlier league rate while retaining attempt volume; pace/efficiency branch unchanged."
+      },
+      "feature": {
+        "policy": "isolated-half-features-v1",
+        "selectionPolicy": "component-paper-v1",
+        "modelPath": "data/lab-feature-models/48ef5a8b550780f393cf8653075b4ebdfee35a2142fbed8078c078a183dc2bbb.json",
+        "fittedAt": "2026-12-06T08:07:31.408Z",
+        "trainingGames": 1533,
+        "expectedPossessions": 35.24675423045931,
+        "unboundedAdjustment": -0.27475215696706845,
+        "adjustment": -0.27475215696706845,
+        "paperUnits": 1,
+        "away": {
+          "espnId": "152",
+          "games": 9,
+          "currentWeight": 0.5294117647058824,
+          "deltaRate": -0.016058694774976345,
+          "weightedPoints": -0.1797935933632931
+        },
+        "home": {
+          "espnId": "2633",
+          "games": 9,
+          "currentWeight": 0.5294117647058824,
+          "deltaRate": -0.008481451205560778,
+          "weightedPoints": -0.09495856360377536
+        }
+      },
+      "participants": {
+        "away": {
+          "espnId": "152",
+          "modelId": "nc-state-wolfpack",
+          "name": "NC State Wolfpack"
+        },
+        "home": {
+          "espnId": "2633",
+          "modelId": "tennessee-volunteers",
+          "name": "Tennessee Volunteers"
+        }
+      }
+    },
+    {
+      "id": "2026-27_market-paper-v3_401906855_v3",
+      "season": "2026-27",
+      "methodId": "market-paper-v3",
+      "gameId": "401906855",
+      "gameDate": "2026-12-06",
+      "startsAt": "2026-12-07T00:00:00Z",
+      "recordedAt": "2026-12-06T19:24:59.043Z",
+      "version": 3,
+      "revision": "a0fe0a55d67d6cf9e0e61b63f9e8bf9eb452a8fd",
+      "awayTeam": "NC State Wolfpack",
+      "homeTeam": "Tennessee Volunteers",
+      "sportsbook": "draftkings",
+      "line": 68.5,
+      "overPrice": -110,
+      "underPrice": -120,
+      "total": 74.0330039639916,
+      "baselineTotal": 74.0330039639916,
+      "simpleTotal": 73.85593553585818,
+      "paceTotal": 74.29860660619173,
+      "side": "OVER",
+      "signalStrength": 50.6,
+      "status": "paper_test",
+      "reason": "1u paper trial on every usable pregame forecast; latest usable pre-tip snapshot counts once. No estimated-return or final-15-minute selection gate. Research only, not a qualified bet.",
+      "bonusMinutes": null,
+      "bonusBaselineMinutes": null,
+      "inputs": {
+        "quoteCapturedAt": "2026-12-06T19:24:37.755206Z",
+        "entryQuoteCapturedAt": "2026-12-06T19:24:37.755206Z",
+        "modelPolicy": "market-offset-ridge20-v1",
+        "paperPolicy": "lab-flat-paper-v1",
+        "sourceBoard": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-06",
+        "minimumExpectedReturn": null,
+        "selectionPolicy": "all-usable-paper-v1",
+        "refereeAttribution": "Crew and games-worked associations; individual caller unavailable."
+      },
+      "research": {
+        "selectionPolicy": "all-usable-paper-v1",
+        "modelPath": "data/lab-research-models/c51bb56e8e78dbddddac46cf6d5ee7f1f2be25295d58f9ca15599bb07ddc32b2.json",
+        "fittedAt": "2026-12-06T08:07:31.408Z",
+        "trainingGames": 1208,
+        "probability": 0.5063822481091426,
+        "marketProbability": 0.48987854251012153,
+        "expectedReturn": -0.03327025360981878,
+        "paperUnits": 1,
+        "crewAssignmentId": null,
+        "crewObservedAt": null,
+        "crew": [],
+        "refereePointsEquivalent": null,
+        "refereeBaselineProbability": 0.5063822481091426
+      },
+      "participants": {
+        "away": {
+          "espnId": "152",
+          "modelId": "nc-state-wolfpack",
+          "name": "NC State Wolfpack"
+        },
+        "home": {
+          "espnId": "2633",
+          "modelId": "tennessee-volunteers",
+          "name": "Tennessee Volunteers"
+        }
+      }
+    },
+    {
+      "id": "2026-27_referee-paper-v4_401906855_v3",
+      "season": "2026-27",
+      "methodId": "referee-paper-v4",
+      "gameId": "401906855",
+      "gameDate": "2026-12-06",
+      "startsAt": "2026-12-07T00:00:00Z",
+      "recordedAt": "2026-12-06T19:24:59.043Z",
+      "version": 3,
+      "revision": "a0fe0a55d67d6cf9e0e61b63f9e8bf9eb452a8fd",
+      "awayTeam": "NC State Wolfpack",
+      "homeTeam": "Tennessee Volunteers",
+      "sportsbook": "draftkings",
+      "line": 68.5,
+      "overPrice": -110,
+      "underPrice": -120,
+      "total": 74.0330039639916,
+      "baselineTotal": 74.0330039639916,
+      "simpleTotal": 73.85593553585818,
+      "paceTotal": 74.29860660619173,
+      "side": "OVER",
+      "signalStrength": null,
+      "status": "data_gap",
+      "reason": "The referee crew has not been verified before tipoff in the latest successful source check.",
+      "bonusMinutes": null,
+      "bonusBaselineMinutes": null,
+      "inputs": {
+        "quoteCapturedAt": "2026-12-06T19:24:37.755206Z",
+        "entryQuoteCapturedAt": "2026-12-06T19:24:37.755206Z",
+        "modelPolicy": "market-offset-ridge20-v1",
+        "paperPolicy": "lab-flat-paper-v1",
+        "sourceBoard": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-06",
+        "minimumExpectedReturn": null,
+        "selectionPolicy": "all-usable-paper-v1",
+        "refereeAttribution": "Crew and games-worked associations; individual caller unavailable."
+      },
+      "research": {
+        "selectionPolicy": "all-usable-paper-v1",
+        "modelPath": "data/lab-research-models/c51bb56e8e78dbddddac46cf6d5ee7f1f2be25295d58f9ca15599bb07ddc32b2.json",
+        "fittedAt": "2026-12-06T08:07:31.408Z",
+        "trainingGames": 1208,
+        "probability": null,
+        "marketProbability": 0.48987854251012153,
+        "expectedReturn": null,
+        "paperUnits": 0,
+        "crewAssignmentId": null,
+        "crewObservedAt": null,
+        "crew": [],
+        "refereePointsEquivalent": null,
+        "refereeBaselineProbability": 0.5063822481091426
+      },
+      "participants": {
+        "away": {
+          "espnId": "152",
+          "modelId": "nc-state-wolfpack",
+          "name": "NC State Wolfpack"
+        },
+        "home": {
+          "espnId": "2633",
+          "modelId": "tennessee-volunteers",
+          "name": "Tennessee Volunteers"
+        }
+      }
+    },
+    {
+      "id": "2026-27_shooting-paper-v6_401925868_v3",
+      "season": "2026-27",
+      "methodId": "shooting-paper-v6",
+      "gameId": "401925868",
+      "gameDate": "2026-12-06",
+      "startsAt": "2026-12-07T00:00:00Z",
+      "recordedAt": "2026-12-06T19:24:59.043Z",
+      "version": 3,
+      "revision": "a0fe0a55d67d6cf9e0e61b63f9e8bf9eb452a8fd",
+      "awayTeam": "Tulsa Golden Hurricane",
+      "homeTeam": "Missouri State Bears",
+      "sportsbook": "draftkings",
+      "line": 65.5,
+      "overPrice": -115,
+      "underPrice": -115,
+      "total": 71.3092783148751,
+      "baselineTotal": 71.69054273172222,
+      "simpleTotal": 69.64628694425559,
+      "paceTotal": 73.80376537080433,
+      "side": "OVER",
+      "signalStrength": 73,
+      "status": "paper_test",
+      "reason": "Isolated component test: 1u paper on the latest usable pre-tip forecast. Saved confidence is a model score, not a win probability. No numerical weights are promoted to Actual.",
+      "bonusMinutes": null,
+      "bonusBaselineMinutes": null,
+      "inputs": {
+        "modelPolicy": "isolated-half-features-v1",
+        "selectionPolicy": "component-paper-v1",
+        "modelPath": "data/lab-feature-models/48ef5a8b550780f393cf8653075b4ebdfee35a2142fbed8078c078a183dc2bbb.json",
+        "baselineFeatureCapturedAt": "2026-12-06T08:07:21.573Z",
+        "statsRetrievedAt": "2026-12-06T08:07:06.904119Z",
+        "entryQuoteCapturedAt": "2026-12-06T19:24:37.755206Z",
+        "quoteCapturedAt": "2026-12-06T19:24:37.755206Z",
+        "marketCheckedAt": "2026-12-06T19:24:37.755206Z",
+        "sourceBoard": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-06",
+        "historyAsOf": "2026-12-06T08:07:31.408Z",
+        "opponentPriorHalves": 4,
+        "shootingPriorAttempts": 50,
+        "scoringWeight": 0.6,
+        "pointCap": 3,
+        "interpretation": "Regress observed three-point conversion toward the earlier league rate while retaining attempt volume; pace/efficiency branch unchanged."
+      },
+      "feature": {
+        "policy": "isolated-half-features-v1",
+        "selectionPolicy": "component-paper-v1",
+        "modelPath": "data/lab-feature-models/48ef5a8b550780f393cf8653075b4ebdfee35a2142fbed8078c078a183dc2bbb.json",
+        "fittedAt": "2026-12-06T08:07:31.408Z",
+        "trainingGames": 1533,
+        "expectedPossessions": 35.26459397663175,
+        "unboundedAdjustment": -0.3812644168471221,
+        "adjustment": -0.3812644168471221,
+        "paperUnits": 1,
+        "away": {
+          "espnId": "202",
+          "games": 7,
+          "currentWeight": 0.5294117647058824,
+          "deltaRate": -0.016686915590351438,
+          "weightedPoints": -0.18692173154628097
+        },
+        "home": {
+          "espnId": "2623",
+          "games": 4,
+          "currentWeight": 0.5,
+          "deltaRate": -0.018369953484565212,
+          "weightedPoints": -0.19434268530084114
+        }
+      },
+      "participants": {
+        "away": {
+          "espnId": "202",
+          "modelId": "tulsa-golden-hurricane",
+          "name": "Tulsa Golden Hurricane"
+        },
+        "home": {
+          "espnId": "2623",
+          "modelId": "missouri-st-bears",
+          "name": "Missouri State Bears"
+        }
+      }
+    },
+    {
+      "id": "2026-27_market-paper-v3_401925868_v3",
+      "season": "2026-27",
+      "methodId": "market-paper-v3",
+      "gameId": "401925868",
+      "gameDate": "2026-12-06",
+      "startsAt": "2026-12-07T00:00:00Z",
+      "recordedAt": "2026-12-06T19:24:59.043Z",
+      "version": 3,
+      "revision": "a0fe0a55d67d6cf9e0e61b63f9e8bf9eb452a8fd",
+      "awayTeam": "Tulsa Golden Hurricane",
+      "homeTeam": "Missouri State Bears",
+      "sportsbook": "draftkings",
+      "line": 65.5,
+      "overPrice": -115,
+      "underPrice": -115,
+      "total": 71.69054273172222,
+      "baselineTotal": 71.69054273172222,
+      "simpleTotal": 70.28172763900079,
+      "paceTotal": 73.80376537080433,
+      "side": "OVER",
+      "signalStrength": 53.5,
+      "status": "paper_test",
+      "reason": "1u paper trial on every usable pregame forecast; latest usable pre-tip snapshot counts once. No estimated-return or final-15-minute selection gate. Research only, not a qualified bet.",
+      "bonusMinutes": null,
+      "bonusBaselineMinutes": null,
+      "inputs": {
+        "quoteCapturedAt": "2026-12-06T19:24:37.755206Z",
+        "entryQuoteCapturedAt": "2026-12-06T19:24:37.755206Z",
+        "modelPolicy": "market-offset-ridge20-v1",
+        "paperPolicy": "lab-flat-paper-v1",
+        "sourceBoard": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-06",
+        "minimumExpectedReturn": null,
+        "selectionPolicy": "all-usable-paper-v1",
+        "refereeAttribution": "Crew and games-worked associations; individual caller unavailable."
+      },
+      "research": {
+        "selectionPolicy": "all-usable-paper-v1",
+        "modelPath": "data/lab-research-models/c51bb56e8e78dbddddac46cf6d5ee7f1f2be25295d58f9ca15599bb07ddc32b2.json",
+        "fittedAt": "2026-12-06T08:07:31.408Z",
+        "trainingGames": 1208,
+        "probability": 0.534518221281469,
+        "marketProbability": 0.5,
+        "expectedReturn": -0.0006833254302971437,
+        "paperUnits": 1,
+        "crewAssignmentId": null,
+        "crewObservedAt": null,
+        "crew": [],
+        "refereePointsEquivalent": null,
+        "refereeBaselineProbability": 0.534518221281469
+      },
+      "participants": {
+        "away": {
+          "espnId": "202",
+          "modelId": "tulsa-golden-hurricane",
+          "name": "Tulsa Golden Hurricane"
+        },
+        "home": {
+          "espnId": "2623",
+          "modelId": "missouri-st-bears",
+          "name": "Missouri State Bears"
+        }
+      }
+    },
+    {
+      "id": "2026-27_referee-paper-v4_401925868_v3",
+      "season": "2026-27",
+      "methodId": "referee-paper-v4",
+      "gameId": "401925868",
+      "gameDate": "2026-12-06",
+      "startsAt": "2026-12-07T00:00:00Z",
+      "recordedAt": "2026-12-06T19:24:59.043Z",
+      "version": 3,
+      "revision": "a0fe0a55d67d6cf9e0e61b63f9e8bf9eb452a8fd",
+      "awayTeam": "Tulsa Golden Hurricane",
+      "homeTeam": "Missouri State Bears",
+      "sportsbook": "draftkings",
+      "line": 65.5,
+      "overPrice": -115,
+      "underPrice": -115,
+      "total": 71.69054273172222,
+      "baselineTotal": 71.69054273172222,
+      "simpleTotal": 70.28172763900079,
+      "paceTotal": 73.80376537080433,
+      "side": "OVER",
+      "signalStrength": null,
+      "status": "data_gap",
+      "reason": "The referee crew has not been verified before tipoff in the latest successful source check.",
+      "bonusMinutes": null,
+      "bonusBaselineMinutes": null,
+      "inputs": {
+        "quoteCapturedAt": "2026-12-06T19:24:37.755206Z",
+        "entryQuoteCapturedAt": "2026-12-06T19:24:37.755206Z",
+        "modelPolicy": "market-offset-ridge20-v1",
+        "paperPolicy": "lab-flat-paper-v1",
+        "sourceBoard": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-06",
+        "minimumExpectedReturn": null,
+        "selectionPolicy": "all-usable-paper-v1",
+        "refereeAttribution": "Crew and games-worked associations; individual caller unavailable."
+      },
+      "research": {
+        "selectionPolicy": "all-usable-paper-v1",
+        "modelPath": "data/lab-research-models/c51bb56e8e78dbddddac46cf6d5ee7f1f2be25295d58f9ca15599bb07ddc32b2.json",
+        "fittedAt": "2026-12-06T08:07:31.408Z",
+        "trainingGames": 1208,
+        "probability": null,
+        "marketProbability": 0.5,
+        "expectedReturn": null,
+        "paperUnits": 0,
+        "crewAssignmentId": null,
+        "crewObservedAt": null,
+        "crew": [],
+        "refereePointsEquivalent": null,
+        "refereeBaselineProbability": 0.534518221281469
+      },
+      "participants": {
+        "away": {
+          "espnId": "202",
+          "modelId": "tulsa-golden-hurricane",
+          "name": "Tulsa Golden Hurricane"
+        },
+        "home": {
+          "espnId": "2623",
+          "modelId": "missouri-st-bears",
+          "name": "Missouri State Bears"
+        }
+      }
+    },
+    {
+      "id": "2026-27_shooting-paper-v6_401918059_v3",
+      "season": "2026-27",
+      "methodId": "shooting-paper-v6",
+      "gameId": "401918059",
+      "gameDate": "2026-12-06",
+      "startsAt": "2026-12-07T01:00:00Z",
+      "recordedAt": "2026-12-06T19:24:59.043Z",
+      "version": 3,
+      "revision": "a0fe0a55d67d6cf9e0e61b63f9e8bf9eb452a8fd",
+      "awayTeam": "Vanderbilt Commodores",
+      "homeTeam": "California Golden Bears",
+      "sportsbook": "draftkings",
+      "line": 71.5,
+      "overPrice": -115,
+      "underPrice": -115,
+      "total": 76.59370232995418,
+      "baselineTotal": 76.81096048132771,
+      "simpleTotal": 77.41854449925523,
+      "paceTotal": 75.3564390760026,
+      "side": "OVER",
+      "signalStrength": 64,
+      "status": "paper_test",
+      "reason": "Isolated component test: 1u paper on the latest usable pre-tip forecast. Saved confidence is a model score, not a win probability. No numerical weights are promoted to Actual.",
+      "bonusMinutes": null,
+      "bonusBaselineMinutes": null,
+      "inputs": {
+        "modelPolicy": "isolated-half-features-v1",
+        "selectionPolicy": "component-paper-v1",
+        "modelPath": "data/lab-feature-models/48ef5a8b550780f393cf8653075b4ebdfee35a2142fbed8078c078a183dc2bbb.json",
+        "baselineFeatureCapturedAt": "2026-12-06T08:07:21.573Z",
+        "statsRetrievedAt": "2026-12-06T08:07:06.904119Z",
+        "entryQuoteCapturedAt": "2026-12-06T19:24:37.755206Z",
+        "quoteCapturedAt": "2026-12-06T19:24:37.755206Z",
+        "marketCheckedAt": "2026-12-06T19:24:37.755206Z",
+        "sourceBoard": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-06",
+        "historyAsOf": "2026-12-06T08:07:31.408Z",
+        "opponentPriorHalves": 4,
+        "shootingPriorAttempts": 50,
+        "scoringWeight": 0.6,
+        "pointCap": 3,
+        "interpretation": "Regress observed three-point conversion toward the earlier league rate while retaining attempt volume; pace/efficiency branch unchanged."
+      },
+      "feature": {
+        "policy": "isolated-half-features-v1",
+        "selectionPolicy": "component-paper-v1",
+        "modelPath": "data/lab-feature-models/48ef5a8b550780f393cf8653075b4ebdfee35a2142fbed8078c078a183dc2bbb.json",
+        "fittedAt": "2026-12-06T08:07:31.408Z",
+        "trainingGames": 1533,
+        "expectedPossessions": 35.75616599516519,
+        "unboundedAdjustment": -0.21725815137353083,
+        "adjustment": -0.21725815137353083,
+        "paperUnits": 1,
+        "away": {
+          "espnId": "238",
+          "games": 8,
+          "currentWeight": 0.5294117647058824,
+          "deltaRate": -0.003567921423876824,
+          "weightedPoints": -0.04052388410148045
+        },
+        "home": {
+          "espnId": "25",
+          "games": 8,
+          "currentWeight": 0.5294117647058824,
+          "deltaRate": -0.015560551327065032,
+          "weightedPoints": -0.17673426727205038
+        }
+      },
+      "participants": {
+        "away": {
+          "espnId": "238",
+          "modelId": "vanderbilt-commodores",
+          "name": "Vanderbilt Commodores"
+        },
+        "home": {
+          "espnId": "25",
+          "modelId": "california-golden-bears",
+          "name": "California Golden Bears"
+        }
+      }
+    },
+    {
+      "id": "2026-27_market-paper-v3_401918059_v3",
+      "season": "2026-27",
+      "methodId": "market-paper-v3",
+      "gameId": "401918059",
+      "gameDate": "2026-12-06",
+      "startsAt": "2026-12-07T01:00:00Z",
+      "recordedAt": "2026-12-06T19:24:59.043Z",
+      "version": 3,
+      "revision": "a0fe0a55d67d6cf9e0e61b63f9e8bf9eb452a8fd",
+      "awayTeam": "Vanderbilt Commodores",
+      "homeTeam": "California Golden Bears",
+      "sportsbook": "draftkings",
+      "line": 71.5,
+      "overPrice": -115,
+      "underPrice": -115,
+      "total": 76.81096048132771,
+      "baselineTotal": 76.81096048132771,
+      "simpleTotal": 77.78064141821112,
+      "paceTotal": 75.3564390760026,
+      "side": "OVER",
+      "signalStrength": 53.7,
+      "status": "paper_test",
+      "reason": "1u paper trial on every usable pregame forecast; latest usable pre-tip snapshot counts once. No estimated-return or final-15-minute selection gate. Research only, not a qualified bet.",
+      "bonusMinutes": null,
+      "bonusBaselineMinutes": null,
+      "inputs": {
+        "quoteCapturedAt": "2026-12-06T19:24:37.755206Z",
+        "entryQuoteCapturedAt": "2026-12-06T19:24:37.755206Z",
+        "modelPolicy": "market-offset-ridge20-v1",
+        "paperPolicy": "lab-flat-paper-v1",
+        "sourceBoard": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-06",
+        "minimumExpectedReturn": null,
+        "selectionPolicy": "all-usable-paper-v1",
+        "refereeAttribution": "Crew and games-worked associations; individual caller unavailable."
+      },
+      "research": {
+        "selectionPolicy": "all-usable-paper-v1",
+        "modelPath": "data/lab-research-models/c51bb56e8e78dbddddac46cf6d5ee7f1f2be25295d58f9ca15599bb07ddc32b2.json",
+        "fittedAt": "2026-12-06T08:07:31.408Z",
+        "trainingGames": 1208,
+        "probability": 0.53703510811527,
+        "marketProbability": 0.5,
+        "expectedReturn": 0.004022158650287377,
+        "paperUnits": 1,
+        "crewAssignmentId": null,
+        "crewObservedAt": null,
+        "crew": [],
+        "refereePointsEquivalent": null,
+        "refereeBaselineProbability": 0.53703510811527
+      },
+      "participants": {
+        "away": {
+          "espnId": "238",
+          "modelId": "vanderbilt-commodores",
+          "name": "Vanderbilt Commodores"
+        },
+        "home": {
+          "espnId": "25",
+          "modelId": "california-golden-bears",
+          "name": "California Golden Bears"
+        }
+      }
+    },
+    {
+      "id": "2026-27_referee-paper-v4_401918059_v3",
+      "season": "2026-27",
+      "methodId": "referee-paper-v4",
+      "gameId": "401918059",
+      "gameDate": "2026-12-06",
+      "startsAt": "2026-12-07T01:00:00Z",
+      "recordedAt": "2026-12-06T19:24:59.043Z",
+      "version": 3,
+      "revision": "a0fe0a55d67d6cf9e0e61b63f9e8bf9eb452a8fd",
+      "awayTeam": "Vanderbilt Commodores",
+      "homeTeam": "California Golden Bears",
+      "sportsbook": "draftkings",
+      "line": 71.5,
+      "overPrice": -115,
+      "underPrice": -115,
+      "total": 76.81096048132771,
+      "baselineTotal": 76.81096048132771,
+      "simpleTotal": 77.78064141821112,
+      "paceTotal": 75.3564390760026,
+      "side": "OVER",
+      "signalStrength": null,
+      "status": "data_gap",
+      "reason": "The referee crew has not been verified before tipoff in the latest successful source check.",
+      "bonusMinutes": null,
+      "bonusBaselineMinutes": null,
+      "inputs": {
+        "quoteCapturedAt": "2026-12-06T19:24:37.755206Z",
+        "entryQuoteCapturedAt": "2026-12-06T19:24:37.755206Z",
+        "modelPolicy": "market-offset-ridge20-v1",
+        "paperPolicy": "lab-flat-paper-v1",
+        "sourceBoard": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-06",
+        "minimumExpectedReturn": null,
+        "selectionPolicy": "all-usable-paper-v1",
+        "refereeAttribution": "Crew and games-worked associations; individual caller unavailable."
+      },
+      "research": {
+        "selectionPolicy": "all-usable-paper-v1",
+        "modelPath": "data/lab-research-models/c51bb56e8e78dbddddac46cf6d5ee7f1f2be25295d58f9ca15599bb07ddc32b2.json",
+        "fittedAt": "2026-12-06T08:07:31.408Z",
+        "trainingGames": 1208,
+        "probability": null,
+        "marketProbability": 0.5,
+        "expectedReturn": null,
+        "paperUnits": 0,
+        "crewAssignmentId": null,
+        "crewObservedAt": null,
+        "crew": [],
+        "refereePointsEquivalent": null,
+        "refereeBaselineProbability": 0.53703510811527
+      },
+      "participants": {
+        "away": {
+          "espnId": "238",
+          "modelId": "vanderbilt-commodores",
+          "name": "Vanderbilt Commodores"
+        },
+        "home": {
+          "espnId": "25",
+          "modelId": "california-golden-bears",
+          "name": "California Golden Bears"
+        }
+      }
     }
   ],
-  "results": [],
-  "halves": []
+  "results": [
+    {
+      "id": "2026-27:401906776_result1",
+      "season": "2026-27",
+      "gameId": "401906776",
+      "observedAt": "2026-12-06T19:24:49.630Z",
+      "sourceCapturedAt": "2026-12-06T19:24:35.729030Z",
+      "startsAt": "2026-12-06T17:00:00Z",
+      "awayPoints": 20,
+      "homePoints": 47,
+      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard?dates=20261206&groups=50&limit=1000",
+      "participants": {
+        "away": {
+          "espnId": "261",
+          "modelId": "vermont-catamounts",
+          "name": "Vermont Catamounts"
+        },
+        "home": {
+          "espnId": "57",
+          "modelId": "florida-gators",
+          "name": "Florida Gators"
+        }
+      },
+      "context": {
+        "neutralSite": false,
+        "conferenceGame": false,
+        "matchupType": "nonconference_regular",
+        "eventLabel": null,
+        "venueId": "360",
+        "venueKey": "id:360",
+        "venueName": "Tower Hill Arena",
+        "city": "Gainesville",
+        "state": "FL"
+      }
+    },
+    {
+      "id": "2026-27:401921822_result1",
+      "season": "2026-27",
+      "gameId": "401921822",
+      "observedAt": "2026-12-06T19:24:49.630Z",
+      "sourceCapturedAt": "2026-12-06T19:24:35.729030Z",
+      "startsAt": "2026-12-06T17:00:00Z",
+      "awayPoints": 30,
+      "homePoints": 31,
+      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard?dates=20261206&groups=50&limit=1000",
+      "participants": {
+        "away": {
+          "espnId": "2630",
+          "modelId": "tenn-martin-skyhawks",
+          "name": "UT Martin Skyhawks"
+        },
+        "home": {
+          "espnId": "2579",
+          "modelId": "south-carolina-gamecocks",
+          "name": "South Carolina Gamecocks"
+        }
+      },
+      "context": {
+        "neutralSite": false,
+        "conferenceGame": false,
+        "matchupType": "nonconference_regular",
+        "eventLabel": null,
+        "venueId": "1962",
+        "venueKey": "id:1962",
+        "venueName": "Colonial Life Arena",
+        "city": "Columbia",
+        "state": "SC"
+      }
+    },
+    {
+      "id": "2026-27:401921881_result1",
+      "season": "2026-27",
+      "gameId": "401921881",
+      "observedAt": "2026-12-06T19:24:49.630Z",
+      "sourceCapturedAt": "2026-12-06T19:24:35.729030Z",
+      "startsAt": "2026-12-06T17:00:00Z",
+      "awayPoints": 33,
+      "homePoints": 38,
+      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard?dates=20261206&groups=50&limit=1000",
+      "participants": {
+        "away": {
+          "espnId": "120",
+          "modelId": "maryland-terrapins",
+          "name": "Maryland Terrapins"
+        },
+        "home": {
+          "espnId": "194",
+          "modelId": "ohio-st-buckeyes",
+          "name": "Ohio State Buckeyes"
+        }
+      },
+      "context": {
+        "neutralSite": false,
+        "conferenceGame": true,
+        "matchupType": "conference_regular",
+        "eventLabel": null,
+        "venueId": "317",
+        "venueKey": "id:317",
+        "venueName": "Schottenstein Center",
+        "city": "Columbus",
+        "state": "OH"
+      }
+    },
+    {
+      "id": "2026-27:401909732_result1",
+      "season": "2026-27",
+      "gameId": "401909732",
+      "observedAt": "2026-12-06T19:24:49.630Z",
+      "sourceCapturedAt": "2026-12-06T19:24:35.729030Z",
+      "startsAt": "2026-12-06T18:00:00Z",
+      "awayPoints": 53,
+      "homePoints": 28,
+      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard?dates=20261206&groups=50&limit=1000",
+      "participants": {
+        "away": {
+          "espnId": "154",
+          "modelId": "wake-forest-demon-deacons",
+          "name": "Wake Forest Demon Deacons"
+        },
+        "home": {
+          "espnId": "113",
+          "modelId": "massachusetts-minutemen",
+          "name": "Massachusetts Minutemen"
+        }
+      },
+      "context": {
+        "neutralSite": true,
+        "conferenceGame": false,
+        "matchupType": "nonconference_regular",
+        "eventLabel": "2026 MGM Springfield Basketball Hall of Fame Classic",
+        "venueId": "1498",
+        "venueKey": "id:1498",
+        "venueName": "MassMutual Center",
+        "city": "Springfield",
+        "state": "MA"
+      }
+    },
+    {
+      "id": "2026-27:401912217_result1",
+      "season": "2026-27",
+      "gameId": "401912217",
+      "observedAt": "2026-12-06T19:24:49.630Z",
+      "sourceCapturedAt": "2026-12-06T19:24:35.729030Z",
+      "startsAt": "2026-12-06T18:00:00Z",
+      "awayPoints": 35,
+      "homePoints": 43,
+      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard?dates=20261206&groups=50&limit=1000",
+      "participants": {
+        "away": {
+          "espnId": "44",
+          "modelId": "american-eagles",
+          "name": "American University Eagles"
+        },
+        "home": {
+          "espnId": "2116",
+          "modelId": "central-florida-knights",
+          "name": "UCF Knights"
+        }
+      },
+      "context": {
+        "neutralSite": false,
+        "conferenceGame": false,
+        "matchupType": "nonconference_regular",
+        "eventLabel": null,
+        "venueId": "4484",
+        "venueKey": "id:4484",
+        "venueName": "Addition Financial Arena",
+        "city": "Orlando",
+        "state": "FL"
+      }
+    },
+    {
+      "id": "2026-27:401918078_result1",
+      "season": "2026-27",
+      "gameId": "401918078",
+      "observedAt": "2026-12-06T19:24:49.630Z",
+      "sourceCapturedAt": "2026-12-06T19:24:35.729030Z",
+      "startsAt": "2026-12-06T18:00:00Z",
+      "awayPoints": 23,
+      "homePoints": 26,
+      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard?dates=20261206&groups=50&limit=1000",
+      "participants": {
+        "away": {
+          "espnId": "2330",
+          "modelId": "le-moyne-dolphins",
+          "name": "Le Moyne Dolphins"
+        },
+        "home": {
+          "espnId": "228",
+          "modelId": "clemson-tigers",
+          "name": "Clemson Tigers"
+        }
+      },
+      "context": {
+        "neutralSite": false,
+        "conferenceGame": false,
+        "matchupType": "nonconference_regular",
+        "eventLabel": null,
+        "venueId": "1912",
+        "venueKey": "id:1912",
+        "venueName": "Littlejohn Coliseum",
+        "city": "Clemson",
+        "state": "SC"
+      }
+    },
+    {
+      "id": "2026-27:401920282_result1",
+      "season": "2026-27",
+      "gameId": "401920282",
+      "observedAt": "2026-12-06T19:24:49.630Z",
+      "sourceCapturedAt": "2026-12-06T19:24:35.729030Z",
+      "startsAt": "2026-12-06T18:00:00Z",
+      "awayPoints": 31,
+      "homePoints": 25,
+      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard?dates=20261206&groups=50&limit=1000",
+      "participants": {
+        "away": {
+          "espnId": "116",
+          "modelId": "mount-st-marys-mountaineers",
+          "name": "Mount St. Mary's Mountaineers"
+        },
+        "home": {
+          "espnId": "2099",
+          "modelId": "canisius-golden-griffins",
+          "name": "Canisius Golden Griffins"
+        }
+      },
+      "context": {
+        "neutralSite": false,
+        "conferenceGame": true,
+        "matchupType": "conference_regular",
+        "eventLabel": null,
+        "venueId": "2037",
+        "venueKey": "id:2037",
+        "venueName": "Koessler Athletic Center",
+        "city": "Buffalo",
+        "state": "NY"
+      }
+    },
+    {
+      "id": "2026-27:401920749_result1",
+      "season": "2026-27",
+      "gameId": "401920749",
+      "observedAt": "2026-12-06T19:24:49.630Z",
+      "sourceCapturedAt": "2026-12-06T19:24:35.729030Z",
+      "startsAt": "2026-12-06T18:00:00Z",
+      "awayPoints": 28,
+      "homePoints": 36,
+      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard?dates=20261206&groups=50&limit=1000",
+      "participants": {
+        "away": {
+          "espnId": "163",
+          "modelId": "princeton-tigers",
+          "name": "Princeton Tigers"
+        },
+        "home": {
+          "espnId": "111",
+          "modelId": "northeastern-huskies",
+          "name": "Northeastern Huskies"
+        }
+      },
+      "context": {
+        "neutralSite": false,
+        "conferenceGame": false,
+        "matchupType": "nonconference_regular",
+        "eventLabel": null,
+        "venueId": "6018",
+        "venueKey": "id:6018",
+        "venueName": "Cabot Center",
+        "city": "Boston",
+        "state": "MA"
+      }
+    },
+    {
+      "id": "2026-27:401921194_result1",
+      "season": "2026-27",
+      "gameId": "401921194",
+      "observedAt": "2026-12-06T19:24:49.630Z",
+      "sourceCapturedAt": "2026-12-06T19:24:35.729030Z",
+      "startsAt": "2026-12-06T18:00:00Z",
+      "awayPoints": 19,
+      "homePoints": 22,
+      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard?dates=20261206&groups=50&limit=1000",
+      "participants": {
+        "away": {
+          "espnId": "2368",
+          "modelId": "marist-red-foxes",
+          "name": "Marist Red Foxes"
+        },
+        "home": {
+          "espnId": "314",
+          "modelId": "iona-gaels",
+          "name": "Iona Gaels"
+        }
+      },
+      "context": {
+        "neutralSite": false,
+        "conferenceGame": true,
+        "matchupType": "conference_regular",
+        "eventLabel": null,
+        "venueId": "2001",
+        "venueKey": "id:2001",
+        "venueName": "Hynes Athletics Center",
+        "city": "New Rochelle",
+        "state": "NY"
+      }
+    },
+    {
+      "id": "2026-27:401923396_result1",
+      "season": "2026-27",
+      "gameId": "401923396",
+      "observedAt": "2026-12-06T19:24:49.630Z",
+      "sourceCapturedAt": "2026-12-06T19:24:35.729030Z",
+      "startsAt": "2026-12-06T18:00:00Z",
+      "awayPoints": 30,
+      "homePoints": 33,
+      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard?dates=20261206&groups=50&limit=1000",
+      "participants": {
+        "away": {
+          "espnId": "88",
+          "modelId": "southern-indiana-screaming-eagles",
+          "name": "Southern Indiana Screaming Eagles"
+        },
+        "home": {
+          "espnId": "282",
+          "modelId": "indiana-st-sycamores",
+          "name": "Indiana State Sycamores"
+        }
+      },
+      "context": {
+        "neutralSite": false,
+        "conferenceGame": false,
+        "matchupType": "nonconference_regular",
+        "eventLabel": null,
+        "venueId": "2170",
+        "venueKey": "id:2170",
+        "venueName": "Hulman Center",
+        "city": "Terre Haute",
+        "state": "IN"
+      }
+    },
+    {
+      "id": "2026-27:401924766_result1",
+      "season": "2026-27",
+      "gameId": "401924766",
+      "observedAt": "2026-12-06T19:24:49.630Z",
+      "sourceCapturedAt": "2026-12-06T19:24:35.729030Z",
+      "startsAt": "2026-12-06T18:00:00Z",
+      "awayPoints": 22,
+      "homePoints": 36,
+      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard?dates=20261206&groups=50&limit=1000",
+      "participants": {
+        "away": {
+          "espnId": "2217",
+          "modelId": "fairfield-stags",
+          "name": "Fairfield Stags"
+        },
+        "home": {
+          "espnId": "2771",
+          "modelId": "merrimack-warriors",
+          "name": "Merrimack Warriors"
+        }
+      },
+      "context": {
+        "neutralSite": false,
+        "conferenceGame": true,
+        "matchupType": "conference_regular",
+        "eventLabel": null,
+        "venueId": "1218",
+        "venueKey": "id:1218",
+        "venueName": "Lawler Arena",
+        "city": "North Andover",
+        "state": "MA"
+      }
+    }
+  ],
+  "halves": [
+    {
+      "id": "401906776_d09d7620fe6676320e8d599acda29c158824c63d857e9904518a6669b6f3322a",
+      "gameId": "401906776",
+      "season": "2026-27",
+      "startsAt": "2026-12-06T17:00:00Z",
+      "observedAt": "2026-12-06T19:24:40.274063Z",
+      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401906776",
+      "sourceSha256": "540748d0c23b43b3d45d58400e6842f1c6c8925877e58fabe8926f17ab2fc45e",
+      "bothD1": true,
+      "teams": [
+        {
+          "espnId": "261",
+          "points": 20,
+          "fouls": 9,
+          "bonusMinutes": 0,
+          "fga": 27,
+          "fta": 3,
+          "freeThrowsMade": 1,
+          "threeMade": 1,
+          "threeAttempted": 12,
+          "turnovers": 7,
+          "offensiveRebounds": 4
+        },
+        {
+          "espnId": "57",
+          "points": 47,
+          "fouls": 6,
+          "bonusMinutes": 6.366666666666666,
+          "fga": 27,
+          "fta": 12,
+          "freeThrowsMade": 8,
+          "threeMade": 5,
+          "threeAttempted": 10,
+          "turnovers": 3,
+          "offensiveRebounds": 5
+        }
+      ]
+    },
+    {
+      "id": "401909732_e695a5f7fce0c8fc59763dd677c6107b52d5ee0525a7334e3f0bd43ed312f297",
+      "gameId": "401909732",
+      "season": "2026-27",
+      "startsAt": "2026-12-06T18:00:00Z",
+      "observedAt": "2026-12-06T19:24:40.274063Z",
+      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401909732",
+      "sourceSha256": "9e5106f82b679a74595f96f4d63f4f43a7ce5f164f77225533b03fca0615d1fd",
+      "bothD1": true,
+      "teams": [
+        {
+          "espnId": "113",
+          "points": 28,
+          "fouls": 10,
+          "bonusMinutes": 2.55,
+          "fga": 31,
+          "fta": 12,
+          "freeThrowsMade": 8,
+          "threeMade": 2,
+          "threeAttempted": 11,
+          "turnovers": 16,
+          "offensiveRebounds": 13
+        },
+        {
+          "espnId": "154",
+          "points": 53,
+          "fouls": 10,
+          "bonusMinutes": 4.55,
+          "fga": 30,
+          "fta": 8,
+          "freeThrowsMade": 7,
+          "threeMade": 10,
+          "threeAttempted": 15,
+          "turnovers": 9,
+          "offensiveRebounds": 2
+        }
+      ]
+    },
+    {
+      "id": "401912217_d41487ac25f2d7572802e4e2d866d86867f928a8f819e1470110690a476fcf4d",
+      "gameId": "401912217",
+      "season": "2026-27",
+      "startsAt": "2026-12-06T18:00:00Z",
+      "observedAt": "2026-12-06T19:24:40.274063Z",
+      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401912217",
+      "sourceSha256": "d05f1264134b868aaa91e068b71de7e2552351eb105c24342e663a8399ee02d9",
+      "bothD1": true,
+      "teams": [
+        {
+          "espnId": "2116",
+          "points": 43,
+          "fouls": 5,
+          "bonusMinutes": 0,
+          "fga": 34,
+          "fta": 6,
+          "freeThrowsMade": 3,
+          "threeMade": 2,
+          "threeAttempted": 8,
+          "turnovers": 2,
+          "offensiveRebounds": 7
+        },
+        {
+          "espnId": "44",
+          "points": 35,
+          "fouls": 5,
+          "bonusMinutes": 0,
+          "fga": 31,
+          "fta": 2,
+          "freeThrowsMade": 2,
+          "threeMade": 7,
+          "threeAttempted": 17,
+          "turnovers": 4,
+          "offensiveRebounds": 4
+        }
+      ]
+    },
+    {
+      "id": "401918078_ef6d20a1c01e87a0107a2d43a8d78094aed1eced29d70ad8c08774fb3f9ca3ac",
+      "gameId": "401918078",
+      "season": "2026-27",
+      "startsAt": "2026-12-06T18:00:00Z",
+      "observedAt": "2026-12-06T19:24:40.274063Z",
+      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401918078",
+      "sourceSha256": "a5591ed99c5bd5967a82732e4d1c2f98f755ff61a62dd5e10df8adcc7f729367",
+      "bothD1": true,
+      "teams": [
+        {
+          "espnId": "228",
+          "points": 26,
+          "fouls": 6,
+          "bonusMinutes": 3.65,
+          "fga": 26,
+          "fta": 9,
+          "freeThrowsMade": 6,
+          "threeMade": 4,
+          "threeAttempted": 14,
+          "turnovers": 8,
+          "offensiveRebounds": 6
+        },
+        {
+          "espnId": "2330",
+          "points": 23,
+          "fouls": 9,
+          "bonusMinutes": 0,
+          "fga": 25,
+          "fta": 4,
+          "freeThrowsMade": 3,
+          "threeMade": 4,
+          "threeAttempted": 14,
+          "turnovers": 9,
+          "offensiveRebounds": 4
+        }
+      ]
+    },
+    {
+      "id": "401920282_fa52c6a0898115a4c6c30cde71cd79b9802ccd7eb7bed2c9537079b812c85da4",
+      "gameId": "401920282",
+      "season": "2026-27",
+      "startsAt": "2026-12-06T18:00:00Z",
+      "observedAt": "2026-12-06T19:24:40.274063Z",
+      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401920282",
+      "sourceSha256": "c5901819e29d533492c60a5c27a7229ad5d8206c9125950737ec8cb2fef4a3d3",
+      "bothD1": true,
+      "teams": [
+        {
+          "espnId": "116",
+          "points": 31,
+          "fouls": 6,
+          "bonusMinutes": 3.5833333333333335,
+          "fga": 39,
+          "fta": 10,
+          "freeThrowsMade": 6,
+          "threeMade": 1,
+          "threeAttempted": 11,
+          "turnovers": 9,
+          "offensiveRebounds": 16
+        },
+        {
+          "espnId": "2099",
+          "points": 25,
+          "fouls": 9,
+          "bonusMinutes": 0,
+          "fga": 28,
+          "fta": 6,
+          "freeThrowsMade": 4,
+          "threeMade": 3,
+          "threeAttempted": 18,
+          "turnovers": 11,
+          "offensiveRebounds": 5
+        }
+      ]
+    },
+    {
+      "id": "401920749_ad7ccaf63d564cea8426651c4229c6f12deb92fec2c3cb7fd238f6b996fcb97e",
+      "gameId": "401920749",
+      "season": "2026-27",
+      "startsAt": "2026-12-06T18:00:00Z",
+      "observedAt": "2026-12-06T19:24:40.274063Z",
+      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401920749",
+      "sourceSha256": "8bd2d1153d9949aa5b7a0294f2f50bf4fff492d15cbbdf510e18b57f81e7e101",
+      "bothD1": true,
+      "teams": [
+        {
+          "espnId": "111",
+          "points": 36,
+          "fouls": 4,
+          "bonusMinutes": 3.15,
+          "fga": 26,
+          "fta": 10,
+          "freeThrowsMade": 8,
+          "threeMade": 4,
+          "threeAttempted": 9,
+          "turnovers": 8,
+          "offensiveRebounds": 2
+        },
+        {
+          "espnId": "163",
+          "points": 28,
+          "fouls": 8,
+          "bonusMinutes": 0,
+          "fga": 29,
+          "fta": 4,
+          "freeThrowsMade": 1,
+          "threeMade": 3,
+          "threeAttempted": 12,
+          "turnovers": 11,
+          "offensiveRebounds": 5
+        }
+      ]
+    },
+    {
+      "id": "401921194_8b1fc4a3ee79bf9c1ade9a656b9278ed86d03378fbc8b47d88033cabe3615aec",
+      "gameId": "401921194",
+      "season": "2026-27",
+      "startsAt": "2026-12-06T18:00:00Z",
+      "observedAt": "2026-12-06T19:24:40.274063Z",
+      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401921194",
+      "sourceSha256": "56fa22a9fffd73e16e720b0e649d0cfa92936d9cbbb00c408b40c56259eae111",
+      "bothD1": true,
+      "teams": [
+        {
+          "espnId": "2368",
+          "points": 19,
+          "fouls": 5,
+          "bonusMinutes": 0,
+          "fga": 31,
+          "fta": 1,
+          "freeThrowsMade": 0,
+          "threeMade": 3,
+          "threeAttempted": 22,
+          "turnovers": 6,
+          "offensiveRebounds": 7
+        },
+        {
+          "espnId": "314",
+          "points": 22,
+          "fouls": 5,
+          "bonusMinutes": 0,
+          "fga": 27,
+          "fta": 4,
+          "freeThrowsMade": 4,
+          "threeMade": 2,
+          "threeAttempted": 11,
+          "turnovers": 8,
+          "offensiveRebounds": 7
+        }
+      ]
+    },
+    {
+      "id": "401921822_1c557430dbf31d6f1b2aca8732ff1fa1ee067c9ed6500eff21db49bdfb78be61",
+      "gameId": "401921822",
+      "season": "2026-27",
+      "startsAt": "2026-12-06T17:00:00Z",
+      "observedAt": "2026-12-06T19:24:40.274063Z",
+      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401921822",
+      "sourceSha256": "f01cbc04344d96ef5be90adfa65b9c95456592adc405f5b2347d35702926c93d",
+      "bothD1": true,
+      "teams": [
+        {
+          "espnId": "2579",
+          "points": 31,
+          "fouls": 6,
+          "bonusMinutes": 3.8,
+          "fga": 28,
+          "fta": 10,
+          "freeThrowsMade": 9,
+          "threeMade": 2,
+          "threeAttempted": 10,
+          "turnovers": 4,
+          "offensiveRebounds": 5
+        },
+        {
+          "espnId": "2630",
+          "points": 30,
+          "fouls": 9,
+          "bonusMinutes": 0,
+          "fga": 23,
+          "fta": 9,
+          "freeThrowsMade": 9,
+          "threeMade": 1,
+          "threeAttempted": 5,
+          "turnovers": 7,
+          "offensiveRebounds": 1
+        }
+      ]
+    },
+    {
+      "id": "401921881_be265b02388b3a6860f48c0c184524e9e86a5a5c2ea6550d2549cb2a2df7294e",
+      "gameId": "401921881",
+      "season": "2026-27",
+      "startsAt": "2026-12-06T17:00:00Z",
+      "observedAt": "2026-12-06T19:24:40.274063Z",
+      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401921881",
+      "sourceSha256": "3c99b8c0800bd42932b10a142ca61ad858688f77acd697abd63f3971606693a2",
+      "bothD1": true,
+      "teams": [
+        {
+          "espnId": "120",
+          "points": 33,
+          "fouls": 7,
+          "bonusMinutes": 0,
+          "fga": 32,
+          "fta": 8,
+          "freeThrowsMade": 4,
+          "threeMade": 5,
+          "threeAttempted": 13,
+          "turnovers": 5,
+          "offensiveRebounds": 9
+        },
+        {
+          "espnId": "194",
+          "points": 38,
+          "fouls": 6,
+          "bonusMinutes": 1.35,
+          "fga": 27,
+          "fta": 12,
+          "freeThrowsMade": 8,
+          "threeMade": 6,
+          "threeAttempted": 15,
+          "turnovers": 4,
+          "offensiveRebounds": 4
+        }
+      ]
+    },
+    {
+      "id": "401923396_48868830b00d87bbb60b07d5513fb299a067b622e139c521dc7d78f29fe6734c",
+      "gameId": "401923396",
+      "season": "2026-27",
+      "startsAt": "2026-12-06T18:00:00Z",
+      "observedAt": "2026-12-06T19:24:40.274063Z",
+      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401923396",
+      "sourceSha256": "b1e86b9eb9f4c2758a55e63df268225aa2c8a71c84da532198b8c5b05abe6a2d",
+      "bothD1": true,
+      "teams": [
+        {
+          "espnId": "282",
+          "points": 33,
+          "fouls": 13,
+          "bonusMinutes": 5.3,
+          "fga": 25,
+          "fta": 8,
+          "freeThrowsMade": 5,
+          "threeMade": 4,
+          "threeAttempted": 12,
+          "turnovers": 6,
+          "offensiveRebounds": 3
+        },
+        {
+          "espnId": "88",
+          "points": 30,
+          "fouls": 7,
+          "bonusMinutes": 8.65,
+          "fga": 21,
+          "fta": 18,
+          "freeThrowsMade": 14,
+          "threeMade": 2,
+          "threeAttempted": 6,
+          "turnovers": 6,
+          "offensiveRebounds": 6
+        }
+      ]
+    },
+    {
+      "id": "401924766_9596754b072dcd1f09b170e0fa032acd16acc1f6da32f2bf715ee41e782bf978",
+      "gameId": "401924766",
+      "season": "2026-27",
+      "startsAt": "2026-12-06T18:00:00Z",
+      "observedAt": "2026-12-06T19:24:40.274063Z",
+      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401924766",
+      "sourceSha256": "bbb627d1e0c2a40f7de4cc99e7638f7796032fbe8b9c2eedc724d8c637feb6e0",
+      "bothD1": true,
+      "teams": [
+        {
+          "espnId": "2217",
+          "points": 22,
+          "fouls": 4,
+          "bonusMinutes": 0.75,
+          "fga": 28,
+          "fta": 10,
+          "freeThrowsMade": 6,
+          "threeMade": 0,
+          "threeAttempted": 8,
+          "turnovers": 6,
+          "offensiveRebounds": 9
+        },
+        {
+          "espnId": "2771",
+          "points": 36,
+          "fouls": 7,
+          "bonusMinutes": 0,
+          "fga": 26,
+          "fta": 5,
+          "freeThrowsMade": 4,
+          "threeMade": 4,
+          "threeAttempted": 11,
+          "turnovers": 6,
+          "offensiveRebounds": 3
+        }
+      ]
+    }
+  ]
 }
