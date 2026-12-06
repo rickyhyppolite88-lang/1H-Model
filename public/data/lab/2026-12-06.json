@@ -531,7 +531,7 @@
     ]
   },
   "startedAt": "2026-11-05T16:08:14.757Z",
-  "updatedAt": "2026-12-06T19:24:59.043Z",
+  "updatedAt": "2026-12-06T23:08:52.540Z",
   "forecasts": [
     {
       "id": "2026-27_shooting-paper-v6_401906776_v1",
@@ -19214,6 +19214,652 @@
           "name": "California Golden Bears"
         }
       }
+    },
+    {
+      "id": "2026-27_shooting-paper-v6_401906855_v4",
+      "season": "2026-27",
+      "methodId": "shooting-paper-v6",
+      "gameId": "401906855",
+      "gameDate": "2026-12-06",
+      "startsAt": "2026-12-07T00:00:00Z",
+      "recordedAt": "2026-12-06T23:08:52.540Z",
+      "version": 4,
+      "revision": "6c5a35941e1a74b2f6112c7f1573a4af13b1d4b3",
+      "awayTeam": "NC State Wolfpack",
+      "homeTeam": "Tennessee Volunteers",
+      "sportsbook": "draftkings",
+      "line": 67.5,
+      "overPrice": -120,
+      "underPrice": -110,
+      "total": 73.75825180702454,
+      "baselineTotal": 74.0330039639916,
+      "simpleTotal": 73.3980152742464,
+      "paceTotal": 74.29860660619173,
+      "side": "OVER",
+      "signalStrength": 78,
+      "status": "paper_test",
+      "reason": "Isolated component test: 1u paper on the latest usable pre-tip forecast. Saved confidence is a model score, not a win probability. No numerical weights are promoted to Actual.",
+      "bonusMinutes": null,
+      "bonusBaselineMinutes": null,
+      "inputs": {
+        "modelPolicy": "isolated-half-features-v1",
+        "selectionPolicy": "component-paper-v1",
+        "modelPath": "data/lab-feature-models/48ef5a8b550780f393cf8653075b4ebdfee35a2142fbed8078c078a183dc2bbb.json",
+        "baselineFeatureCapturedAt": "2026-12-06T08:07:21.573Z",
+        "statsRetrievedAt": "2026-12-06T08:07:06.904119Z",
+        "entryQuoteCapturedAt": "2026-12-06T23:08:21.889952Z",
+        "quoteCapturedAt": "2026-12-06T23:08:21.889952Z",
+        "marketCheckedAt": "2026-12-06T23:08:21.889952Z",
+        "sourceBoard": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-06",
+        "historyAsOf": "2026-12-06T08:07:31.408Z",
+        "opponentPriorHalves": 4,
+        "shootingPriorAttempts": 50,
+        "scoringWeight": 0.6,
+        "pointCap": 3,
+        "interpretation": "Regress observed three-point conversion toward the earlier league rate while retaining attempt volume; pace/efficiency branch unchanged."
+      },
+      "feature": {
+        "policy": "isolated-half-features-v1",
+        "selectionPolicy": "component-paper-v1",
+        "modelPath": "data/lab-feature-models/48ef5a8b550780f393cf8653075b4ebdfee35a2142fbed8078c078a183dc2bbb.json",
+        "fittedAt": "2026-12-06T08:07:31.408Z",
+        "trainingGames": 1533,
+        "expectedPossessions": 35.24675423045931,
+        "unboundedAdjustment": -0.27475215696706845,
+        "adjustment": -0.27475215696706845,
+        "paperUnits": 1,
+        "away": {
+          "espnId": "152",
+          "games": 9,
+          "currentWeight": 0.5294117647058824,
+          "deltaRate": -0.016058694774976345,
+          "weightedPoints": -0.1797935933632931
+        },
+        "home": {
+          "espnId": "2633",
+          "games": 9,
+          "currentWeight": 0.5294117647058824,
+          "deltaRate": -0.008481451205560778,
+          "weightedPoints": -0.09495856360377536
+        }
+      },
+      "participants": {
+        "away": {
+          "espnId": "152",
+          "modelId": "nc-state-wolfpack",
+          "name": "NC State Wolfpack"
+        },
+        "home": {
+          "espnId": "2633",
+          "modelId": "tennessee-volunteers",
+          "name": "Tennessee Volunteers"
+        }
+      }
+    },
+    {
+      "id": "2026-27_market-paper-v3_401906855_v4",
+      "season": "2026-27",
+      "methodId": "market-paper-v3",
+      "gameId": "401906855",
+      "gameDate": "2026-12-06",
+      "startsAt": "2026-12-07T00:00:00Z",
+      "recordedAt": "2026-12-06T23:08:52.540Z",
+      "version": 4,
+      "revision": "6c5a35941e1a74b2f6112c7f1573a4af13b1d4b3",
+      "awayTeam": "NC State Wolfpack",
+      "homeTeam": "Tennessee Volunteers",
+      "sportsbook": "draftkings",
+      "line": 67.5,
+      "overPrice": -120,
+      "underPrice": -110,
+      "total": 74.0330039639916,
+      "baselineTotal": 74.0330039639916,
+      "simpleTotal": 73.85593553585818,
+      "paceTotal": 74.29860660619173,
+      "side": "OVER",
+      "signalStrength": 53,
+      "status": "paper_test",
+      "reason": "1u paper trial on every usable pregame forecast; latest usable pre-tip snapshot counts once. No estimated-return or final-15-minute selection gate. Research only, not a qualified bet.",
+      "bonusMinutes": null,
+      "bonusBaselineMinutes": null,
+      "inputs": {
+        "quoteCapturedAt": "2026-12-06T23:08:21.889952Z",
+        "entryQuoteCapturedAt": "2026-12-06T23:08:21.889952Z",
+        "modelPolicy": "market-offset-ridge20-v1",
+        "paperPolicy": "lab-flat-paper-v1",
+        "sourceBoard": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-06",
+        "minimumExpectedReturn": null,
+        "selectionPolicy": "all-usable-paper-v1",
+        "refereeAttribution": "Crew and games-worked associations; individual caller unavailable."
+      },
+      "research": {
+        "selectionPolicy": "all-usable-paper-v1",
+        "modelPath": "data/lab-research-models/c51bb56e8e78dbddddac46cf6d5ee7f1f2be25295d58f9ca15599bb07ddc32b2.json",
+        "fittedAt": "2026-12-06T08:07:31.408Z",
+        "trainingGames": 1208,
+        "probability": 0.5299436712103346,
+        "marketProbability": 0.5101214574898786,
+        "expectedReturn": -0.028436602781053255,
+        "paperUnits": 1,
+        "crewAssignmentId": null,
+        "crewObservedAt": null,
+        "crew": [],
+        "refereePointsEquivalent": null,
+        "refereeBaselineProbability": 0.5299436712103346
+      },
+      "participants": {
+        "away": {
+          "espnId": "152",
+          "modelId": "nc-state-wolfpack",
+          "name": "NC State Wolfpack"
+        },
+        "home": {
+          "espnId": "2633",
+          "modelId": "tennessee-volunteers",
+          "name": "Tennessee Volunteers"
+        }
+      }
+    },
+    {
+      "id": "2026-27_referee-paper-v4_401906855_v4",
+      "season": "2026-27",
+      "methodId": "referee-paper-v4",
+      "gameId": "401906855",
+      "gameDate": "2026-12-06",
+      "startsAt": "2026-12-07T00:00:00Z",
+      "recordedAt": "2026-12-06T23:08:52.540Z",
+      "version": 4,
+      "revision": "6c5a35941e1a74b2f6112c7f1573a4af13b1d4b3",
+      "awayTeam": "NC State Wolfpack",
+      "homeTeam": "Tennessee Volunteers",
+      "sportsbook": "draftkings",
+      "line": 67.5,
+      "overPrice": -120,
+      "underPrice": -110,
+      "total": 74.0330039639916,
+      "baselineTotal": 74.0330039639916,
+      "simpleTotal": 73.85593553585818,
+      "paceTotal": 74.29860660619173,
+      "side": "OVER",
+      "signalStrength": null,
+      "status": "data_gap",
+      "reason": "The referee crew has not been verified before tipoff in the latest successful source check.",
+      "bonusMinutes": null,
+      "bonusBaselineMinutes": null,
+      "inputs": {
+        "quoteCapturedAt": "2026-12-06T23:08:21.889952Z",
+        "entryQuoteCapturedAt": "2026-12-06T23:08:21.889952Z",
+        "modelPolicy": "market-offset-ridge20-v1",
+        "paperPolicy": "lab-flat-paper-v1",
+        "sourceBoard": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-06",
+        "minimumExpectedReturn": null,
+        "selectionPolicy": "all-usable-paper-v1",
+        "refereeAttribution": "Crew and games-worked associations; individual caller unavailable."
+      },
+      "research": {
+        "selectionPolicy": "all-usable-paper-v1",
+        "modelPath": "data/lab-research-models/c51bb56e8e78dbddddac46cf6d5ee7f1f2be25295d58f9ca15599bb07ddc32b2.json",
+        "fittedAt": "2026-12-06T08:07:31.408Z",
+        "trainingGames": 1208,
+        "probability": null,
+        "marketProbability": 0.5101214574898786,
+        "expectedReturn": null,
+        "paperUnits": 0,
+        "crewAssignmentId": null,
+        "crewObservedAt": null,
+        "crew": [],
+        "refereePointsEquivalent": null,
+        "refereeBaselineProbability": 0.5299436712103346
+      },
+      "participants": {
+        "away": {
+          "espnId": "152",
+          "modelId": "nc-state-wolfpack",
+          "name": "NC State Wolfpack"
+        },
+        "home": {
+          "espnId": "2633",
+          "modelId": "tennessee-volunteers",
+          "name": "Tennessee Volunteers"
+        }
+      }
+    },
+    {
+      "id": "2026-27_shooting-paper-v6_401925868_v4",
+      "season": "2026-27",
+      "methodId": "shooting-paper-v6",
+      "gameId": "401925868",
+      "gameDate": "2026-12-06",
+      "startsAt": "2026-12-07T00:00:00Z",
+      "recordedAt": "2026-12-06T23:08:52.540Z",
+      "version": 4,
+      "revision": "6c5a35941e1a74b2f6112c7f1573a4af13b1d4b3",
+      "awayTeam": "Tulsa Golden Hurricane",
+      "homeTeam": "Missouri State Bears",
+      "sportsbook": "draftkings",
+      "line": 65.5,
+      "overPrice": -115,
+      "underPrice": -115,
+      "total": 71.3092783148751,
+      "baselineTotal": 71.69054273172222,
+      "simpleTotal": 69.64628694425559,
+      "paceTotal": 73.80376537080433,
+      "side": "OVER",
+      "signalStrength": 73,
+      "status": "paper_test",
+      "reason": "Isolated component test: 1u paper on the latest usable pre-tip forecast. Saved confidence is a model score, not a win probability. No numerical weights are promoted to Actual.",
+      "bonusMinutes": null,
+      "bonusBaselineMinutes": null,
+      "inputs": {
+        "modelPolicy": "isolated-half-features-v1",
+        "selectionPolicy": "component-paper-v1",
+        "modelPath": "data/lab-feature-models/48ef5a8b550780f393cf8653075b4ebdfee35a2142fbed8078c078a183dc2bbb.json",
+        "baselineFeatureCapturedAt": "2026-12-06T08:07:21.573Z",
+        "statsRetrievedAt": "2026-12-06T08:07:06.904119Z",
+        "entryQuoteCapturedAt": "2026-12-06T23:08:21.889952Z",
+        "quoteCapturedAt": "2026-12-06T23:08:21.889952Z",
+        "marketCheckedAt": "2026-12-06T23:08:21.889952Z",
+        "sourceBoard": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-06",
+        "historyAsOf": "2026-12-06T08:07:31.408Z",
+        "opponentPriorHalves": 4,
+        "shootingPriorAttempts": 50,
+        "scoringWeight": 0.6,
+        "pointCap": 3,
+        "interpretation": "Regress observed three-point conversion toward the earlier league rate while retaining attempt volume; pace/efficiency branch unchanged."
+      },
+      "feature": {
+        "policy": "isolated-half-features-v1",
+        "selectionPolicy": "component-paper-v1",
+        "modelPath": "data/lab-feature-models/48ef5a8b550780f393cf8653075b4ebdfee35a2142fbed8078c078a183dc2bbb.json",
+        "fittedAt": "2026-12-06T08:07:31.408Z",
+        "trainingGames": 1533,
+        "expectedPossessions": 35.26459397663175,
+        "unboundedAdjustment": -0.3812644168471221,
+        "adjustment": -0.3812644168471221,
+        "paperUnits": 1,
+        "away": {
+          "espnId": "202",
+          "games": 7,
+          "currentWeight": 0.5294117647058824,
+          "deltaRate": -0.016686915590351438,
+          "weightedPoints": -0.18692173154628097
+        },
+        "home": {
+          "espnId": "2623",
+          "games": 4,
+          "currentWeight": 0.5,
+          "deltaRate": -0.018369953484565212,
+          "weightedPoints": -0.19434268530084114
+        }
+      },
+      "participants": {
+        "away": {
+          "espnId": "202",
+          "modelId": "tulsa-golden-hurricane",
+          "name": "Tulsa Golden Hurricane"
+        },
+        "home": {
+          "espnId": "2623",
+          "modelId": "missouri-st-bears",
+          "name": "Missouri State Bears"
+        }
+      }
+    },
+    {
+      "id": "2026-27_market-paper-v3_401925868_v4",
+      "season": "2026-27",
+      "methodId": "market-paper-v3",
+      "gameId": "401925868",
+      "gameDate": "2026-12-06",
+      "startsAt": "2026-12-07T00:00:00Z",
+      "recordedAt": "2026-12-06T23:08:52.540Z",
+      "version": 4,
+      "revision": "6c5a35941e1a74b2f6112c7f1573a4af13b1d4b3",
+      "awayTeam": "Tulsa Golden Hurricane",
+      "homeTeam": "Missouri State Bears",
+      "sportsbook": "draftkings",
+      "line": 65.5,
+      "overPrice": -115,
+      "underPrice": -115,
+      "total": 71.69054273172222,
+      "baselineTotal": 71.69054273172222,
+      "simpleTotal": 70.28172763900079,
+      "paceTotal": 73.80376537080433,
+      "side": "OVER",
+      "signalStrength": 53.4,
+      "status": "paper_test",
+      "reason": "1u paper trial on every usable pregame forecast; latest usable pre-tip snapshot counts once. No estimated-return or final-15-minute selection gate. Research only, not a qualified bet.",
+      "bonusMinutes": null,
+      "bonusBaselineMinutes": null,
+      "inputs": {
+        "quoteCapturedAt": "2026-12-06T23:08:21.889952Z",
+        "entryQuoteCapturedAt": "2026-12-06T23:08:21.889952Z",
+        "modelPolicy": "market-offset-ridge20-v1",
+        "paperPolicy": "lab-flat-paper-v1",
+        "sourceBoard": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-06",
+        "minimumExpectedReturn": null,
+        "selectionPolicy": "all-usable-paper-v1",
+        "refereeAttribution": "Crew and games-worked associations; individual caller unavailable."
+      },
+      "research": {
+        "selectionPolicy": "all-usable-paper-v1",
+        "modelPath": "data/lab-research-models/c51bb56e8e78dbddddac46cf6d5ee7f1f2be25295d58f9ca15599bb07ddc32b2.json",
+        "fittedAt": "2026-12-06T08:07:31.408Z",
+        "trainingGames": 1208,
+        "probability": 0.5343934365721218,
+        "marketProbability": 0.5,
+        "expectedReturn": -0.0009166185825549289,
+        "paperUnits": 1,
+        "crewAssignmentId": null,
+        "crewObservedAt": null,
+        "crew": [],
+        "refereePointsEquivalent": null,
+        "refereeBaselineProbability": 0.5343934365721218
+      },
+      "participants": {
+        "away": {
+          "espnId": "202",
+          "modelId": "tulsa-golden-hurricane",
+          "name": "Tulsa Golden Hurricane"
+        },
+        "home": {
+          "espnId": "2623",
+          "modelId": "missouri-st-bears",
+          "name": "Missouri State Bears"
+        }
+      }
+    },
+    {
+      "id": "2026-27_referee-paper-v4_401925868_v4",
+      "season": "2026-27",
+      "methodId": "referee-paper-v4",
+      "gameId": "401925868",
+      "gameDate": "2026-12-06",
+      "startsAt": "2026-12-07T00:00:00Z",
+      "recordedAt": "2026-12-06T23:08:52.540Z",
+      "version": 4,
+      "revision": "6c5a35941e1a74b2f6112c7f1573a4af13b1d4b3",
+      "awayTeam": "Tulsa Golden Hurricane",
+      "homeTeam": "Missouri State Bears",
+      "sportsbook": "draftkings",
+      "line": 65.5,
+      "overPrice": -115,
+      "underPrice": -115,
+      "total": 71.69054273172222,
+      "baselineTotal": 71.69054273172222,
+      "simpleTotal": 70.28172763900079,
+      "paceTotal": 73.80376537080433,
+      "side": "OVER",
+      "signalStrength": 56.7,
+      "status": "paper_test",
+      "reason": "1u paper trial on every usable pregame forecast; latest usable pre-tip snapshot counts once. No estimated-return or final-15-minute selection gate. Research only, not a qualified bet.",
+      "bonusMinutes": null,
+      "bonusBaselineMinutes": null,
+      "inputs": {
+        "quoteCapturedAt": "2026-12-06T23:08:21.889952Z",
+        "entryQuoteCapturedAt": "2026-12-06T23:08:21.889952Z",
+        "modelPolicy": "market-offset-ridge20-v1",
+        "paperPolicy": "lab-flat-paper-v1",
+        "sourceBoard": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-06",
+        "minimumExpectedReturn": null,
+        "selectionPolicy": "all-usable-paper-v1",
+        "refereeAttribution": "Crew and games-worked associations; individual caller unavailable."
+      },
+      "research": {
+        "selectionPolicy": "all-usable-paper-v1",
+        "modelPath": "data/lab-research-models/c51bb56e8e78dbddddac46cf6d5ee7f1f2be25295d58f9ca15599bb07ddc32b2.json",
+        "fittedAt": "2026-12-06T08:07:31.408Z",
+        "trainingGames": 1208,
+        "probability": 0.5672544929096194,
+        "marketProbability": 0.5,
+        "expectedReturn": 0.060519269352766636,
+        "paperUnits": 1,
+        "crewAssignmentId": "crew:af95084439ae81549c7a9bc861e92397262a8f8f45526968fa54dafce4385507",
+        "crewObservedAt": "2026-12-06T23:08:40.249637Z",
+        "crew": [
+          {
+            "id": "name:kyle bowen",
+            "name": "Kyle Bowen",
+            "pricedGames": 6,
+            "pointsAssociation": -0.44783417120033053
+          },
+          {
+            "id": "name:owen shortt",
+            "name": "Owen Shortt",
+            "pricedGames": 18,
+            "pointsAssociation": 0.6860245959572164
+          },
+          {
+            "id": "name:shane land",
+            "name": "Shane Land",
+            "pricedGames": 14,
+            "pointsAssociation": 2.3577860866817635
+          }
+        ],
+        "refereePointsEquivalent": 0.8653255038128832,
+        "refereeBaselineProbability": 0.5343934365721218
+      },
+      "participants": {
+        "away": {
+          "espnId": "202",
+          "modelId": "tulsa-golden-hurricane",
+          "name": "Tulsa Golden Hurricane"
+        },
+        "home": {
+          "espnId": "2623",
+          "modelId": "missouri-st-bears",
+          "name": "Missouri State Bears"
+        }
+      }
+    },
+    {
+      "id": "2026-27_shooting-paper-v6_401918059_v4",
+      "season": "2026-27",
+      "methodId": "shooting-paper-v6",
+      "gameId": "401918059",
+      "gameDate": "2026-12-06",
+      "startsAt": "2026-12-07T01:00:00Z",
+      "recordedAt": "2026-12-06T23:08:52.540Z",
+      "version": 4,
+      "revision": "6c5a35941e1a74b2f6112c7f1573a4af13b1d4b3",
+      "awayTeam": "Vanderbilt Commodores",
+      "homeTeam": "California Golden Bears",
+      "sportsbook": "draftkings",
+      "line": 71.5,
+      "overPrice": -115,
+      "underPrice": -115,
+      "total": 76.59370232995418,
+      "baselineTotal": 76.81096048132771,
+      "simpleTotal": 77.41854449925523,
+      "paceTotal": 75.3564390760026,
+      "side": "OVER",
+      "signalStrength": 64,
+      "status": "paper_test",
+      "reason": "Isolated component test: 1u paper on the latest usable pre-tip forecast. Saved confidence is a model score, not a win probability. No numerical weights are promoted to Actual.",
+      "bonusMinutes": null,
+      "bonusBaselineMinutes": null,
+      "inputs": {
+        "modelPolicy": "isolated-half-features-v1",
+        "selectionPolicy": "component-paper-v1",
+        "modelPath": "data/lab-feature-models/48ef5a8b550780f393cf8653075b4ebdfee35a2142fbed8078c078a183dc2bbb.json",
+        "baselineFeatureCapturedAt": "2026-12-06T08:07:21.573Z",
+        "statsRetrievedAt": "2026-12-06T08:07:06.904119Z",
+        "entryQuoteCapturedAt": "2026-12-06T23:08:21.889952Z",
+        "quoteCapturedAt": "2026-12-06T23:08:21.889952Z",
+        "marketCheckedAt": "2026-12-06T23:08:21.889952Z",
+        "sourceBoard": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-06",
+        "historyAsOf": "2026-12-06T08:07:31.408Z",
+        "opponentPriorHalves": 4,
+        "shootingPriorAttempts": 50,
+        "scoringWeight": 0.6,
+        "pointCap": 3,
+        "interpretation": "Regress observed three-point conversion toward the earlier league rate while retaining attempt volume; pace/efficiency branch unchanged."
+      },
+      "feature": {
+        "policy": "isolated-half-features-v1",
+        "selectionPolicy": "component-paper-v1",
+        "modelPath": "data/lab-feature-models/48ef5a8b550780f393cf8653075b4ebdfee35a2142fbed8078c078a183dc2bbb.json",
+        "fittedAt": "2026-12-06T08:07:31.408Z",
+        "trainingGames": 1533,
+        "expectedPossessions": 35.75616599516519,
+        "unboundedAdjustment": -0.21725815137353083,
+        "adjustment": -0.21725815137353083,
+        "paperUnits": 1,
+        "away": {
+          "espnId": "238",
+          "games": 8,
+          "currentWeight": 0.5294117647058824,
+          "deltaRate": -0.003567921423876824,
+          "weightedPoints": -0.04052388410148045
+        },
+        "home": {
+          "espnId": "25",
+          "games": 8,
+          "currentWeight": 0.5294117647058824,
+          "deltaRate": -0.015560551327065032,
+          "weightedPoints": -0.17673426727205038
+        }
+      },
+      "participants": {
+        "away": {
+          "espnId": "238",
+          "modelId": "vanderbilt-commodores",
+          "name": "Vanderbilt Commodores"
+        },
+        "home": {
+          "espnId": "25",
+          "modelId": "california-golden-bears",
+          "name": "California Golden Bears"
+        }
+      }
+    },
+    {
+      "id": "2026-27_market-paper-v3_401918059_v4",
+      "season": "2026-27",
+      "methodId": "market-paper-v3",
+      "gameId": "401918059",
+      "gameDate": "2026-12-06",
+      "startsAt": "2026-12-07T01:00:00Z",
+      "recordedAt": "2026-12-06T23:08:52.540Z",
+      "version": 4,
+      "revision": "6c5a35941e1a74b2f6112c7f1573a4af13b1d4b3",
+      "awayTeam": "Vanderbilt Commodores",
+      "homeTeam": "California Golden Bears",
+      "sportsbook": "draftkings",
+      "line": 71.5,
+      "overPrice": -115,
+      "underPrice": -115,
+      "total": 76.81096048132771,
+      "baselineTotal": 76.81096048132771,
+      "simpleTotal": 77.78064141821112,
+      "paceTotal": 75.3564390760026,
+      "side": "OVER",
+      "signalStrength": 53.7,
+      "status": "paper_test",
+      "reason": "1u paper trial on every usable pregame forecast; latest usable pre-tip snapshot counts once. No estimated-return or final-15-minute selection gate. Research only, not a qualified bet.",
+      "bonusMinutes": null,
+      "bonusBaselineMinutes": null,
+      "inputs": {
+        "quoteCapturedAt": "2026-12-06T23:08:21.889952Z",
+        "entryQuoteCapturedAt": "2026-12-06T23:08:21.889952Z",
+        "modelPolicy": "market-offset-ridge20-v1",
+        "paperPolicy": "lab-flat-paper-v1",
+        "sourceBoard": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-06",
+        "minimumExpectedReturn": null,
+        "selectionPolicy": "all-usable-paper-v1",
+        "refereeAttribution": "Crew and games-worked associations; individual caller unavailable."
+      },
+      "research": {
+        "selectionPolicy": "all-usable-paper-v1",
+        "modelPath": "data/lab-research-models/c51bb56e8e78dbddddac46cf6d5ee7f1f2be25295d58f9ca15599bb07ddc32b2.json",
+        "fittedAt": "2026-12-06T08:07:31.408Z",
+        "trainingGames": 1208,
+        "probability": 0.5368852387625226,
+        "marketProbability": 0.5,
+        "expectedReturn": 0.003741968121237893,
+        "paperUnits": 1,
+        "crewAssignmentId": null,
+        "crewObservedAt": null,
+        "crew": [],
+        "refereePointsEquivalent": null,
+        "refereeBaselineProbability": 0.5368852387625226
+      },
+      "participants": {
+        "away": {
+          "espnId": "238",
+          "modelId": "vanderbilt-commodores",
+          "name": "Vanderbilt Commodores"
+        },
+        "home": {
+          "espnId": "25",
+          "modelId": "california-golden-bears",
+          "name": "California Golden Bears"
+        }
+      }
+    },
+    {
+      "id": "2026-27_referee-paper-v4_401918059_v4",
+      "season": "2026-27",
+      "methodId": "referee-paper-v4",
+      "gameId": "401918059",
+      "gameDate": "2026-12-06",
+      "startsAt": "2026-12-07T01:00:00Z",
+      "recordedAt": "2026-12-06T23:08:52.540Z",
+      "version": 4,
+      "revision": "6c5a35941e1a74b2f6112c7f1573a4af13b1d4b3",
+      "awayTeam": "Vanderbilt Commodores",
+      "homeTeam": "California Golden Bears",
+      "sportsbook": "draftkings",
+      "line": 71.5,
+      "overPrice": -115,
+      "underPrice": -115,
+      "total": 76.81096048132771,
+      "baselineTotal": 76.81096048132771,
+      "simpleTotal": 77.78064141821112,
+      "paceTotal": 75.3564390760026,
+      "side": "OVER",
+      "signalStrength": null,
+      "status": "data_gap",
+      "reason": "The referee crew has not been verified before tipoff in the latest successful source check.",
+      "bonusMinutes": null,
+      "bonusBaselineMinutes": null,
+      "inputs": {
+        "quoteCapturedAt": "2026-12-06T23:08:21.889952Z",
+        "entryQuoteCapturedAt": "2026-12-06T23:08:21.889952Z",
+        "modelPolicy": "market-offset-ridge20-v1",
+        "paperPolicy": "lab-flat-paper-v1",
+        "sourceBoard": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-06",
+        "minimumExpectedReturn": null,
+        "selectionPolicy": "all-usable-paper-v1",
+        "refereeAttribution": "Crew and games-worked associations; individual caller unavailable."
+      },
+      "research": {
+        "selectionPolicy": "all-usable-paper-v1",
+        "modelPath": "data/lab-research-models/c51bb56e8e78dbddddac46cf6d5ee7f1f2be25295d58f9ca15599bb07ddc32b2.json",
+        "fittedAt": "2026-12-06T08:07:31.408Z",
+        "trainingGames": 1208,
+        "probability": null,
+        "marketProbability": 0.5,
+        "expectedReturn": null,
+        "paperUnits": 0,
+        "crewAssignmentId": null,
+        "crewObservedAt": null,
+        "crew": [],
+        "refereePointsEquivalent": null,
+        "refereeBaselineProbability": 0.5368852387625226
+      },
+      "participants": {
+        "away": {
+          "espnId": "238",
+          "modelId": "vanderbilt-commodores",
+          "name": "Vanderbilt Commodores"
+        },
+        "home": {
+          "espnId": "25",
+          "modelId": "california-golden-bears",
+          "name": "California Golden Bears"
+        }
+      }
     }
   ],
   "results": [
@@ -19589,6 +20235,890 @@
         "venueName": "Lawler Arena",
         "city": "North Andover",
         "state": "MA"
+      }
+    },
+    {
+      "id": "2026-27:401911257_result1",
+      "season": "2026-27",
+      "gameId": "401911257",
+      "observedAt": "2026-12-06T23:08:46.616Z",
+      "sourceCapturedAt": "2026-12-06T23:08:20.773999Z",
+      "startsAt": "2026-12-06T19:00:00Z",
+      "awayPoints": 41,
+      "homePoints": 48,
+      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard?dates=20261206&groups=50&limit=1000",
+      "participants": {
+        "away": {
+          "espnId": "2546",
+          "modelId": "se-missouri-st-redhawks",
+          "name": "Southeast Missouri State Redhawks"
+        },
+        "home": {
+          "espnId": "139",
+          "modelId": "saint-louis-billikens",
+          "name": "Saint Louis Billikens"
+        }
+      },
+      "context": {
+        "neutralSite": false,
+        "conferenceGame": false,
+        "matchupType": "nonconference_regular",
+        "eventLabel": null,
+        "venueId": "1947",
+        "venueKey": "id:1947",
+        "venueName": "Chaifetz Arena",
+        "city": "St. Louis",
+        "state": "MO"
+      }
+    },
+    {
+      "id": "2026-27:401911340_result1",
+      "season": "2026-27",
+      "gameId": "401911340",
+      "observedAt": "2026-12-06T23:08:46.616Z",
+      "sourceCapturedAt": "2026-12-06T23:08:20.773999Z",
+      "startsAt": "2026-12-06T19:00:00Z",
+      "awayPoints": 33,
+      "homePoints": 46,
+      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard?dates=20261206&groups=50&limit=1000",
+      "participants": {
+        "away": {
+          "espnId": "2426",
+          "modelId": "navy-midshipmen",
+          "name": "Navy Midshipmen"
+        },
+        "home": {
+          "espnId": "2005",
+          "modelId": "air-force-falcons",
+          "name": "Air Force Falcons"
+        }
+      },
+      "context": {
+        "neutralSite": false,
+        "conferenceGame": false,
+        "matchupType": "nonconference_regular",
+        "eventLabel": null,
+        "venueId": "2014",
+        "venueKey": "id:2014",
+        "venueName": "Clune Arena",
+        "city": "Colorado Springs",
+        "state": "CO"
+      }
+    },
+    {
+      "id": "2026-27:401919009_result1",
+      "season": "2026-27",
+      "gameId": "401919009",
+      "observedAt": "2026-12-06T23:08:46.616Z",
+      "sourceCapturedAt": "2026-12-06T23:08:20.773999Z",
+      "startsAt": "2026-12-06T19:00:00Z",
+      "awayPoints": 36,
+      "homePoints": 31,
+      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard?dates=20261206&groups=50&limit=1000",
+      "participants": {
+        "away": {
+          "espnId": "309",
+          "modelId": "ul-lafayette-ragin-cajuns",
+          "name": "Louisiana Ragin' Cajuns"
+        },
+        "home": {
+          "espnId": "2655",
+          "modelId": "tulane-green-wave",
+          "name": "Tulane Green Wave"
+        }
+      },
+      "context": {
+        "neutralSite": false,
+        "conferenceGame": false,
+        "matchupType": "nonconference_regular",
+        "eventLabel": null,
+        "venueId": "2048",
+        "venueKey": "id:2048",
+        "venueName": "Avron B. Fogelman Arena in the Devlin Fieldhouse",
+        "city": "New Orleans",
+        "state": "LA"
+      }
+    },
+    {
+      "id": "2026-27:401920240_result1",
+      "season": "2026-27",
+      "gameId": "401920240",
+      "observedAt": "2026-12-06T23:08:46.616Z",
+      "sourceCapturedAt": "2026-12-06T23:08:20.773999Z",
+      "startsAt": "2026-12-06T19:00:00Z",
+      "awayPoints": 27,
+      "homePoints": 43,
+      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard?dates=20261206&groups=50&limit=1000",
+      "participants": {
+        "away": {
+          "espnId": "274",
+          "modelId": null,
+          "name": "Maine Maritime Mariners"
+        },
+        "home": {
+          "espnId": "159",
+          "modelId": "dartmouth-big-green",
+          "name": "Dartmouth Big Green"
+        }
+      },
+      "context": {
+        "neutralSite": false,
+        "conferenceGame": false,
+        "matchupType": "nonconference_regular",
+        "eventLabel": null,
+        "venueId": "2004",
+        "venueKey": "id:2004",
+        "venueName": "Leede Arena",
+        "city": "Hanover",
+        "state": "NH"
+      }
+    },
+    {
+      "id": "2026-27:401920417_result1",
+      "season": "2026-27",
+      "gameId": "401920417",
+      "observedAt": "2026-12-06T23:08:46.616Z",
+      "sourceCapturedAt": "2026-12-06T23:08:20.773999Z",
+      "startsAt": "2026-12-06T19:00:00Z",
+      "awayPoints": 24,
+      "homePoints": 60,
+      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard?dates=20261206&groups=50&limit=1000",
+      "participants": {
+        "away": {
+          "espnId": "108807",
+          "modelId": null,
+          "name": "William Peace Pacers"
+        },
+        "home": {
+          "espnId": "2272",
+          "modelId": "high-point-panthers",
+          "name": "High Point Panthers"
+        }
+      },
+      "context": {
+        "neutralSite": false,
+        "conferenceGame": false,
+        "matchupType": "nonconference_regular",
+        "eventLabel": null,
+        "venueId": "7116",
+        "venueKey": "id:7116",
+        "venueName": "Qubein Center",
+        "city": "High Point",
+        "state": "NC"
+      }
+    },
+    {
+      "id": "2026-27:401921144_result1",
+      "season": "2026-27",
+      "gameId": "401921144",
+      "observedAt": "2026-12-06T23:08:46.616Z",
+      "sourceCapturedAt": "2026-12-06T23:08:20.773999Z",
+      "startsAt": "2026-12-06T19:00:00Z",
+      "awayPoints": 29,
+      "homePoints": 49,
+      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard?dates=20261206&groups=50&limit=1000",
+      "participants": {
+        "away": {
+          "espnId": "286",
+          "modelId": null,
+          "name": "North Carolina Wesleyan Battling Bishops"
+        },
+        "home": {
+          "espnId": "2210",
+          "modelId": "elon-university-phoenix",
+          "name": "Elon Phoenix"
+        }
+      },
+      "context": {
+        "neutralSite": false,
+        "conferenceGame": false,
+        "matchupType": "nonconference_regular",
+        "eventLabel": null,
+        "venueId": "5725",
+        "venueKey": "id:5725",
+        "venueName": "Schar Center",
+        "city": "Elon",
+        "state": "NC"
+      }
+    },
+    {
+      "id": "2026-27:401922294_result1",
+      "season": "2026-27",
+      "gameId": "401922294",
+      "observedAt": "2026-12-06T23:08:46.616Z",
+      "sourceCapturedAt": "2026-12-06T23:08:20.773999Z",
+      "startsAt": "2026-12-06T19:00:00Z",
+      "awayPoints": 26,
+      "homePoints": 54,
+      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard?dates=20261206&groups=50&limit=1000",
+      "participants": {
+        "away": {
+          "espnId": "484",
+          "modelId": null,
+          "name": "Alice Lloyd Eagles"
+        },
+        "home": {
+          "espnId": "2427",
+          "modelId": "unc-asheville-bulldogs",
+          "name": "UNC Asheville Bulldogs"
+        }
+      },
+      "context": {
+        "neutralSite": false,
+        "conferenceGame": false,
+        "matchupType": "nonconference_regular",
+        "eventLabel": null,
+        "venueId": "2609",
+        "venueKey": "id:2609",
+        "venueName": "Kimmel Arena",
+        "city": "Asheville",
+        "state": "NC"
+      }
+    },
+    {
+      "id": "2026-27:401924846_result1",
+      "season": "2026-27",
+      "gameId": "401924846",
+      "observedAt": "2026-12-06T23:08:46.616Z",
+      "sourceCapturedAt": "2026-12-06T23:08:20.773999Z",
+      "startsAt": "2026-12-06T19:00:00Z",
+      "awayPoints": 29,
+      "homePoints": 36,
+      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard?dates=20261206&groups=50&limit=1000",
+      "participants": {
+        "away": {
+          "espnId": "2520",
+          "modelId": "rider-broncs",
+          "name": "Rider Broncs"
+        },
+        "home": {
+          "espnId": "315",
+          "modelId": "niagara-purple-eagles",
+          "name": "Niagara Purple Eagles"
+        }
+      },
+      "context": {
+        "neutralSite": false,
+        "conferenceGame": true,
+        "matchupType": "conference_regular",
+        "eventLabel": null,
+        "venueId": "2177",
+        "venueKey": "id:2177",
+        "venueName": "Gallagher Center",
+        "city": "Niagara Falls",
+        "state": "NY"
+      }
+    },
+    {
+      "id": "2026-27:401924860_result1",
+      "season": "2026-27",
+      "gameId": "401924860",
+      "observedAt": "2026-12-06T23:08:46.616Z",
+      "sourceCapturedAt": "2026-12-06T23:08:20.773999Z",
+      "startsAt": "2026-12-06T19:00:00Z",
+      "awayPoints": 51,
+      "homePoints": 29,
+      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard?dates=20261206&groups=50&limit=1000",
+      "participants": {
+        "away": {
+          "espnId": "2561",
+          "modelId": "siena-saints",
+          "name": "Siena Saints"
+        },
+        "home": {
+          "espnId": "2514",
+          "modelId": "quinnipiac-bobcats",
+          "name": "Quinnipiac Bobcats"
+        }
+      },
+      "context": {
+        "neutralSite": false,
+        "conferenceGame": true,
+        "matchupType": "conference_regular",
+        "eventLabel": null,
+        "venueId": "1907",
+        "venueKey": "id:1907",
+        "venueName": "M&T Bank Arena",
+        "city": "Hamden",
+        "state": "CT"
+      }
+    },
+    {
+      "id": "2026-27:401924878_result1",
+      "season": "2026-27",
+      "gameId": "401924878",
+      "observedAt": "2026-12-06T23:08:46.616Z",
+      "sourceCapturedAt": "2026-12-06T23:08:20.773999Z",
+      "startsAt": "2026-12-06T19:00:00Z",
+      "awayPoints": 34,
+      "homePoints": 37,
+      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard?dates=20261206&groups=50&limit=1000",
+      "participants": {
+        "away": {
+          "espnId": "2529",
+          "modelId": "sacred-heart-pioneers",
+          "name": "Sacred Heart Pioneers"
+        },
+        "home": {
+          "espnId": "2612",
+          "modelId": "saint-peters-peacocks",
+          "name": "Saint Peter's Peacocks"
+        }
+      },
+      "context": {
+        "neutralSite": false,
+        "conferenceGame": true,
+        "matchupType": "conference_regular",
+        "eventLabel": null,
+        "venueId": "1963",
+        "venueKey": "id:1963",
+        "venueName": "Yanitelli Center",
+        "city": "Jersey City",
+        "state": "NJ"
+      }
+    },
+    {
+      "id": "2026-27:401925776_result1",
+      "season": "2026-27",
+      "gameId": "401925776",
+      "observedAt": "2026-12-06T23:08:46.616Z",
+      "sourceCapturedAt": "2026-12-06T23:08:20.773999Z",
+      "startsAt": "2026-12-06T19:00:00Z",
+      "awayPoints": 51,
+      "homePoints": 45,
+      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard?dates=20261206&groups=50&limit=1000",
+      "participants": {
+        "away": {
+          "espnId": "2166",
+          "modelId": "davidson-wildcats",
+          "name": "Davidson Wildcats"
+        },
+        "home": {
+          "espnId": "232",
+          "modelId": "charleston-cougars",
+          "name": "Charleston Cougars"
+        }
+      },
+      "context": {
+        "neutralSite": false,
+        "conferenceGame": false,
+        "matchupType": "nonconference_regular",
+        "eventLabel": null,
+        "venueId": "1955",
+        "venueKey": "id:1955",
+        "venueName": "TD Arena",
+        "city": "Charleston",
+        "state": "SC"
+      }
+    },
+    {
+      "id": "2026-27:401925823_result1",
+      "season": "2026-27",
+      "gameId": "401925823",
+      "observedAt": "2026-12-06T23:08:46.616Z",
+      "sourceCapturedAt": "2026-12-06T23:08:20.773999Z",
+      "startsAt": "2026-12-06T19:00:00Z",
+      "awayPoints": 38,
+      "homePoints": 40,
+      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard?dates=20261206&groups=50&limit=1000",
+      "participants": {
+        "away": {
+          "espnId": "2453",
+          "modelId": "north-alabama-lions",
+          "name": "North Alabama Lions"
+        },
+        "home": {
+          "espnId": "2429",
+          "modelId": "charlotte-49ers",
+          "name": "Charlotte 49ers"
+        }
+      },
+      "context": {
+        "neutralSite": false,
+        "conferenceGame": false,
+        "matchupType": "nonconference_regular",
+        "eventLabel": null,
+        "venueId": "239",
+        "venueKey": "id:239",
+        "venueName": "Halton Arena",
+        "city": "Charlotte",
+        "state": "NC"
+      }
+    },
+    {
+      "id": "2026-27:401902284_result1",
+      "season": "2026-27",
+      "gameId": "401902284",
+      "observedAt": "2026-12-06T23:08:46.616Z",
+      "sourceCapturedAt": "2026-12-06T23:08:20.773999Z",
+      "startsAt": "2026-12-06T20:00:00Z",
+      "awayPoints": 26,
+      "homePoints": 39,
+      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard?dates=20261206&groups=50&limit=1000",
+      "participants": {
+        "away": {
+          "espnId": "2086",
+          "modelId": "butler-bulldogs",
+          "name": "Butler Bulldogs"
+        },
+        "home": {
+          "espnId": "153",
+          "modelId": "north-carolina-tar-heels",
+          "name": "North Carolina Tar Heels"
+        }
+      },
+      "context": {
+        "neutralSite": false,
+        "conferenceGame": false,
+        "matchupType": "nonconference_regular",
+        "eventLabel": null,
+        "venueId": "207",
+        "venueKey": "id:207",
+        "venueName": "Dean E. Smith Center",
+        "city": "Chapel Hill",
+        "state": "NC"
+      }
+    },
+    {
+      "id": "2026-27:401928860_result1",
+      "season": "2026-27",
+      "gameId": "401928860",
+      "observedAt": "2026-12-06T23:08:46.616Z",
+      "sourceCapturedAt": "2026-12-06T23:08:20.773999Z",
+      "startsAt": "2026-12-06T20:00:00Z",
+      "awayPoints": 22,
+      "homePoints": 60,
+      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard?dates=20261206&groups=50&limit=1000",
+      "participants": {
+        "away": {
+          "espnId": "502",
+          "modelId": null,
+          "name": "Calumet St. Joseph Crimson Wave"
+        },
+        "home": {
+          "espnId": "82",
+          "modelId": "illinois-chicago-flames",
+          "name": "UIC Flames"
+        }
+      },
+      "context": {
+        "neutralSite": false,
+        "conferenceGame": false,
+        "matchupType": "nonconference_regular",
+        "eventLabel": null,
+        "venueId": "1895",
+        "venueKey": "id:1895",
+        "venueName": "Credit Union 1 Arena",
+        "city": "Chicago",
+        "state": "IL"
+      }
+    },
+    {
+      "id": "2026-27:401929382_result1",
+      "season": "2026-27",
+      "gameId": "401929382",
+      "observedAt": "2026-12-06T23:08:46.616Z",
+      "sourceCapturedAt": "2026-12-06T23:08:20.773999Z",
+      "startsAt": "2026-12-06T20:00:00Z",
+      "awayPoints": 44,
+      "homePoints": 44,
+      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard?dates=20261206&groups=50&limit=1000",
+      "participants": {
+        "away": {
+          "espnId": "2031",
+          "modelId": "little-rock-trojans",
+          "name": "Little Rock Trojans"
+        },
+        "home": {
+          "espnId": "2032",
+          "modelId": "arkansas-st-red-wolves",
+          "name": "Arkansas State Red Wolves"
+        }
+      },
+      "context": {
+        "neutralSite": false,
+        "conferenceGame": false,
+        "matchupType": "nonconference_regular",
+        "eventLabel": null,
+        "venueId": "2033",
+        "venueKey": "id:2033",
+        "venueName": "First National Bank Arena",
+        "city": "Jonesboro",
+        "state": "AR"
+      }
+    },
+    {
+      "id": "2026-27:401911315_result1",
+      "season": "2026-27",
+      "gameId": "401911315",
+      "observedAt": "2026-12-06T23:08:46.616Z",
+      "sourceCapturedAt": "2026-12-06T23:08:20.773999Z",
+      "startsAt": "2026-12-06T20:30:00Z",
+      "awayPoints": 20,
+      "homePoints": 33,
+      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard?dates=20261206&groups=50&limit=1000",
+      "participants": {
+        "away": {
+          "espnId": "225",
+          "modelId": "brown-bears",
+          "name": "Brown Bears"
+        },
+        "home": {
+          "espnId": "2115",
+          "modelId": "central-conn-st-blue-devils",
+          "name": "Central Connecticut Blue Devils"
+        }
+      },
+      "context": {
+        "neutralSite": true,
+        "conferenceGame": false,
+        "matchupType": "nonconference_regular",
+        "eventLabel": "Basketball Hall of Fame Classic",
+        "venueId": "1498",
+        "venueKey": "id:1498",
+        "venueName": "MassMutual Center",
+        "city": "Springfield",
+        "state": "MA"
+      }
+    },
+    {
+      "id": "2026-27:401917561_result1",
+      "season": "2026-27",
+      "gameId": "401917561",
+      "observedAt": "2026-12-06T23:08:46.616Z",
+      "sourceCapturedAt": "2026-12-06T23:08:20.773999Z",
+      "startsAt": "2026-12-06T21:00:00Z",
+      "awayPoints": 27,
+      "homePoints": 22,
+      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard?dates=20261206&groups=50&limit=1000",
+      "participants": {
+        "away": {
+          "espnId": "279",
+          "modelId": "pacific-tigers",
+          "name": "Pacific Tigers"
+        },
+        "home": {
+          "espnId": "24",
+          "modelId": "stanford-cardinal",
+          "name": "Stanford Cardinal"
+        }
+      },
+      "context": {
+        "neutralSite": false,
+        "conferenceGame": false,
+        "matchupType": "nonconference_regular",
+        "eventLabel": null,
+        "venueId": "820",
+        "venueKey": "id:820",
+        "venueName": "Maples Pavilion",
+        "city": "Stanford",
+        "state": "CA"
+      }
+    },
+    {
+      "id": "2026-27:401920311_result1",
+      "season": "2026-27",
+      "gameId": "401920311",
+      "observedAt": "2026-12-06T23:08:46.616Z",
+      "sourceCapturedAt": "2026-12-06T23:08:20.773999Z",
+      "startsAt": "2026-12-06T21:00:00Z",
+      "awayPoints": 49,
+      "homePoints": 33,
+      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard?dates=20261206&groups=50&limit=1000",
+      "participants": {
+        "away": {
+          "espnId": "93",
+          "modelId": "murray-st-racers",
+          "name": "Murray State Racers"
+        },
+        "home": {
+          "espnId": "59",
+          "modelId": "georgia-tech-yellow-jackets",
+          "name": "Georgia Tech Yellow Jackets"
+        }
+      },
+      "context": {
+        "neutralSite": true,
+        "conferenceGame": false,
+        "matchupType": "nonconference_regular",
+        "eventLabel": "Bad Boy Mowers Series",
+        "venueId": "1834",
+        "venueKey": "id:1834",
+        "venueName": "Bridgestone Arena",
+        "city": "Nashville",
+        "state": "TN"
+      }
+    },
+    {
+      "id": "2026-27:401920800_result1",
+      "season": "2026-27",
+      "gameId": "401920800",
+      "observedAt": "2026-12-06T23:08:46.616Z",
+      "sourceCapturedAt": "2026-12-06T23:08:20.773999Z",
+      "startsAt": "2026-12-06T21:00:00Z",
+      "awayPoints": 36,
+      "homePoints": 57,
+      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard?dates=20261206&groups=50&limit=1000",
+      "participants": {
+        "away": {
+          "espnId": "2198",
+          "modelId": "eastern-kentucky-colonels",
+          "name": "Eastern Kentucky Colonels"
+        },
+        "home": {
+          "espnId": "2",
+          "modelId": "auburn-tigers",
+          "name": "Auburn Tigers"
+        }
+      },
+      "context": {
+        "neutralSite": false,
+        "conferenceGame": false,
+        "matchupType": "nonconference_regular",
+        "eventLabel": null,
+        "venueId": "1953",
+        "venueKey": "id:1953",
+        "venueName": "Neville Arena",
+        "city": "Auburn",
+        "state": "AL"
+      }
+    },
+    {
+      "id": "2026-27:401920812_result1",
+      "season": "2026-27",
+      "gameId": "401920812",
+      "observedAt": "2026-12-06T23:08:46.616Z",
+      "sourceCapturedAt": "2026-12-06T23:08:20.773999Z",
+      "startsAt": "2026-12-06T21:00:00Z",
+      "awayPoints": 25,
+      "homePoints": 61,
+      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard?dates=20261206&groups=50&limit=1000",
+      "participants": {
+        "away": {
+          "espnId": "2029",
+          "modelId": "arkansas-pine-bluff-golden-lions",
+          "name": "Arkansas-Pine Bluff Golden Lions"
+        },
+        "home": {
+          "espnId": "245",
+          "modelId": "texas-am-aggies",
+          "name": "Texas A&M Aggies"
+        }
+      },
+      "context": {
+        "neutralSite": false,
+        "conferenceGame": false,
+        "matchupType": "nonconference_regular",
+        "eventLabel": null,
+        "venueId": "2114",
+        "venueKey": "id:2114",
+        "venueName": "Reed Arena",
+        "city": "College Station",
+        "state": "TX"
+      }
+    },
+    {
+      "id": "2026-27:401922050_result1",
+      "season": "2026-27",
+      "gameId": "401922050",
+      "observedAt": "2026-12-06T23:08:46.616Z",
+      "sourceCapturedAt": "2026-12-06T23:08:20.773999Z",
+      "startsAt": "2026-12-06T21:00:00Z",
+      "awayPoints": 43,
+      "homePoints": 48,
+      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard?dates=20261206&groups=50&limit=1000",
+      "participants": {
+        "away": {
+          "espnId": "2344",
+          "modelId": "longwood-lancers",
+          "name": "Longwood Lancers"
+        },
+        "home": {
+          "espnId": "256",
+          "modelId": "james-madison-dukes",
+          "name": "James Madison Dukes"
+        }
+      },
+      "context": {
+        "neutralSite": false,
+        "conferenceGame": false,
+        "matchupType": "nonconference_regular",
+        "eventLabel": null,
+        "venueId": "7107",
+        "venueKey": "id:7107",
+        "venueName": "Atlantic Union Bank Center",
+        "city": "Harrisonburg",
+        "state": "VA"
+      }
+    },
+    {
+      "id": "2026-27:401925833_result1",
+      "season": "2026-27",
+      "gameId": "401925833",
+      "observedAt": "2026-12-06T23:08:46.616Z",
+      "sourceCapturedAt": "2026-12-06T23:08:20.773999Z",
+      "startsAt": "2026-12-06T21:00:00Z",
+      "awayPoints": 30,
+      "homePoints": 41,
+      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard?dates=20261206&groups=50&limit=1000",
+      "participants": {
+        "away": {
+          "espnId": "2400",
+          "modelId": "mississippi-valley-state-delta-devils",
+          "name": "Mississippi Valley State Delta Devils"
+        },
+        "home": {
+          "espnId": "249",
+          "modelId": "north-texas-mean-green",
+          "name": "North Texas Mean Green"
+        }
+      },
+      "context": {
+        "neutralSite": false,
+        "conferenceGame": false,
+        "matchupType": "nonconference_regular",
+        "eventLabel": null,
+        "venueId": "1938",
+        "venueKey": "id:1938",
+        "venueName": "The Super Pit",
+        "city": "Denton",
+        "state": "TX"
+      }
+    },
+    {
+      "id": "2026-27:401926785_result1",
+      "season": "2026-27",
+      "gameId": "401926785",
+      "observedAt": "2026-12-06T23:08:46.616Z",
+      "sourceCapturedAt": "2026-12-06T23:08:20.773999Z",
+      "startsAt": "2026-12-06T21:00:00Z",
+      "awayPoints": 31,
+      "homePoints": 29,
+      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard?dates=20261206&groups=50&limit=1000",
+      "participants": {
+        "away": {
+          "espnId": "2348",
+          "modelId": "louisiana-tech-bulldogs",
+          "name": "Louisiana Tech Bulldogs"
+        },
+        "home": {
+          "espnId": "55",
+          "modelId": "jacksonville-st-gamecocks",
+          "name": "Jacksonville State Gamecocks"
+        }
+      },
+      "context": {
+        "neutralSite": false,
+        "conferenceGame": false,
+        "matchupType": "nonconference_regular",
+        "eventLabel": null,
+        "venueId": "2130",
+        "venueKey": "id:2130",
+        "venueName": "Pete Mathews Coliseum",
+        "city": "Jacksonville",
+        "state": "AL"
+      }
+    },
+    {
+      "id": "2026-27:401929364_result1",
+      "season": "2026-27",
+      "gameId": "401929364",
+      "observedAt": "2026-12-06T23:08:46.616Z",
+      "sourceCapturedAt": "2026-12-06T23:08:20.773999Z",
+      "startsAt": "2026-12-06T21:00:00Z",
+      "awayPoints": 42,
+      "homePoints": 42,
+      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard?dates=20261206&groups=50&limit=1000",
+      "participants": {
+        "away": {
+          "espnId": "2449",
+          "modelId": "north-dakota-state-bison",
+          "name": "North Dakota State Bison"
+        },
+        "home": {
+          "espnId": "265",
+          "modelId": "washington-st-cougars",
+          "name": "Washington State Cougars"
+        }
+      },
+      "context": {
+        "neutralSite": false,
+        "conferenceGame": false,
+        "matchupType": "nonconference_regular",
+        "eventLabel": null,
+        "venueId": "2052",
+        "venueKey": "id:2052",
+        "venueName": "Beasley Coliseum",
+        "city": "Pullman",
+        "state": "WA"
+      }
+    },
+    {
+      "id": "2026-27:401909791_result1",
+      "season": "2026-27",
+      "gameId": "401909791",
+      "observedAt": "2026-12-06T23:08:46.616Z",
+      "sourceCapturedAt": "2026-12-06T23:08:20.773999Z",
+      "startsAt": "2026-12-06T22:00:00Z",
+      "awayPoints": 43,
+      "homePoints": 34,
+      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard?dates=20261206&groups=50&limit=1000",
+      "participants": {
+        "away": {
+          "espnId": "2305",
+          "modelId": "kansas-jayhawks",
+          "name": "Kansas Jayhawks"
+        },
+        "home": {
+          "espnId": "142",
+          "modelId": "missouri-tigers",
+          "name": "Missouri Tigers"
+        }
+      },
+      "context": {
+        "neutralSite": true,
+        "conferenceGame": false,
+        "matchupType": "nonconference_regular",
+        "eventLabel": null,
+        "venueId": "2561",
+        "venueKey": "id:2561",
+        "venueName": "T-Mobile Center",
+        "city": "Kansas City",
+        "state": "MO"
+      }
+    },
+    {
+      "id": "2026-27:401929037_result1",
+      "season": "2026-27",
+      "gameId": "401929037",
+      "observedAt": "2026-12-06T23:08:46.616Z",
+      "sourceCapturedAt": "2026-12-06T23:08:20.773999Z",
+      "startsAt": "2026-12-06T22:00:00Z",
+      "awayPoints": 17,
+      "homePoints": 43,
+      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard?dates=20261206&groups=50&limit=1000",
+      "participants": {
+        "away": {
+          "espnId": "2380",
+          "modelId": null,
+          "name": "Medgar Evers Cougars"
+        },
+        "home": {
+          "espnId": "2441",
+          "modelId": "new-haven-chargers",
+          "name": "New Haven Chargers"
+        }
+      },
+      "context": {
+        "neutralSite": false,
+        "conferenceGame": false,
+        "matchupType": "nonconference_regular",
+        "eventLabel": null,
+        "venueId": "11540",
+        "venueKey": "id:11540",
+        "venueName": "Jeffery P. Hazell Athletics Center",
+        "city": "West Haven",
+        "state": "CT"
       }
     }
   ],
@@ -20008,6 +21538,994 @@
           "threeAttempted": 11,
           "turnovers": 6,
           "offensiveRebounds": 3
+        }
+      ]
+    },
+    {
+      "id": "401902284_678e4e5a854f7bbd242ba7bfd2bbdaf44c2be9fc6636590ed2deaf7598da0d80",
+      "gameId": "401902284",
+      "season": "2026-27",
+      "startsAt": "2026-12-06T20:00:00Z",
+      "observedAt": "2026-12-06T23:08:23.921577Z",
+      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401902284",
+      "sourceSha256": "b4835a4ae8f928a08558285ec11dd5cebd84225473d1ef345dbb0f3c9b4b7434",
+      "bothD1": true,
+      "teams": [
+        {
+          "espnId": "153",
+          "points": 39,
+          "fouls": 6,
+          "bonusMinutes": 5.616666666666666,
+          "fga": 33,
+          "fta": 6,
+          "freeThrowsMade": 5,
+          "threeMade": 4,
+          "threeAttempted": 10,
+          "turnovers": 6,
+          "offensiveRebounds": 5
+        },
+        {
+          "espnId": "2086",
+          "points": 26,
+          "fouls": 8,
+          "bonusMinutes": 0,
+          "fga": 36,
+          "fta": 1,
+          "freeThrowsMade": 1,
+          "threeMade": 3,
+          "threeAttempted": 11,
+          "turnovers": 9,
+          "offensiveRebounds": 6
+        }
+      ]
+    },
+    {
+      "id": "401909791_696c1737cd816cb5d495b33ff413510d4bcecca7e5f93f1e484f7b85e782f95a",
+      "gameId": "401909791",
+      "season": "2026-27",
+      "startsAt": "2026-12-06T22:00:00Z",
+      "observedAt": "2026-12-06T23:08:23.921577Z",
+      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401909791",
+      "sourceSha256": "4e6253a7ed7cfc61ce262c6cfa9b6b31cb0a1ad09e79cb621b1c363436f43a45",
+      "bothD1": true,
+      "teams": [
+        {
+          "espnId": "142",
+          "points": 34,
+          "fouls": 6,
+          "bonusMinutes": 5.8,
+          "fga": 24,
+          "fta": 19,
+          "freeThrowsMade": 12,
+          "threeMade": 2,
+          "threeAttempted": 9,
+          "turnovers": 8,
+          "offensiveRebounds": 5
+        },
+        {
+          "espnId": "2305",
+          "points": 43,
+          "fouls": 11,
+          "bonusMinutes": 0,
+          "fga": 33,
+          "fta": 5,
+          "freeThrowsMade": 3,
+          "threeMade": 6,
+          "threeAttempted": 12,
+          "turnovers": 8,
+          "offensiveRebounds": 6
+        }
+      ]
+    },
+    {
+      "id": "401911257_9040064839560c32a1eb5346faeafb329072ddb47f432bcd6cd0f62cf1da79f3",
+      "gameId": "401911257",
+      "season": "2026-27",
+      "startsAt": "2026-12-06T19:00:00Z",
+      "observedAt": "2026-12-06T23:08:23.921577Z",
+      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401911257",
+      "sourceSha256": "2e39dc1a7bf832e5938aba77a6cd53bb2d1b15d2376d4205513acba27990c4a0",
+      "bothD1": true,
+      "teams": [
+        {
+          "espnId": "139",
+          "points": 48,
+          "fouls": 6,
+          "bonusMinutes": 6.05,
+          "fga": 33,
+          "fta": 13,
+          "freeThrowsMade": 9,
+          "threeMade": 3,
+          "threeAttempted": 12,
+          "turnovers": 1,
+          "offensiveRebounds": 8
+        },
+        {
+          "espnId": "2546",
+          "points": 41,
+          "fouls": 8,
+          "bonusMinutes": 0,
+          "fga": 28,
+          "fta": 6,
+          "freeThrowsMade": 5,
+          "threeMade": 8,
+          "threeAttempted": 14,
+          "turnovers": 5,
+          "offensiveRebounds": 5
+        }
+      ]
+    },
+    {
+      "id": "401911315_b6b086b99e3c7922ef551b75a091574457f2a68363ed0a2dff33dcf43815ead9",
+      "gameId": "401911315",
+      "season": "2026-27",
+      "startsAt": "2026-12-06T20:30:00Z",
+      "observedAt": "2026-12-06T23:08:23.921577Z",
+      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401911315",
+      "sourceSha256": "0f14f52308e62f4d3127feafb05c62061ae777c86e96a5d5070510db84459086",
+      "bothD1": true,
+      "teams": [
+        {
+          "espnId": "2115",
+          "points": 33,
+          "fouls": 3,
+          "bonusMinutes": 3.25,
+          "fga": 29,
+          "fta": 6,
+          "freeThrowsMade": 3,
+          "threeMade": 6,
+          "threeAttempted": 14,
+          "turnovers": 3,
+          "offensiveRebounds": 4
+        },
+        {
+          "espnId": "225",
+          "points": 20,
+          "fouls": 8,
+          "bonusMinutes": 0,
+          "fga": 30,
+          "fta": 3,
+          "freeThrowsMade": 1,
+          "threeMade": 3,
+          "threeAttempted": 14,
+          "turnovers": 7,
+          "offensiveRebounds": 6
+        }
+      ]
+    },
+    {
+      "id": "401911340_74ee612ad7d7712c87f8672d348c6ed12c530922d3bf4290c7c96567c5161d13",
+      "gameId": "401911340",
+      "season": "2026-27",
+      "startsAt": "2026-12-06T19:00:00Z",
+      "observedAt": "2026-12-06T23:08:23.921577Z",
+      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401911340",
+      "sourceSha256": "0a4d2f8fa8d764ad8c77927ce29a88d2fcb5d7cb0b14174618a9e27b7adf9fc7",
+      "bothD1": true,
+      "teams": [
+        {
+          "espnId": "2005",
+          "points": 46,
+          "fouls": 12,
+          "bonusMinutes": 8.6,
+          "fga": 35,
+          "fta": 10,
+          "freeThrowsMade": 8,
+          "threeMade": 6,
+          "threeAttempted": 16,
+          "turnovers": 6,
+          "offensiveRebounds": 10
+        },
+        {
+          "espnId": "2426",
+          "points": 33,
+          "fouls": 9,
+          "bonusMinutes": 8.083333333333334,
+          "fga": 22,
+          "fta": 18,
+          "freeThrowsMade": 14,
+          "threeMade": 3,
+          "threeAttempted": 13,
+          "turnovers": 10,
+          "offensiveRebounds": 4
+        }
+      ]
+    },
+    {
+      "id": "401917561_1b4c53193557c4bc47d408647d99eaec874f94e863491fd04afd968a990f2d2b",
+      "gameId": "401917561",
+      "season": "2026-27",
+      "startsAt": "2026-12-06T21:00:00Z",
+      "observedAt": "2026-12-06T23:08:23.921577Z",
+      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401917561",
+      "sourceSha256": "401e632d1c8c6ceb7599719ae95dcba7885d481c688bb176e2e98827c3e60e12",
+      "bothD1": true,
+      "teams": [
+        {
+          "espnId": "24",
+          "points": 22,
+          "fouls": 5,
+          "bonusMinutes": 6.883333333333334,
+          "fga": 28,
+          "fta": 7,
+          "freeThrowsMade": 5,
+          "threeMade": 3,
+          "threeAttempted": 16,
+          "turnovers": 2,
+          "offensiveRebounds": 4
+        },
+        {
+          "espnId": "279",
+          "points": 27,
+          "fouls": 7,
+          "bonusMinutes": 0,
+          "fga": 33,
+          "fta": 4,
+          "freeThrowsMade": 3,
+          "threeMade": 6,
+          "threeAttempted": 15,
+          "turnovers": 7,
+          "offensiveRebounds": 12
+        }
+      ]
+    },
+    {
+      "id": "401919009_ecaafe6bea38a65ea68cb24fb2f941afbf7ac425e351db814f7ac4b7f260356b",
+      "gameId": "401919009",
+      "season": "2026-27",
+      "startsAt": "2026-12-06T19:00:00Z",
+      "observedAt": "2026-12-06T23:08:23.921577Z",
+      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401919009",
+      "sourceSha256": "2a9de6d1e9e20993d9500294fea891502ab75dc605f8c88b077a128321b60f0e",
+      "bothD1": true,
+      "teams": [
+        {
+          "espnId": "2655",
+          "points": 31,
+          "fouls": 4,
+          "bonusMinutes": 6.033333333333333,
+          "fga": 21,
+          "fta": 9,
+          "freeThrowsMade": 6,
+          "threeMade": 5,
+          "threeAttempted": 11,
+          "turnovers": 8,
+          "offensiveRebounds": 0
+        },
+        {
+          "espnId": "309",
+          "points": 36,
+          "fouls": 9,
+          "bonusMinutes": 0,
+          "fga": 24,
+          "fta": 6,
+          "freeThrowsMade": 4,
+          "threeMade": 4,
+          "threeAttempted": 11,
+          "turnovers": 7,
+          "offensiveRebounds": 0
+        }
+      ]
+    },
+    {
+      "id": "401920240_20975f5d0d51de9c5d2be20c848dfa79499b3cdd12f37e97586a870c9a901b65",
+      "gameId": "401920240",
+      "season": "2026-27",
+      "startsAt": "2026-12-06T19:00:00Z",
+      "observedAt": "2026-12-06T23:08:23.921577Z",
+      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401920240",
+      "sourceSha256": "29d6115e19dfdb56b89c1796a58e363171b821938cbc465f4d7bd7ce45a73cdf",
+      "bothD1": false,
+      "teams": [
+        {
+          "espnId": "159",
+          "points": 43,
+          "fouls": 5,
+          "bonusMinutes": 7.783333333333333,
+          "fga": 34,
+          "fta": 18,
+          "freeThrowsMade": 12,
+          "threeMade": 5,
+          "threeAttempted": 20,
+          "turnovers": 4,
+          "offensiveRebounds": 12
+        },
+        {
+          "espnId": "274",
+          "points": 27,
+          "fouls": 10,
+          "bonusMinutes": 0,
+          "fga": 28,
+          "fta": 3,
+          "freeThrowsMade": 2,
+          "threeMade": 5,
+          "threeAttempted": 18,
+          "turnovers": 7,
+          "offensiveRebounds": 1
+        }
+      ]
+    },
+    {
+      "id": "401920311_1591635123cac76fd8330a88376574cd08810d700e47f7e28d07f7bc5dbaaf5c",
+      "gameId": "401920311",
+      "season": "2026-27",
+      "startsAt": "2026-12-06T21:00:00Z",
+      "observedAt": "2026-12-06T23:08:23.921577Z",
+      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401920311",
+      "sourceSha256": "68dc4278a2f2f30cef9fb0ccc0fde06b02efe52e0df63e6eac47a5174c4856ab",
+      "bothD1": true,
+      "teams": [
+        {
+          "espnId": "59",
+          "points": 33,
+          "fouls": 12,
+          "bonusMinutes": 6.566666666666666,
+          "fga": 34,
+          "fta": 11,
+          "freeThrowsMade": 10,
+          "threeMade": 3,
+          "threeAttempted": 14,
+          "turnovers": 8,
+          "offensiveRebounds": 9
+        },
+        {
+          "espnId": "93",
+          "points": 49,
+          "fouls": 11,
+          "bonusMinutes": 5.916666666666667,
+          "fga": 33,
+          "fta": 17,
+          "freeThrowsMade": 15,
+          "threeMade": 8,
+          "threeAttempted": 14,
+          "turnovers": 4,
+          "offensiveRebounds": 8
+        }
+      ]
+    },
+    {
+      "id": "401920417_8bbbe3d4158181ae3931ca801fc4daa1cf0b1e6f7f75dc9af5362e929a72b149",
+      "gameId": "401920417",
+      "season": "2026-27",
+      "startsAt": "2026-12-06T19:00:00Z",
+      "observedAt": "2026-12-06T23:08:23.921577Z",
+      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401920417",
+      "sourceSha256": "29c68c5c382bf7590c867ed2d5c98ed8de6c5518c3b4fcb8ebf749b11f520072",
+      "bothD1": false,
+      "teams": [
+        {
+          "espnId": "108807",
+          "points": 24,
+          "fouls": 7,
+          "bonusMinutes": 0.9,
+          "fga": 29,
+          "fta": 5,
+          "freeThrowsMade": 5,
+          "threeMade": 3,
+          "threeAttempted": 18,
+          "turnovers": 13,
+          "offensiveRebounds": 5
+        },
+        {
+          "espnId": "2272",
+          "points": 60,
+          "fouls": 7,
+          "bonusMinutes": 0.18333333333333332,
+          "fga": 34,
+          "fta": 7,
+          "freeThrowsMade": 5,
+          "threeMade": 7,
+          "threeAttempted": 14,
+          "turnovers": 6,
+          "offensiveRebounds": 3
+        }
+      ]
+    },
+    {
+      "id": "401920800_2e00a22636a266604839c52a090f0f20745f81b4ebb7bed23666566a218e9c9a",
+      "gameId": "401920800",
+      "season": "2026-27",
+      "startsAt": "2026-12-06T21:00:00Z",
+      "observedAt": "2026-12-06T23:08:23.921577Z",
+      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401920800",
+      "sourceSha256": "20922d202a5d1a40adbe645f721e5a2270106ebb8a2c856774257d2a51ed35bf",
+      "bothD1": true,
+      "teams": [
+        {
+          "espnId": "2",
+          "points": 57,
+          "fouls": 7,
+          "bonusMinutes": 8.933333333333334,
+          "fga": 28,
+          "fta": 13,
+          "freeThrowsMade": 9,
+          "threeMade": 8,
+          "threeAttempted": 11,
+          "turnovers": 5,
+          "offensiveRebounds": 4
+        },
+        {
+          "espnId": "2198",
+          "points": 36,
+          "fouls": 11,
+          "bonusMinutes": 0,
+          "fga": 37,
+          "fta": 8,
+          "freeThrowsMade": 7,
+          "threeMade": 3,
+          "threeAttempted": 12,
+          "turnovers": 3,
+          "offensiveRebounds": 9
+        }
+      ]
+    },
+    {
+      "id": "401920812_51775d80b930bf02e86d99a9f3288352b2229578037a05e8c052649f759146bb",
+      "gameId": "401920812",
+      "season": "2026-27",
+      "startsAt": "2026-12-06T21:00:00Z",
+      "observedAt": "2026-12-06T23:08:23.921577Z",
+      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401920812",
+      "sourceSha256": "414dc7289409c68d26b3a4f51d28ab8bb41ff6f25b6eb18829ac89a594e07a99",
+      "bothD1": true,
+      "teams": [
+        {
+          "espnId": "2029",
+          "points": 25,
+          "fouls": 14,
+          "bonusMinutes": 5.516666666666667,
+          "fga": 26,
+          "fta": 10,
+          "freeThrowsMade": 4,
+          "threeMade": 1,
+          "threeAttempted": 8,
+          "turnovers": 19,
+          "offensiveRebounds": 7
+        },
+        {
+          "espnId": "245",
+          "points": 61,
+          "fouls": 9,
+          "bonusMinutes": 13.033333333333333,
+          "fga": 34,
+          "fta": 25,
+          "freeThrowsMade": 19,
+          "threeMade": 4,
+          "threeAttempted": 16,
+          "turnovers": 4,
+          "offensiveRebounds": 6
+        }
+      ]
+    },
+    {
+      "id": "401921144_b12d9c05348d377378c6ebe8c3d11f486b15a390bafbfd52e161f9c6801f60c5",
+      "gameId": "401921144",
+      "season": "2026-27",
+      "startsAt": "2026-12-06T19:00:00Z",
+      "observedAt": "2026-12-06T23:08:23.921577Z",
+      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401921144",
+      "sourceSha256": "bc320e8a436b16ba5511eab7b599d65072c8fd9133b418b706428f877d7254ce",
+      "bothD1": false,
+      "teams": [
+        {
+          "espnId": "2210",
+          "points": 49,
+          "fouls": 6,
+          "bonusMinutes": 4.55,
+          "fga": 28,
+          "fta": 12,
+          "freeThrowsMade": 9,
+          "threeMade": 6,
+          "threeAttempted": 13,
+          "turnovers": 7,
+          "offensiveRebounds": 6
+        },
+        {
+          "espnId": "286",
+          "points": 29,
+          "fouls": 9,
+          "bonusMinutes": 0,
+          "fga": 27,
+          "fta": 4,
+          "freeThrowsMade": 2,
+          "threeMade": 3,
+          "threeAttempted": 9,
+          "turnovers": 9,
+          "offensiveRebounds": 4
+        }
+      ]
+    },
+    {
+      "id": "401922050_b505a8f222ee9fef98d1190a1d89c0fbe91d42e1b820f3c8d8a66f59a9febb96",
+      "gameId": "401922050",
+      "season": "2026-27",
+      "startsAt": "2026-12-06T21:00:00Z",
+      "observedAt": "2026-12-06T23:08:23.921577Z",
+      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401922050",
+      "sourceSha256": "1267dc4d4a3ebdb411cc4be43b950a0468f6cfb92725ce8dc6b12cbc62495f25",
+      "bothD1": true,
+      "teams": [
+        {
+          "espnId": "2344",
+          "points": 43,
+          "fouls": 10,
+          "bonusMinutes": 3.3666666666666667,
+          "fga": 28,
+          "fta": 5,
+          "freeThrowsMade": 3,
+          "threeMade": 8,
+          "threeAttempted": 14,
+          "turnovers": 4,
+          "offensiveRebounds": 3
+        },
+        {
+          "espnId": "256",
+          "points": 48,
+          "fouls": 8,
+          "bonusMinutes": 4.1,
+          "fga": 31,
+          "fta": 11,
+          "freeThrowsMade": 9,
+          "threeMade": 1,
+          "threeAttempted": 5,
+          "turnovers": 5,
+          "offensiveRebounds": 6
+        }
+      ]
+    },
+    {
+      "id": "401922294_977e12796b877dbaa221d599f603061a89e79c6b81da56415406b6919015b47e",
+      "gameId": "401922294",
+      "season": "2026-27",
+      "startsAt": "2026-12-06T19:00:00Z",
+      "observedAt": "2026-12-06T23:08:23.921577Z",
+      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401922294",
+      "sourceSha256": "3eff82ecadd3b25fd10bdef709838b728fa324bb944af7ba3b71f150b6a04325",
+      "bothD1": false,
+      "teams": [
+        {
+          "espnId": "2427",
+          "points": 54,
+          "fouls": 5,
+          "bonusMinutes": 6.15,
+          "fga": 32,
+          "fta": 11,
+          "freeThrowsMade": 5,
+          "threeMade": 7,
+          "threeAttempted": 15,
+          "turnovers": 6,
+          "offensiveRebounds": 6
+        },
+        {
+          "espnId": "484",
+          "points": 26,
+          "fouls": 10,
+          "bonusMinutes": 0,
+          "fga": 27,
+          "fta": 6,
+          "freeThrowsMade": 3,
+          "threeMade": 1,
+          "threeAttempted": 8,
+          "turnovers": 9,
+          "offensiveRebounds": 2
+        }
+      ]
+    },
+    {
+      "id": "401924846_3a98eced15df058b22ca5ad07906dd211dab6d967921a1d8622c5cc3134141c4",
+      "gameId": "401924846",
+      "season": "2026-27",
+      "startsAt": "2026-12-06T19:00:00Z",
+      "observedAt": "2026-12-06T23:08:23.921577Z",
+      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401924846",
+      "sourceSha256": "818bdf2b2bd641123d8d63fd805b25c744425fc77992586f1015b3789abc16d1",
+      "bothD1": true,
+      "teams": [
+        {
+          "espnId": "2520",
+          "points": 29,
+          "fouls": 8,
+          "bonusMinutes": 0,
+          "fga": 31,
+          "fta": 2,
+          "freeThrowsMade": 1,
+          "threeMade": 6,
+          "threeAttempted": 15,
+          "turnovers": 4,
+          "offensiveRebounds": 3
+        },
+        {
+          "espnId": "315",
+          "points": 36,
+          "fouls": 6,
+          "bonusMinutes": 0.8,
+          "fga": 24,
+          "fta": 13,
+          "freeThrowsMade": 9,
+          "threeMade": 3,
+          "threeAttempted": 6,
+          "turnovers": 5,
+          "offensiveRebounds": 3
+        }
+      ]
+    },
+    {
+      "id": "401924860_5be65eca250685b86be8ae5673be82e7cfade1591744af500761fc5f4eed2d5a",
+      "gameId": "401924860",
+      "season": "2026-27",
+      "startsAt": "2026-12-06T19:00:00Z",
+      "observedAt": "2026-12-06T23:08:23.921577Z",
+      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401924860",
+      "sourceSha256": "316311951e5adea790b56ad16c5ca1976b20fdd9362b33c94486f780f45f357c",
+      "bothD1": true,
+      "teams": [
+        {
+          "espnId": "2514",
+          "points": 29,
+          "fouls": 6,
+          "bonusMinutes": 5.033333333333333,
+          "fga": 30,
+          "fta": 12,
+          "freeThrowsMade": 9,
+          "threeMade": 2,
+          "threeAttempted": 12,
+          "turnovers": 7,
+          "offensiveRebounds": 4
+        },
+        {
+          "espnId": "2561",
+          "points": 51,
+          "fouls": 10,
+          "bonusMinutes": 0,
+          "fga": 34,
+          "fta": 5,
+          "freeThrowsMade": 5,
+          "threeMade": 8,
+          "threeAttempted": 17,
+          "turnovers": 3,
+          "offensiveRebounds": 2
+        }
+      ]
+    },
+    {
+      "id": "401924878_74a30794c77c5717d83b45edca38c1f6e7aab547d6f74622daf5ecbab5ac6e0a",
+      "gameId": "401924878",
+      "season": "2026-27",
+      "startsAt": "2026-12-06T19:00:00Z",
+      "observedAt": "2026-12-06T23:08:23.921577Z",
+      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401924878",
+      "sourceSha256": "07b37d9ef971e6452537ae59b3d688e2da59aa6fc20d17c617ac4479b7e14b26",
+      "bothD1": true,
+      "teams": [
+        {
+          "espnId": "2529",
+          "points": 34,
+          "fouls": 8,
+          "bonusMinutes": 0,
+          "fga": 29,
+          "fta": 3,
+          "freeThrowsMade": 3,
+          "threeMade": 3,
+          "threeAttempted": 10,
+          "turnovers": 5,
+          "offensiveRebounds": 6
+        },
+        {
+          "espnId": "2612",
+          "points": 37,
+          "fouls": 5,
+          "bonusMinutes": 3.566666666666667,
+          "fga": 18,
+          "fta": 10,
+          "freeThrowsMade": 9,
+          "threeMade": 6,
+          "threeAttempted": 9,
+          "turnovers": 9,
+          "offensiveRebounds": 2
+        }
+      ]
+    },
+    {
+      "id": "401925776_ced76c4a93bb33e354e7f0d139e4ba6c73896425f2c6466adde35037775ceecb",
+      "gameId": "401925776",
+      "season": "2026-27",
+      "startsAt": "2026-12-06T19:00:00Z",
+      "observedAt": "2026-12-06T23:08:23.921577Z",
+      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401925776",
+      "sourceSha256": "7a6c43ba9df2bf55daf44114f215a216d688a89811c5a32c24635eb75042af49",
+      "bothD1": true,
+      "teams": [
+        {
+          "espnId": "2166",
+          "points": 51,
+          "fouls": 8,
+          "bonusMinutes": 0,
+          "fga": 38,
+          "fta": 4,
+          "freeThrowsMade": 2,
+          "threeMade": 11,
+          "threeAttempted": 21,
+          "turnovers": 2,
+          "offensiveRebounds": 6
+        },
+        {
+          "espnId": "232",
+          "points": 45,
+          "fouls": 4,
+          "bonusMinutes": 3.2666666666666666,
+          "fga": 30,
+          "fta": 11,
+          "freeThrowsMade": 10,
+          "threeMade": 1,
+          "threeAttempted": 7,
+          "turnovers": 6,
+          "offensiveRebounds": 4
+        }
+      ]
+    },
+    {
+      "id": "401925823_7bcda17d834cc03b9908a0658de073babdd80cc8472c24d40f8c040c3979bde6",
+      "gameId": "401925823",
+      "season": "2026-27",
+      "startsAt": "2026-12-06T19:00:00Z",
+      "observedAt": "2026-12-06T23:08:23.921577Z",
+      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401925823",
+      "sourceSha256": "ad4bfe29a2f6d2091037462d8f51b52eb1d6491777f9a656cd677f2dd237692a",
+      "bothD1": true,
+      "teams": [
+        {
+          "espnId": "2429",
+          "points": 40,
+          "fouls": 10,
+          "bonusMinutes": 6.616666666666666,
+          "fga": 27,
+          "fta": 16,
+          "freeThrowsMade": 12,
+          "threeMade": 4,
+          "threeAttempted": 10,
+          "turnovers": 9,
+          "offensiveRebounds": 6
+        },
+        {
+          "espnId": "2453",
+          "points": 38,
+          "fouls": 10,
+          "bonusMinutes": 8.483333333333333,
+          "fga": 25,
+          "fta": 14,
+          "freeThrowsMade": 13,
+          "threeMade": 3,
+          "threeAttempted": 10,
+          "turnovers": 7,
+          "offensiveRebounds": 2
+        }
+      ]
+    },
+    {
+      "id": "401925833_f7bc01d7538bdb0771aa78889c66dd6eb985b8fc881e39262613d81680b9b3ae",
+      "gameId": "401925833",
+      "season": "2026-27",
+      "startsAt": "2026-12-06T21:00:00Z",
+      "observedAt": "2026-12-06T23:08:23.921577Z",
+      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401925833",
+      "sourceSha256": "d8fb36444314a21b4dbe1d846f2dc8554bfa0a701c613f3b5ddae923e4f91b12",
+      "bothD1": true,
+      "teams": [
+        {
+          "espnId": "2400",
+          "points": 30,
+          "fouls": 6,
+          "bonusMinutes": 4.833333333333333,
+          "fga": 25,
+          "fta": 11,
+          "freeThrowsMade": 6,
+          "threeMade": 4,
+          "threeAttempted": 9,
+          "turnovers": 10,
+          "offensiveRebounds": 4
+        },
+        {
+          "espnId": "249",
+          "points": 41,
+          "fouls": 9,
+          "bonusMinutes": 0,
+          "fga": 35,
+          "fta": 6,
+          "freeThrowsMade": 2,
+          "threeMade": 5,
+          "threeAttempted": 12,
+          "turnovers": 3,
+          "offensiveRebounds": 5
+        }
+      ]
+    },
+    {
+      "id": "401926785_021acc3fed4a935b6c80e5ea22f89ea7df2735991cab73f7d20f527574980b35",
+      "gameId": "401926785",
+      "season": "2026-27",
+      "startsAt": "2026-12-06T21:00:00Z",
+      "observedAt": "2026-12-06T23:08:23.921577Z",
+      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401926785",
+      "sourceSha256": "dda30de4e861719f1c330a585e261d4741b0b0edc1f37f1af8c354f31796d36a",
+      "bothD1": true,
+      "teams": [
+        {
+          "espnId": "2348",
+          "points": 31,
+          "fouls": 8,
+          "bonusMinutes": 0.2833333333333333,
+          "fga": 29,
+          "fta": 8,
+          "freeThrowsMade": 3,
+          "threeMade": 4,
+          "threeAttempted": 12,
+          "turnovers": 6,
+          "offensiveRebounds": 8
+        },
+        {
+          "espnId": "55",
+          "points": 29,
+          "fouls": 7,
+          "bonusMinutes": 5.716666666666667,
+          "fga": 25,
+          "fta": 6,
+          "freeThrowsMade": 4,
+          "threeMade": 3,
+          "threeAttempted": 12,
+          "turnovers": 7,
+          "offensiveRebounds": 3
+        }
+      ]
+    },
+    {
+      "id": "401928860_86dc372f5c16c6ebba4e9c574497bf462ba46f4a095ee8906fd21c90a833e13c",
+      "gameId": "401928860",
+      "season": "2026-27",
+      "startsAt": "2026-12-06T20:00:00Z",
+      "observedAt": "2026-12-06T23:08:23.921577Z",
+      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401928860",
+      "sourceSha256": "4d2e547417a534f846c9a0d70ea4c551b9b14e2ccf77f81d1c6929432e2ef7f0",
+      "bothD1": false,
+      "teams": [
+        {
+          "espnId": "502",
+          "points": 22,
+          "fouls": 7,
+          "bonusMinutes": 0,
+          "fga": 39,
+          "fta": 2,
+          "freeThrowsMade": 0,
+          "threeMade": 4,
+          "threeAttempted": 19,
+          "turnovers": 16,
+          "offensiveRebounds": 9
+        },
+        {
+          "espnId": "82",
+          "points": 60,
+          "fouls": 4,
+          "bonusMinutes": 4.416666666666667,
+          "fga": 44,
+          "fta": 10,
+          "freeThrowsMade": 5,
+          "threeMade": 3,
+          "threeAttempted": 13,
+          "turnovers": 8,
+          "offensiveRebounds": 9
+        }
+      ]
+    },
+    {
+      "id": "401929037_5342c68a8d756c93ffb5ddb5087c43daa94918ce7524bc8d2b81252fbf3ccace",
+      "gameId": "401929037",
+      "season": "2026-27",
+      "startsAt": "2026-12-06T22:00:00Z",
+      "observedAt": "2026-12-06T23:08:23.921577Z",
+      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401929037",
+      "sourceSha256": "05cba634ac36544a330e5373e883d1889e63bf3ac3d14988121c23fbfd02d1ce",
+      "bothD1": false,
+      "teams": [
+        {
+          "espnId": "2380",
+          "points": 17,
+          "fouls": 4,
+          "bonusMinutes": 0,
+          "fga": 27,
+          "fta": 0,
+          "freeThrowsMade": 0,
+          "threeMade": 3,
+          "threeAttempted": 16,
+          "turnovers": 8,
+          "offensiveRebounds": 0
+        },
+        {
+          "espnId": "2441",
+          "points": 43,
+          "fouls": 5,
+          "bonusMinutes": 0,
+          "fga": 35,
+          "fta": 8,
+          "freeThrowsMade": 6,
+          "threeMade": 5,
+          "threeAttempted": 11,
+          "turnovers": 4,
+          "offensiveRebounds": 8
+        }
+      ]
+    },
+    {
+      "id": "401929364_fc2b1539fe2116b5a13ffd48717e981f2c9e4e3948da0a92aef2d1eebca1879c",
+      "gameId": "401929364",
+      "season": "2026-27",
+      "startsAt": "2026-12-06T21:00:00Z",
+      "observedAt": "2026-12-06T23:08:23.921577Z",
+      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401929364",
+      "sourceSha256": "4225d06c205da269108aa3a921a3fc0d4ab20f539446f96c745956d0c8b88c38",
+      "bothD1": true,
+      "teams": [
+        {
+          "espnId": "2449",
+          "points": 42,
+          "fouls": 8,
+          "bonusMinutes": 5.45,
+          "fga": 28,
+          "fta": 10,
+          "freeThrowsMade": 7,
+          "threeMade": 5,
+          "threeAttempted": 11,
+          "turnovers": 6,
+          "offensiveRebounds": 8
+        },
+        {
+          "espnId": "265",
+          "points": 42,
+          "fouls": 9,
+          "bonusMinutes": 2.8666666666666667,
+          "fga": 28,
+          "fta": 9,
+          "freeThrowsMade": 7,
+          "threeMade": 7,
+          "threeAttempted": 16,
+          "turnovers": 5,
+          "offensiveRebounds": 7
+        }
+      ]
+    },
+    {
+      "id": "401929382_3c6e8cfa4bae4e525e48f1fc7bf431a018c40a7467bd034580429ed1ae363d21",
+      "gameId": "401929382",
+      "season": "2026-27",
+      "startsAt": "2026-12-06T20:00:00Z",
+      "observedAt": "2026-12-06T23:08:23.921577Z",
+      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401929382",
+      "sourceSha256": "3853cc10aa79082dcaec0a5238cbc8df19159c9aedc34ce346b223e26004f2f9",
+      "bothD1": true,
+      "teams": [
+        {
+          "espnId": "2031",
+          "points": 44,
+          "fouls": 12,
+          "bonusMinutes": 4.683333333333334,
+          "fga": 36,
+          "fta": 9,
+          "freeThrowsMade": 5,
+          "threeMade": 7,
+          "threeAttempted": 16,
+          "turnovers": 6,
+          "offensiveRebounds": 9
+        },
+        {
+          "espnId": "2032",
+          "points": 44,
+          "fouls": 9,
+          "bonusMinutes": 7.75,
+          "fga": 32,
+          "fta": 14,
+          "freeThrowsMade": 11,
+          "threeMade": 3,
+          "threeAttempted": 16,
+          "turnovers": 7,
+          "offensiveRebounds": 9
         }
       ]
     }
