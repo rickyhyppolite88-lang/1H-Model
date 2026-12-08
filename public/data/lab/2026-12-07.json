@@ -531,7 +531,7 @@
     ]
   },
   "startedAt": "2026-11-05T16:08:14.757Z",
-  "updatedAt": "2026-12-07T15:19:07.671Z",
+  "updatedAt": "2026-12-08T00:37:32.052Z",
   "forecasts": [
     {
       "id": "2026-27_shooting-paper-v6_401926209_v1",
@@ -4562,8 +4562,700 @@
           "name": "Montana State Bobcats"
         }
       }
+    },
+    {
+      "id": "2026-27_shooting-paper-v6_401918458_v2",
+      "season": "2026-27",
+      "methodId": "shooting-paper-v6",
+      "gameId": "401918458",
+      "gameDate": "2026-12-07",
+      "startsAt": "2026-12-08T01:00:00Z",
+      "recordedAt": "2026-12-08T00:37:32.052Z",
+      "version": 2,
+      "revision": "7cf7dc426de8aeec48de00682ea122cd2d962b5a",
+      "awayTeam": "William & Mary Tribe",
+      "homeTeam": "Ole Miss Rebels",
+      "sportsbook": "draftkings",
+      "line": null,
+      "overPrice": null,
+      "underPrice": null,
+      "total": 77.55017148728807,
+      "baselineTotal": 77.84434563033636,
+      "simpleTotal": 77.3515339624994,
+      "paceTotal": 77.84812777447104,
+      "side": null,
+      "signalStrength": null,
+      "status": "data_gap",
+      "reason": "A fresh verified DraftKings line and both valid side prices are required.",
+      "bonusMinutes": null,
+      "bonusBaselineMinutes": null,
+      "inputs": {
+        "modelPolicy": "isolated-half-features-v1",
+        "selectionPolicy": "component-paper-v1",
+        "modelPath": "data/lab-feature-models/55ed821a6c7e24385cb67958d0a39f5e68b82e7c13291223ea1f773dddf74445.json",
+        "baselineFeatureCapturedAt": "2026-12-07T15:18:58.421Z",
+        "statsRetrievedAt": "2026-12-07T15:18:42.771409Z",
+        "entryQuoteCapturedAt": "2026-12-07T15:18:44.355956Z",
+        "quoteCapturedAt": "2026-12-07T15:18:44.355956Z",
+        "marketCheckedAt": "2026-12-08T00:37:09.811906Z",
+        "sourceBoard": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-07",
+        "historyAsOf": "2026-12-07T15:19:07.671Z",
+        "opponentPriorHalves": 4,
+        "shootingPriorAttempts": 50,
+        "scoringWeight": 0.6,
+        "pointCap": 3,
+        "interpretation": "Regress observed three-point conversion toward the earlier league rate while retaining attempt volume; pace/efficiency branch unchanged."
+      },
+      "feature": {
+        "policy": "isolated-half-features-v1",
+        "selectionPolicy": "component-paper-v1",
+        "modelPath": "data/lab-feature-models/55ed821a6c7e24385cb67958d0a39f5e68b82e7c13291223ea1f773dddf74445.json",
+        "fittedAt": "2026-12-07T15:19:07.671Z",
+        "trainingGames": 1566,
+        "expectedPossessions": 37.097576293759516,
+        "unboundedAdjustment": -0.2941741430482995,
+        "adjustment": -0.2941741430482995,
+        "paperUnits": 0,
+        "away": {
+          "espnId": "2729",
+          "games": 7,
+          "currentWeight": 0.5555555555555556,
+          "deltaRate": -0.00646309910767381,
+          "weightedPoints": -0.07992177074701941
+        },
+        "home": {
+          "espnId": "145",
+          "games": 8,
+          "currentWeight": 0.5,
+          "deltaRate": -0.019251246191459074,
+          "weightedPoints": -0.21425237230128008
+        }
+      },
+      "participants": {
+        "away": {
+          "espnId": "2729",
+          "modelId": "william--mary-tribe",
+          "name": "William & Mary Tribe"
+        },
+        "home": {
+          "espnId": "145",
+          "modelId": "mississippi-rebels",
+          "name": "Ole Miss Rebels"
+        }
+      }
+    },
+    {
+      "id": "2026-27_market-paper-v3_401918458_v2",
+      "season": "2026-27",
+      "methodId": "market-paper-v3",
+      "gameId": "401918458",
+      "gameDate": "2026-12-07",
+      "startsAt": "2026-12-08T01:00:00Z",
+      "recordedAt": "2026-12-08T00:37:32.052Z",
+      "version": 2,
+      "revision": "7cf7dc426de8aeec48de00682ea122cd2d962b5a",
+      "awayTeam": "William & Mary Tribe",
+      "homeTeam": "Ole Miss Rebels",
+      "sportsbook": "draftkings",
+      "line": null,
+      "overPrice": null,
+      "underPrice": null,
+      "total": 77.84434563033636,
+      "baselineTotal": 77.84434563033636,
+      "simpleTotal": 77.84182420091324,
+      "paceTotal": 77.84812777447104,
+      "side": null,
+      "signalStrength": null,
+      "status": "data_gap",
+      "reason": "A fresh verified DraftKings quote is unavailable.",
+      "bonusMinutes": null,
+      "bonusBaselineMinutes": null,
+      "inputs": {
+        "quoteCapturedAt": "2026-12-07T15:18:44.355956Z",
+        "entryQuoteCapturedAt": "2026-12-07T15:18:44.355956Z",
+        "modelPolicy": "market-offset-ridge20-v1",
+        "paperPolicy": "lab-flat-paper-v1",
+        "sourceBoard": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-07",
+        "minimumExpectedReturn": null,
+        "selectionPolicy": "all-usable-paper-v1",
+        "refereeAttribution": "Crew and games-worked associations; individual caller unavailable."
+      },
+      "research": {
+        "selectionPolicy": "all-usable-paper-v1",
+        "modelPath": "data/lab-research-models/a420bf3dcde36961f3d4d80b8c0f4a5cd076f2b3e4aef6fe43da47f79f149813.json",
+        "fittedAt": "2026-12-07T15:19:07.671Z",
+        "trainingGames": 1239,
+        "probability": null,
+        "marketProbability": null,
+        "expectedReturn": null,
+        "paperUnits": 0,
+        "crewAssignmentId": null,
+        "crewObservedAt": null,
+        "crew": [],
+        "refereePointsEquivalent": null,
+        "refereeBaselineProbability": null
+      },
+      "participants": {
+        "away": {
+          "espnId": "2729",
+          "modelId": "william--mary-tribe",
+          "name": "William & Mary Tribe"
+        },
+        "home": {
+          "espnId": "145",
+          "modelId": "mississippi-rebels",
+          "name": "Ole Miss Rebels"
+        }
+      }
+    },
+    {
+      "id": "2026-27_referee-paper-v4_401918458_v2",
+      "season": "2026-27",
+      "methodId": "referee-paper-v4",
+      "gameId": "401918458",
+      "gameDate": "2026-12-07",
+      "startsAt": "2026-12-08T01:00:00Z",
+      "recordedAt": "2026-12-08T00:37:32.052Z",
+      "version": 2,
+      "revision": "7cf7dc426de8aeec48de00682ea122cd2d962b5a",
+      "awayTeam": "William & Mary Tribe",
+      "homeTeam": "Ole Miss Rebels",
+      "sportsbook": "draftkings",
+      "line": null,
+      "overPrice": null,
+      "underPrice": null,
+      "total": 77.84434563033636,
+      "baselineTotal": 77.84434563033636,
+      "simpleTotal": 77.84182420091324,
+      "paceTotal": 77.84812777447104,
+      "side": null,
+      "signalStrength": null,
+      "status": "data_gap",
+      "reason": "A fresh verified DraftKings quote is unavailable.",
+      "bonusMinutes": null,
+      "bonusBaselineMinutes": null,
+      "inputs": {
+        "quoteCapturedAt": "2026-12-07T15:18:44.355956Z",
+        "entryQuoteCapturedAt": "2026-12-07T15:18:44.355956Z",
+        "modelPolicy": "market-offset-ridge20-v1",
+        "paperPolicy": "lab-flat-paper-v1",
+        "sourceBoard": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-07",
+        "minimumExpectedReturn": null,
+        "selectionPolicy": "all-usable-paper-v1",
+        "refereeAttribution": "Crew and games-worked associations; individual caller unavailable."
+      },
+      "research": {
+        "selectionPolicy": "all-usable-paper-v1",
+        "modelPath": "data/lab-research-models/a420bf3dcde36961f3d4d80b8c0f4a5cd076f2b3e4aef6fe43da47f79f149813.json",
+        "fittedAt": "2026-12-07T15:19:07.671Z",
+        "trainingGames": 1239,
+        "probability": null,
+        "marketProbability": null,
+        "expectedReturn": null,
+        "paperUnits": 0,
+        "crewAssignmentId": null,
+        "crewObservedAt": null,
+        "crew": [],
+        "refereePointsEquivalent": null,
+        "refereeBaselineProbability": null
+      },
+      "participants": {
+        "away": {
+          "espnId": "2729",
+          "modelId": "william--mary-tribe",
+          "name": "William & Mary Tribe"
+        },
+        "home": {
+          "espnId": "145",
+          "modelId": "mississippi-rebels",
+          "name": "Ole Miss Rebels"
+        }
+      }
+    },
+    {
+      "id": "2026-27_shooting-paper-v6_401906810_v2",
+      "season": "2026-27",
+      "methodId": "shooting-paper-v6",
+      "gameId": "401906810",
+      "gameDate": "2026-12-07",
+      "startsAt": "2026-12-08T02:00:00Z",
+      "recordedAt": "2026-12-08T00:37:32.052Z",
+      "version": 2,
+      "revision": "7cf7dc426de8aeec48de00682ea122cd2d962b5a",
+      "awayTeam": "Alabama State Hornets",
+      "homeTeam": "Oklahoma Sooners",
+      "sportsbook": "draftkings",
+      "line": null,
+      "overPrice": null,
+      "underPrice": null,
+      "total": 70.87248872873298,
+      "baselineTotal": 70.179062214141,
+      "simpleTotal": 68.7059679084188,
+      "paceTotal": 74.12226995920425,
+      "side": null,
+      "signalStrength": null,
+      "status": "data_gap",
+      "reason": "A fresh verified DraftKings line and both valid side prices are required.",
+      "bonusMinutes": null,
+      "bonusBaselineMinutes": null,
+      "inputs": {
+        "modelPolicy": "isolated-half-features-v1",
+        "selectionPolicy": "component-paper-v1",
+        "modelPath": "data/lab-feature-models/55ed821a6c7e24385cb67958d0a39f5e68b82e7c13291223ea1f773dddf74445.json",
+        "baselineFeatureCapturedAt": "2026-12-07T15:18:58.421Z",
+        "statsRetrievedAt": "2026-12-07T15:18:42.771409Z",
+        "entryQuoteCapturedAt": "2026-12-07T15:18:44.355956Z",
+        "quoteCapturedAt": "2026-12-07T15:18:44.355956Z",
+        "marketCheckedAt": "2026-12-08T00:37:09.811906Z",
+        "sourceBoard": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-07",
+        "historyAsOf": "2026-12-07T15:19:07.671Z",
+        "opponentPriorHalves": 4,
+        "shootingPriorAttempts": 50,
+        "scoringWeight": 0.6,
+        "pointCap": 3,
+        "interpretation": "Regress observed three-point conversion toward the earlier league rate while retaining attempt volume; pace/efficiency branch unchanged."
+      },
+      "feature": {
+        "policy": "isolated-half-features-v1",
+        "selectionPolicy": "component-paper-v1",
+        "modelPath": "data/lab-feature-models/55ed821a6c7e24385cb67958d0a39f5e68b82e7c13291223ea1f773dddf74445.json",
+        "fittedAt": "2026-12-07T15:19:07.671Z",
+        "trainingGames": 1566,
+        "expectedPossessions": 35.1851086825141,
+        "unboundedAdjustment": 0.6934265145919778,
+        "adjustment": 0.6934265145919778,
+        "paperUnits": 0,
+        "away": {
+          "espnId": "2011",
+          "games": 5,
+          "currentWeight": 0.5,
+          "deltaRate": 0.04366529824011005,
+          "weightedPoints": 0.46091047926979906
+        },
+        "home": {
+          "espnId": "201",
+          "games": 9,
+          "currentWeight": 0.5294117647058824,
+          "deltaRate": 0.020804111552397874,
+          "weightedPoints": 0.2325160353221787
+        }
+      },
+      "participants": {
+        "away": {
+          "espnId": "2011",
+          "modelId": "alabama-st-hornets",
+          "name": "Alabama State Hornets"
+        },
+        "home": {
+          "espnId": "201",
+          "modelId": "oklahoma-sooners",
+          "name": "Oklahoma Sooners"
+        }
+      }
+    },
+    {
+      "id": "2026-27_market-paper-v3_401906810_v2",
+      "season": "2026-27",
+      "methodId": "market-paper-v3",
+      "gameId": "401906810",
+      "gameDate": "2026-12-07",
+      "startsAt": "2026-12-08T02:00:00Z",
+      "recordedAt": "2026-12-08T00:37:32.052Z",
+      "version": 2,
+      "revision": "7cf7dc426de8aeec48de00682ea122cd2d962b5a",
+      "awayTeam": "Alabama State Hornets",
+      "homeTeam": "Oklahoma Sooners",
+      "sportsbook": "draftkings",
+      "line": null,
+      "overPrice": null,
+      "underPrice": null,
+      "total": 70.179062214141,
+      "baselineTotal": 70.179062214141,
+      "simpleTotal": 67.55025705076551,
+      "paceTotal": 74.12226995920425,
+      "side": null,
+      "signalStrength": null,
+      "status": "data_gap",
+      "reason": "A fresh verified DraftKings quote is unavailable.",
+      "bonusMinutes": null,
+      "bonusBaselineMinutes": null,
+      "inputs": {
+        "quoteCapturedAt": "2026-12-07T15:18:44.355956Z",
+        "entryQuoteCapturedAt": "2026-12-07T15:18:44.355956Z",
+        "modelPolicy": "market-offset-ridge20-v1",
+        "paperPolicy": "lab-flat-paper-v1",
+        "sourceBoard": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-07",
+        "minimumExpectedReturn": null,
+        "selectionPolicy": "all-usable-paper-v1",
+        "refereeAttribution": "Crew and games-worked associations; individual caller unavailable."
+      },
+      "research": {
+        "selectionPolicy": "all-usable-paper-v1",
+        "modelPath": "data/lab-research-models/a420bf3dcde36961f3d4d80b8c0f4a5cd076f2b3e4aef6fe43da47f79f149813.json",
+        "fittedAt": "2026-12-07T15:19:07.671Z",
+        "trainingGames": 1239,
+        "probability": null,
+        "marketProbability": null,
+        "expectedReturn": null,
+        "paperUnits": 0,
+        "crewAssignmentId": null,
+        "crewObservedAt": null,
+        "crew": [],
+        "refereePointsEquivalent": null,
+        "refereeBaselineProbability": null
+      },
+      "participants": {
+        "away": {
+          "espnId": "2011",
+          "modelId": "alabama-st-hornets",
+          "name": "Alabama State Hornets"
+        },
+        "home": {
+          "espnId": "201",
+          "modelId": "oklahoma-sooners",
+          "name": "Oklahoma Sooners"
+        }
+      }
+    },
+    {
+      "id": "2026-27_referee-paper-v4_401906810_v2",
+      "season": "2026-27",
+      "methodId": "referee-paper-v4",
+      "gameId": "401906810",
+      "gameDate": "2026-12-07",
+      "startsAt": "2026-12-08T02:00:00Z",
+      "recordedAt": "2026-12-08T00:37:32.052Z",
+      "version": 2,
+      "revision": "7cf7dc426de8aeec48de00682ea122cd2d962b5a",
+      "awayTeam": "Alabama State Hornets",
+      "homeTeam": "Oklahoma Sooners",
+      "sportsbook": "draftkings",
+      "line": null,
+      "overPrice": null,
+      "underPrice": null,
+      "total": 70.179062214141,
+      "baselineTotal": 70.179062214141,
+      "simpleTotal": 67.55025705076551,
+      "paceTotal": 74.12226995920425,
+      "side": null,
+      "signalStrength": null,
+      "status": "data_gap",
+      "reason": "A fresh verified DraftKings quote is unavailable.",
+      "bonusMinutes": null,
+      "bonusBaselineMinutes": null,
+      "inputs": {
+        "quoteCapturedAt": "2026-12-07T15:18:44.355956Z",
+        "entryQuoteCapturedAt": "2026-12-07T15:18:44.355956Z",
+        "modelPolicy": "market-offset-ridge20-v1",
+        "paperPolicy": "lab-flat-paper-v1",
+        "sourceBoard": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-07",
+        "minimumExpectedReturn": null,
+        "selectionPolicy": "all-usable-paper-v1",
+        "refereeAttribution": "Crew and games-worked associations; individual caller unavailable."
+      },
+      "research": {
+        "selectionPolicy": "all-usable-paper-v1",
+        "modelPath": "data/lab-research-models/a420bf3dcde36961f3d4d80b8c0f4a5cd076f2b3e4aef6fe43da47f79f149813.json",
+        "fittedAt": "2026-12-07T15:19:07.671Z",
+        "trainingGames": 1239,
+        "probability": null,
+        "marketProbability": null,
+        "expectedReturn": null,
+        "paperUnits": 0,
+        "crewAssignmentId": null,
+        "crewObservedAt": null,
+        "crew": [],
+        "refereePointsEquivalent": null,
+        "refereeBaselineProbability": null
+      },
+      "participants": {
+        "away": {
+          "espnId": "2011",
+          "modelId": "alabama-st-hornets",
+          "name": "Alabama State Hornets"
+        },
+        "home": {
+          "espnId": "201",
+          "modelId": "oklahoma-sooners",
+          "name": "Oklahoma Sooners"
+        }
+      }
+    },
+    {
+      "id": "2026-27_shooting-paper-v6_401925882_v2",
+      "season": "2026-27",
+      "methodId": "shooting-paper-v6",
+      "gameId": "401925882",
+      "gameDate": "2026-12-07",
+      "startsAt": "2026-12-08T02:00:00Z",
+      "recordedAt": "2026-12-08T00:37:32.052Z",
+      "version": 2,
+      "revision": "7cf7dc426de8aeec48de00682ea122cd2d962b5a",
+      "awayTeam": "West Coast Baptist Eagles",
+      "homeTeam": "Montana State Bobcats",
+      "sportsbook": "draftkings",
+      "line": null,
+      "overPrice": null,
+      "underPrice": null,
+      "total": null,
+      "baselineTotal": null,
+      "simpleTotal": null,
+      "paceTotal": null,
+      "side": null,
+      "signalStrength": null,
+      "status": "data_gap",
+      "reason": "A frozen pregame core projection is required.",
+      "bonusMinutes": null,
+      "bonusBaselineMinutes": null,
+      "inputs": {
+        "modelPolicy": "isolated-half-features-v1",
+        "selectionPolicy": "component-paper-v1",
+        "modelPath": "data/lab-feature-models/55ed821a6c7e24385cb67958d0a39f5e68b82e7c13291223ea1f773dddf74445.json",
+        "baselineFeatureCapturedAt": null,
+        "statsRetrievedAt": null,
+        "entryQuoteCapturedAt": null,
+        "quoteCapturedAt": null,
+        "marketCheckedAt": "2026-12-08T00:37:09.811906Z",
+        "sourceBoard": null,
+        "historyAsOf": "2026-12-07T15:19:07.671Z",
+        "opponentPriorHalves": 4,
+        "shootingPriorAttempts": 50,
+        "scoringWeight": 0.6,
+        "pointCap": 3,
+        "interpretation": "Regress observed three-point conversion toward the earlier league rate while retaining attempt volume; pace/efficiency branch unchanged."
+      },
+      "participants": {
+        "away": {
+          "espnId": "110418",
+          "modelId": null,
+          "name": "West Coast Baptist Eagles"
+        },
+        "home": {
+          "espnId": "147",
+          "modelId": "montana-st-bobcats",
+          "name": "Montana State Bobcats"
+        }
+      }
     }
   ],
-  "results": [],
-  "halves": []
+  "results": [
+    {
+      "id": "2026-27:401926209_result1",
+      "season": "2026-27",
+      "gameId": "401926209",
+      "observedAt": "2026-12-08T00:37:24.087Z",
+      "sourceCapturedAt": "2026-12-08T00:37:08.162920Z",
+      "startsAt": "2026-12-07T16:00:00Z",
+      "awayPoints": 24,
+      "homePoints": 51,
+      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard?dates=20261207&groups=50&limit=1000",
+      "participants": {
+        "away": {
+          "espnId": "2896",
+          "modelId": null,
+          "name": "Southern Virginia Knights"
+        },
+        "home": {
+          "espnId": "2717",
+          "modelId": "western-carolina-catamounts",
+          "name": "Western Carolina Catamounts"
+        }
+      },
+      "context": {
+        "neutralSite": false,
+        "conferenceGame": false,
+        "matchupType": "nonconference_regular",
+        "eventLabel": null,
+        "venueId": "245",
+        "venueKey": "id:245",
+        "venueName": "Ramsey Center",
+        "city": "Cullowhee",
+        "state": "NC"
+      }
+    },
+    {
+      "id": "2026-27:401912235_result1",
+      "season": "2026-27",
+      "gameId": "401912235",
+      "observedAt": "2026-12-08T00:37:24.087Z",
+      "sourceCapturedAt": "2026-12-08T00:37:08.162920Z",
+      "startsAt": "2026-12-07T23:00:00Z",
+      "awayPoints": 20,
+      "homePoints": 48,
+      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard?dates=20261207&groups=50&limit=1000",
+      "participants": {
+        "away": {
+          "espnId": "122196",
+          "modelId": null,
+          "name": "York (NY) Cardinals"
+        },
+        "home": {
+          "espnId": "349",
+          "modelId": "army-black-knights",
+          "name": "Army Black Knights"
+        }
+      },
+      "context": {
+        "neutralSite": false,
+        "conferenceGame": false,
+        "matchupType": "nonconference_regular",
+        "eventLabel": null,
+        "venueId": "2186",
+        "venueKey": "id:2186",
+        "venueName": "Christl Arena",
+        "city": "West Point",
+        "state": "NY"
+      }
+    },
+    {
+      "id": "2026-27:401926204_result1",
+      "season": "2026-27",
+      "gameId": "401926204",
+      "observedAt": "2026-12-08T00:37:24.087Z",
+      "sourceCapturedAt": "2026-12-08T00:37:08.162920Z",
+      "startsAt": "2026-12-07T23:00:00Z",
+      "awayPoints": 33,
+      "homePoints": 48,
+      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard?dates=20261207&groups=50&limit=1000",
+      "participants": {
+        "away": {
+          "espnId": "111180",
+          "modelId": null,
+          "name": "Christendom Crusaders"
+        },
+        "home": {
+          "espnId": "2678",
+          "modelId": "vmi-keydets",
+          "name": "VMI Keydets"
+        }
+      },
+      "context": {
+        "neutralSite": false,
+        "conferenceGame": false,
+        "matchupType": "nonconference_regular",
+        "eventLabel": null,
+        "venueId": "1970",
+        "venueKey": "id:1970",
+        "venueName": "Cameron Hall",
+        "city": "Lexington",
+        "state": "VA"
+      }
+    }
+  ],
+  "halves": [
+    {
+      "id": "401912235_4d296391cd9d81f3581d3ce342bf095102499028b3bd8ef78554dcbde6c190f7",
+      "gameId": "401912235",
+      "season": "2026-27",
+      "startsAt": "2026-12-07T23:00:00Z",
+      "observedAt": "2026-12-08T00:37:12.438313Z",
+      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401912235",
+      "sourceSha256": "238e442b6c6f00a07fadd4d1d6fefab5750767b2b6e2acae0d14770c30b702fe",
+      "bothD1": false,
+      "teams": [
+        {
+          "espnId": "122196",
+          "points": 20,
+          "fouls": 6,
+          "bonusMinutes": 0,
+          "fga": 26,
+          "fta": 4,
+          "freeThrowsMade": 3,
+          "threeMade": 1,
+          "threeAttempted": 9,
+          "turnovers": 5,
+          "offensiveRebounds": 2
+        },
+        {
+          "espnId": "349",
+          "points": 48,
+          "fouls": 6,
+          "bonusMinutes": 0,
+          "fga": 29,
+          "fta": 6,
+          "freeThrowsMade": 2,
+          "threeMade": 8,
+          "threeAttempted": 12,
+          "turnovers": 4,
+          "offensiveRebounds": 4
+        }
+      ]
+    },
+    {
+      "id": "401926204_d60a7c7eedc49a59b69b614af49765a6d3181e1e24eea66467bceb0b8d47c608",
+      "gameId": "401926204",
+      "season": "2026-27",
+      "startsAt": "2026-12-07T23:00:00Z",
+      "observedAt": "2026-12-08T00:37:12.438313Z",
+      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401926204",
+      "sourceSha256": "851ee28aea9e4658f937ece528c677a75d103f4f26105e8425134fc35e0622cc",
+      "bothD1": false,
+      "teams": [
+        {
+          "espnId": "111180",
+          "points": 33,
+          "fouls": 10,
+          "bonusMinutes": 0,
+          "fga": 33,
+          "fta": 0,
+          "freeThrowsMade": 0,
+          "threeMade": 9,
+          "threeAttempted": 19,
+          "turnovers": 8,
+          "offensiveRebounds": 2
+        },
+        {
+          "espnId": "2678",
+          "points": 48,
+          "fouls": 2,
+          "bonusMinutes": 9.2,
+          "fga": 33,
+          "fta": 16,
+          "freeThrowsMade": 12,
+          "threeMade": 8,
+          "threeAttempted": 22,
+          "turnovers": 6,
+          "offensiveRebounds": 7
+        }
+      ]
+    },
+    {
+      "id": "401926209_a08d5685a50f72a4a9156676d09880991d9b5b6d3f7c5f2ef7fc6644163d490f",
+      "gameId": "401926209",
+      "season": "2026-27",
+      "startsAt": "2026-12-07T16:00:00Z",
+      "observedAt": "2026-12-08T00:37:12.438313Z",
+      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401926209",
+      "sourceSha256": "ce127b26bc5411005b134614a72f0acd1b3b61a48e23001e2cba2d69f86d2c67",
+      "bothD1": false,
+      "teams": [
+        {
+          "espnId": "2717",
+          "points": 51,
+          "fouls": 3,
+          "bonusMinutes": 3.716666666666667,
+          "fga": 30,
+          "fta": 8,
+          "freeThrowsMade": 7,
+          "threeMade": 10,
+          "threeAttempted": 20,
+          "turnovers": 5,
+          "offensiveRebounds": 5
+        },
+        {
+          "espnId": "2896",
+          "points": 24,
+          "fouls": 7,
+          "bonusMinutes": 0,
+          "fga": 26,
+          "fta": 0,
+          "freeThrowsMade": 0,
+          "threeMade": 2,
+          "threeAttempted": 6,
+          "turnovers": 10,
+          "offensiveRebounds": 4
+        }
+      ]
+    }
+  ]
 }
