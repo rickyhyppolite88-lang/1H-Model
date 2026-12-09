@@ -4,8 +4,8 @@
   "gameDate": "2026-12-09",
   "season": "2026-27",
   "through": "2026-12-09",
-  "generatedAt": "2026-12-09T07:46:16.648Z",
-  "marketCapturedAt": "2026-12-09T07:46:04.748991Z",
+  "generatedAt": "2026-12-09T13:18:36.151Z",
+  "marketCapturedAt": "2026-12-09T13:18:26.699989Z",
   "modelVersion": "season-bridge-v1",
   "mode": "regular_season_research",
   "defaultSportsbook": "draftkings",
@@ -542,9 +542,9 @@
   "defaultLineBasis": "latest",
   "source": {
     "repository": "https://github.com/rickyhyppolite88-lang/1H-Model",
-    "projectionCode": "https://github.com/rickyhyppolite88-lang/1H-Model/blob/473009371d4464093f7fb5adba3a0622cd91f38c/src/model/predictor.ts",
-    "batchCode": "https://github.com/rickyhyppolite88-lang/1H-Model/blob/473009371d4464093f7fb5adba3a0622cd91f38c/src/model/predictions.ts",
-    "revision": "473009371d4464093f7fb5adba3a0622cd91f38c"
+    "projectionCode": "https://github.com/rickyhyppolite88-lang/1H-Model/blob/3a70d8746327eaf521efe7e3b52d012c6a84174e/src/model/predictor.ts",
+    "batchCode": "https://github.com/rickyhyppolite88-lang/1H-Model/blob/3a70d8746327eaf521efe7e3b52d012c6a84174e/src/model/predictions.ts",
+    "revision": "3a70d8746327eaf521efe7e3b52d012c6a84174e"
   },
   "counts": {
     "matchups": 54,
@@ -571,32 +571,104 @@
       "featureCapturedAt": "2026-12-09T07:46:15.136Z",
       "unavailableReason": null,
       "marketCoverage": {
-        "checkedAt": "2026-12-09T07:46:02.053256Z",
+        "checkedAt": "2026-12-09T13:18:24.358763Z",
         "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-09",
         "status": "matched",
         "books": [
           {
+            "sportsbook": "bet365",
+            "status": "available"
+          },
+          {
+            "sportsbook": "bet_rivers_co",
+            "status": "available"
+          },
+          {
+            "sportsbook": "caesars",
+            "status": "available"
+          },
+          {
+            "sportsbook": "draftkings",
+            "status": "available"
+          },
+          {
             "sportsbook": "fanatics",
+            "status": "available"
+          },
+          {
+            "sportsbook": "fanduel",
+            "status": "available"
+          },
+          {
+            "sportsbook": "hardrock",
             "status": "available"
           }
         ]
       },
       "markets": [
         {
+          "sportsbook": "bet365",
+          "openingLine": 70.5,
+          "latestLine": 70.5,
+          "capturedAt": "2026-12-09T13:18:24.358763Z",
+          "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-09",
+          "closingVerified": false
+        },
+        {
+          "sportsbook": "bet_rivers_co",
+          "openingLine": 70.5,
+          "latestLine": 70.5,
+          "capturedAt": "2026-12-09T13:18:24.358763Z",
+          "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-09",
+          "closingVerified": false
+        },
+        {
+          "sportsbook": "caesars",
+          "openingLine": 70.5,
+          "latestLine": 70.5,
+          "capturedAt": "2026-12-09T13:18:24.358763Z",
+          "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-09",
+          "closingVerified": false
+        },
+        {
+          "sportsbook": "draftkings",
+          "openingLine": 70.5,
+          "latestLine": 70.5,
+          "capturedAt": "2026-12-09T13:18:24.358763Z",
+          "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-09",
+          "closingVerified": false
+        },
+        {
           "sportsbook": "fanatics",
           "openingLine": 71.5,
-          "latestLine": 71.5,
-          "capturedAt": "2026-12-09T07:46:02.053256Z",
+          "latestLine": 70.5,
+          "capturedAt": "2026-12-09T13:18:24.358763Z",
+          "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-09",
+          "closingVerified": false
+        },
+        {
+          "sportsbook": "fanduel",
+          "openingLine": 70.5,
+          "latestLine": 69.5,
+          "capturedAt": "2026-12-09T13:18:24.358763Z",
+          "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-09",
+          "closingVerified": false
+        },
+        {
+          "sportsbook": "hardrock",
+          "openingLine": 70.5,
+          "latestLine": 70.5,
+          "capturedAt": "2026-12-09T13:18:24.358763Z",
           "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-09",
           "closingVerified": false
         }
       ],
       "signal": {
         "method": "model-signal-v1",
-        "score": null,
-        "label": "Unavailable",
-        "reason": "A pregame projection, both components, and the selected line are required.",
-        "fill": null
+        "score": 5,
+        "label": "Mixed",
+        "reason": "0.80-point gap; components do not both agree. Research score, not a hit percentage.",
+        "fill": "#f1f8ec"
       }
     },
     {
@@ -618,10 +690,18 @@
       "featureCapturedAt": "2026-12-09T07:46:15.136Z",
       "unavailableReason": null,
       "marketCoverage": {
-        "checkedAt": "2026-12-09T07:46:02.053256Z",
+        "checkedAt": "2026-12-09T13:18:24.358763Z",
         "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-09",
         "status": "matched",
         "books": [
+          {
+            "sportsbook": "betmgm",
+            "status": "available"
+          },
+          {
+            "sportsbook": "draftkings",
+            "status": "available"
+          },
           {
             "sportsbook": "fanatics",
             "status": "available"
@@ -630,20 +710,36 @@
       },
       "markets": [
         {
+          "sportsbook": "betmgm",
+          "openingLine": 75.5,
+          "latestLine": 75.5,
+          "capturedAt": "2026-12-09T13:18:24.358763Z",
+          "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-09",
+          "closingVerified": false
+        },
+        {
+          "sportsbook": "draftkings",
+          "openingLine": 75.5,
+          "latestLine": 75.5,
+          "capturedAt": "2026-12-09T13:18:24.358763Z",
+          "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-09",
+          "closingVerified": false
+        },
+        {
           "sportsbook": "fanatics",
           "openingLine": 75.5,
-          "latestLine": 76.5,
-          "capturedAt": "2026-12-09T07:46:02.053256Z",
+          "latestLine": 75.5,
+          "capturedAt": "2026-12-09T13:18:24.358763Z",
           "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-09",
           "closingVerified": false
         }
       ],
       "signal": {
         "method": "model-signal-v1",
-        "score": null,
-        "label": "Unavailable",
-        "reason": "A pregame projection, both components, and the selected line are required.",
-        "fill": null
+        "score": 5,
+        "label": "Mixed",
+        "reason": "0.76-point gap; components do not both agree. Research score, not a hit percentage.",
+        "fill": "#f1f8ec"
       }
     },
     {
@@ -665,32 +761,92 @@
       "featureCapturedAt": "2026-12-09T07:46:15.136Z",
       "unavailableReason": null,
       "marketCoverage": {
-        "checkedAt": "2026-12-09T07:46:02.053256Z",
+        "checkedAt": "2026-12-09T13:18:24.358763Z",
         "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-09",
         "status": "matched",
         "books": [
           {
+            "sportsbook": "bet365",
+            "status": "available"
+          },
+          {
+            "sportsbook": "betmgm",
+            "status": "available"
+          },
+          {
+            "sportsbook": "caesars",
+            "status": "available"
+          },
+          {
+            "sportsbook": "draftkings",
+            "status": "available"
+          },
+          {
             "sportsbook": "fanatics",
+            "status": "available"
+          },
+          {
+            "sportsbook": "fanduel",
             "status": "available"
           }
         ]
       },
       "markets": [
         {
-          "sportsbook": "fanatics",
+          "sportsbook": "bet365",
           "openingLine": 70.5,
           "latestLine": 70.5,
-          "capturedAt": "2026-12-09T07:46:02.053256Z",
+          "capturedAt": "2026-12-09T13:18:24.358763Z",
+          "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-09",
+          "closingVerified": false
+        },
+        {
+          "sportsbook": "betmgm",
+          "openingLine": 69.5,
+          "latestLine": 69.5,
+          "capturedAt": "2026-12-09T13:18:24.358763Z",
+          "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-09",
+          "closingVerified": false
+        },
+        {
+          "sportsbook": "caesars",
+          "openingLine": 70.5,
+          "latestLine": 69.5,
+          "capturedAt": "2026-12-09T13:18:24.358763Z",
+          "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-09",
+          "closingVerified": false
+        },
+        {
+          "sportsbook": "draftkings",
+          "openingLine": 70.5,
+          "latestLine": 70.5,
+          "capturedAt": "2026-12-09T13:18:24.358763Z",
+          "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-09",
+          "closingVerified": false
+        },
+        {
+          "sportsbook": "fanatics",
+          "openingLine": 70.5,
+          "latestLine": 69.5,
+          "capturedAt": "2026-12-09T13:18:24.358763Z",
+          "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-09",
+          "closingVerified": false
+        },
+        {
+          "sportsbook": "fanduel",
+          "openingLine": 69.5,
+          "latestLine": 69.5,
+          "capturedAt": "2026-12-09T13:18:24.358763Z",
           "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-09",
           "closingVerified": false
         }
       ],
       "signal": {
         "method": "model-signal-v1",
-        "score": null,
-        "label": "Unavailable",
-        "reason": "A pregame projection, both components, and the selected line are required.",
-        "fill": null
+        "score": 8,
+        "label": "Mixed",
+        "reason": "1.32-point gap; components do not both agree. Research score, not a hit percentage.",
+        "fill": "#eff7e9"
       }
     },
     {
@@ -712,7 +868,7 @@
       "featureCapturedAt": null,
       "unavailableReason": "One or both teams are outside the model's team-stat coverage.",
       "marketCoverage": {
-        "checkedAt": "2026-12-09T07:46:02.053256Z",
+        "checkedAt": "2026-12-09T13:18:24.358763Z",
         "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-09",
         "status": "matched",
         "books": []
@@ -745,22 +901,106 @@
       "featureCapturedAt": "2026-12-09T07:46:15.136Z",
       "unavailableReason": null,
       "marketCoverage": {
-        "checkedAt": "2026-12-09T07:46:02.053256Z",
+        "checkedAt": "2026-12-09T13:18:24.358763Z",
         "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-09",
         "status": "matched",
         "books": [
           {
+            "sportsbook": "bet365",
+            "status": "available"
+          },
+          {
+            "sportsbook": "bet_rivers_co",
+            "status": "available"
+          },
+          {
+            "sportsbook": "betmgm",
+            "status": "available"
+          },
+          {
+            "sportsbook": "caesars",
+            "status": "available"
+          },
+          {
+            "sportsbook": "draftkings",
+            "status": "available"
+          },
+          {
             "sportsbook": "fanatics",
+            "status": "available"
+          },
+          {
+            "sportsbook": "fanduel",
+            "status": "available"
+          },
+          {
+            "sportsbook": "hardrock",
             "status": "available"
           }
         ]
       },
       "markets": [
         {
+          "sportsbook": "bet365",
+          "openingLine": 65.5,
+          "latestLine": 62.5,
+          "capturedAt": "2026-12-09T13:18:24.358763Z",
+          "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-09",
+          "closingVerified": false
+        },
+        {
+          "sportsbook": "bet_rivers_co",
+          "openingLine": 63.5,
+          "latestLine": 63.5,
+          "capturedAt": "2026-12-09T13:18:24.358763Z",
+          "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-09",
+          "closingVerified": false
+        },
+        {
+          "sportsbook": "betmgm",
+          "openingLine": 63.5,
+          "latestLine": 63.5,
+          "capturedAt": "2026-12-09T13:18:24.358763Z",
+          "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-09",
+          "closingVerified": false
+        },
+        {
+          "sportsbook": "caesars",
+          "openingLine": 62.5,
+          "latestLine": 63.5,
+          "capturedAt": "2026-12-09T13:18:24.358763Z",
+          "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-09",
+          "closingVerified": false
+        },
+        {
+          "sportsbook": "draftkings",
+          "openingLine": 62.5,
+          "latestLine": 63.5,
+          "capturedAt": "2026-12-09T13:18:24.358763Z",
+          "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-09",
+          "closingVerified": false
+        },
+        {
           "sportsbook": "fanatics",
           "openingLine": 64.5,
-          "latestLine": 65.5,
-          "capturedAt": "2026-12-09T07:46:02.053256Z",
+          "latestLine": 63.5,
+          "capturedAt": "2026-12-09T13:18:24.358763Z",
+          "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-09",
+          "closingVerified": false
+        },
+        {
+          "sportsbook": "fanduel",
+          "openingLine": 62.5,
+          "latestLine": 63.5,
+          "capturedAt": "2026-12-09T13:18:24.358763Z",
+          "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-09",
+          "closingVerified": false
+        },
+        {
+          "sportsbook": "hardrock",
+          "openingLine": 64.5,
+          "latestLine": 64.5,
+          "capturedAt": "2026-12-09T13:18:24.358763Z",
           "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-09",
           "closingVerified": false
         }
@@ -768,8 +1008,8 @@
       "signal": {
         "method": "model-signal-v1",
         "score": null,
-        "label": "Unavailable",
-        "reason": "A pregame projection, both components, and the selected line are required.",
+        "label": "Outlier review",
+        "reason": "An 8+ point model/line gap needs review; it is not automatically a stronger signal.",
         "fill": null
       }
     },
@@ -792,7 +1032,7 @@
       "featureCapturedAt": null,
       "unavailableReason": "One or both teams are outside the model's team-stat coverage.",
       "marketCoverage": {
-        "checkedAt": "2026-12-09T07:46:02.053256Z",
+        "checkedAt": "2026-12-09T13:18:24.358763Z",
         "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-09",
         "status": "matched",
         "books": []
@@ -825,32 +1065,116 @@
       "featureCapturedAt": "2026-12-09T07:46:15.136Z",
       "unavailableReason": null,
       "marketCoverage": {
-        "checkedAt": "2026-12-09T07:46:02.053256Z",
+        "checkedAt": "2026-12-09T13:18:24.358763Z",
         "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-09",
         "status": "matched",
         "books": [
           {
+            "sportsbook": "bet365",
+            "status": "available"
+          },
+          {
+            "sportsbook": "bet_rivers_co",
+            "status": "available"
+          },
+          {
+            "sportsbook": "betmgm",
+            "status": "available"
+          },
+          {
+            "sportsbook": "caesars",
+            "status": "available"
+          },
+          {
+            "sportsbook": "draftkings",
+            "status": "available"
+          },
+          {
             "sportsbook": "fanatics",
+            "status": "available"
+          },
+          {
+            "sportsbook": "fanduel",
+            "status": "available"
+          },
+          {
+            "sportsbook": "hardrock",
             "status": "available"
           }
         ]
       },
       "markets": [
         {
-          "sportsbook": "fanatics",
+          "sportsbook": "bet365",
           "openingLine": 79.5,
           "latestLine": 79.5,
-          "capturedAt": "2026-12-09T07:46:02.053256Z",
+          "capturedAt": "2026-12-09T13:18:24.358763Z",
+          "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-09",
+          "closingVerified": false
+        },
+        {
+          "sportsbook": "bet_rivers_co",
+          "openingLine": 78.5,
+          "latestLine": 78.5,
+          "capturedAt": "2026-12-09T13:18:24.358763Z",
+          "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-09",
+          "closingVerified": false
+        },
+        {
+          "sportsbook": "betmgm",
+          "openingLine": 78.5,
+          "latestLine": 78.5,
+          "capturedAt": "2026-12-09T13:18:24.358763Z",
+          "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-09",
+          "closingVerified": false
+        },
+        {
+          "sportsbook": "caesars",
+          "openingLine": 78.5,
+          "latestLine": 78.5,
+          "capturedAt": "2026-12-09T13:18:24.358763Z",
+          "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-09",
+          "closingVerified": false
+        },
+        {
+          "sportsbook": "draftkings",
+          "openingLine": 78.5,
+          "latestLine": 78.5,
+          "capturedAt": "2026-12-09T13:18:24.358763Z",
+          "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-09",
+          "closingVerified": false
+        },
+        {
+          "sportsbook": "fanatics",
+          "openingLine": 79.5,
+          "latestLine": 78.5,
+          "capturedAt": "2026-12-09T13:18:24.358763Z",
+          "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-09",
+          "closingVerified": false
+        },
+        {
+          "sportsbook": "fanduel",
+          "openingLine": 78.5,
+          "latestLine": 78.5,
+          "capturedAt": "2026-12-09T13:18:24.358763Z",
+          "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-09",
+          "closingVerified": false
+        },
+        {
+          "sportsbook": "hardrock",
+          "openingLine": 77.5,
+          "latestLine": 77.5,
+          "capturedAt": "2026-12-09T13:18:24.358763Z",
           "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-09",
           "closingVerified": false
         }
       ],
       "signal": {
         "method": "model-signal-v1",
-        "score": null,
-        "label": "Unavailable",
-        "reason": "A pregame projection, both components, and the selected line are required.",
-        "fill": null
+        "score": 16,
+        "label": "Mixed",
+        "reason": "2.49-point gap; components do not both agree. Research score, not a hit percentage.",
+        "fill": "#e9f4e2"
       }
     },
     {
@@ -872,32 +1196,80 @@
       "featureCapturedAt": "2026-12-09T07:46:15.136Z",
       "unavailableReason": null,
       "marketCoverage": {
-        "checkedAt": "2026-12-09T07:46:02.053256Z",
+        "checkedAt": "2026-12-09T13:18:24.358763Z",
         "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-09",
         "status": "matched",
         "books": [
           {
+            "sportsbook": "bet_rivers_co",
+            "status": "available"
+          },
+          {
+            "sportsbook": "draftkings",
+            "status": "available"
+          },
+          {
             "sportsbook": "fanatics",
+            "status": "available"
+          },
+          {
+            "sportsbook": "fanduel",
+            "status": "available"
+          },
+          {
+            "sportsbook": "hardrock",
             "status": "available"
           }
         ]
       },
       "markets": [
         {
+          "sportsbook": "bet_rivers_co",
+          "openingLine": 70.5,
+          "latestLine": 70.5,
+          "capturedAt": "2026-12-09T13:18:24.358763Z",
+          "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-09",
+          "closingVerified": false
+        },
+        {
+          "sportsbook": "draftkings",
+          "openingLine": 71.5,
+          "latestLine": 69.5,
+          "capturedAt": "2026-12-09T13:18:24.358763Z",
+          "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-09",
+          "closingVerified": false
+        },
+        {
           "sportsbook": "fanatics",
           "openingLine": 71.5,
+          "latestLine": 70.5,
+          "capturedAt": "2026-12-09T13:18:24.358763Z",
+          "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-09",
+          "closingVerified": false
+        },
+        {
+          "sportsbook": "fanduel",
+          "openingLine": 71.5,
           "latestLine": 71.5,
-          "capturedAt": "2026-12-09T07:46:02.053256Z",
+          "capturedAt": "2026-12-09T13:18:24.358763Z",
+          "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-09",
+          "closingVerified": false
+        },
+        {
+          "sportsbook": "hardrock",
+          "openingLine": 69.5,
+          "latestLine": 69.5,
+          "capturedAt": "2026-12-09T13:18:24.358763Z",
           "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-09",
           "closingVerified": false
         }
       ],
       "signal": {
         "method": "model-signal-v1",
-        "score": null,
-        "label": "Unavailable",
-        "reason": "A pregame projection, both components, and the selected line are required.",
-        "fill": null
+        "score": 4,
+        "label": "Mixed",
+        "reason": "0.66-point gap; components do not both agree. Research score, not a hit percentage.",
+        "fill": "#f2f8ec"
       }
     },
     {
@@ -919,32 +1291,116 @@
       "featureCapturedAt": "2026-12-09T07:46:15.136Z",
       "unavailableReason": null,
       "marketCoverage": {
-        "checkedAt": "2026-12-09T07:46:02.053256Z",
+        "checkedAt": "2026-12-09T13:18:24.358763Z",
         "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-09",
         "status": "matched",
         "books": [
           {
+            "sportsbook": "bet365",
+            "status": "available"
+          },
+          {
+            "sportsbook": "bet_rivers_co",
+            "status": "available"
+          },
+          {
+            "sportsbook": "betmgm",
+            "status": "available"
+          },
+          {
+            "sportsbook": "caesars",
+            "status": "available"
+          },
+          {
+            "sportsbook": "draftkings",
+            "status": "available"
+          },
+          {
             "sportsbook": "fanatics",
+            "status": "available"
+          },
+          {
+            "sportsbook": "fanduel",
+            "status": "available"
+          },
+          {
+            "sportsbook": "hardrock",
             "status": "available"
           }
         ]
       },
       "markets": [
         {
+          "sportsbook": "bet365",
+          "openingLine": 66.5,
+          "latestLine": 66.5,
+          "capturedAt": "2026-12-09T13:18:24.358763Z",
+          "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-09",
+          "closingVerified": false
+        },
+        {
+          "sportsbook": "bet_rivers_co",
+          "openingLine": 66.5,
+          "latestLine": 66.5,
+          "capturedAt": "2026-12-09T13:18:24.358763Z",
+          "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-09",
+          "closingVerified": false
+        },
+        {
+          "sportsbook": "betmgm",
+          "openingLine": 66.5,
+          "latestLine": 66.5,
+          "capturedAt": "2026-12-09T13:18:24.358763Z",
+          "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-09",
+          "closingVerified": false
+        },
+        {
+          "sportsbook": "caesars",
+          "openingLine": 67.5,
+          "latestLine": 66.5,
+          "capturedAt": "2026-12-09T13:18:24.358763Z",
+          "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-09",
+          "closingVerified": false
+        },
+        {
+          "sportsbook": "draftkings",
+          "openingLine": 67.5,
+          "latestLine": 66.5,
+          "capturedAt": "2026-12-09T13:18:24.358763Z",
+          "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-09",
+          "closingVerified": false
+        },
+        {
           "sportsbook": "fanatics",
           "openingLine": 68.5,
-          "latestLine": 68.5,
-          "capturedAt": "2026-12-09T07:46:02.053256Z",
+          "latestLine": 66.5,
+          "capturedAt": "2026-12-09T13:18:24.358763Z",
+          "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-09",
+          "closingVerified": false
+        },
+        {
+          "sportsbook": "fanduel",
+          "openingLine": 67.5,
+          "latestLine": 63.5,
+          "capturedAt": "2026-12-09T13:18:24.358763Z",
+          "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-09",
+          "closingVerified": false
+        },
+        {
+          "sportsbook": "hardrock",
+          "openingLine": 66.5,
+          "latestLine": 66.5,
+          "capturedAt": "2026-12-09T13:18:24.358763Z",
           "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-09",
           "closingVerified": false
         }
       ],
       "signal": {
         "method": "model-signal-v1",
-        "score": null,
-        "label": "Unavailable",
-        "reason": "A pregame projection, both components, and the selected line are required.",
-        "fill": null
+        "score": 10,
+        "label": "Mixed",
+        "reason": "1.59-point gap; components do not both agree. Research score, not a hit percentage.",
+        "fill": "#eef6e7"
       }
     },
     {
@@ -966,32 +1422,92 @@
       "featureCapturedAt": "2026-12-09T07:46:15.136Z",
       "unavailableReason": null,
       "marketCoverage": {
-        "checkedAt": "2026-12-09T07:46:02.053256Z",
+        "checkedAt": "2026-12-09T13:18:24.358763Z",
         "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-09",
         "status": "matched",
         "books": [
           {
+            "sportsbook": "bet_rivers_co",
+            "status": "available"
+          },
+          {
+            "sportsbook": "betmgm",
+            "status": "available"
+          },
+          {
+            "sportsbook": "draftkings",
+            "status": "available"
+          },
+          {
             "sportsbook": "fanatics",
+            "status": "available"
+          },
+          {
+            "sportsbook": "fanduel",
+            "status": "available"
+          },
+          {
+            "sportsbook": "hardrock",
             "status": "available"
           }
         ]
       },
       "markets": [
         {
+          "sportsbook": "bet_rivers_co",
+          "openingLine": 76.5,
+          "latestLine": 76.5,
+          "capturedAt": "2026-12-09T13:18:24.358763Z",
+          "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-09",
+          "closingVerified": false
+        },
+        {
+          "sportsbook": "betmgm",
+          "openingLine": 76.5,
+          "latestLine": 76.5,
+          "capturedAt": "2026-12-09T13:18:24.358763Z",
+          "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-09",
+          "closingVerified": false
+        },
+        {
+          "sportsbook": "draftkings",
+          "openingLine": 76.5,
+          "latestLine": 77.5,
+          "capturedAt": "2026-12-09T13:18:24.358763Z",
+          "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-09",
+          "closingVerified": false
+        },
+        {
           "sportsbook": "fanatics",
           "openingLine": 77.5,
           "latestLine": 77.5,
-          "capturedAt": "2026-12-09T07:46:02.053256Z",
+          "capturedAt": "2026-12-09T13:18:24.358763Z",
+          "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-09",
+          "closingVerified": false
+        },
+        {
+          "sportsbook": "fanduel",
+          "openingLine": 76.5,
+          "latestLine": 76.5,
+          "capturedAt": "2026-12-09T13:18:24.358763Z",
+          "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-09",
+          "closingVerified": false
+        },
+        {
+          "sportsbook": "hardrock",
+          "openingLine": 76.5,
+          "latestLine": 76.5,
+          "capturedAt": "2026-12-09T13:18:24.358763Z",
           "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-09",
           "closingVerified": false
         }
       ],
       "signal": {
         "method": "model-signal-v1",
-        "score": null,
-        "label": "Unavailable",
-        "reason": "A pregame projection, both components, and the selected line are required.",
-        "fill": null
+        "score": 0,
+        "label": "Mixed",
+        "reason": "0.01-point gap; components do not both agree. Research score, not a hit percentage.",
+        "fill": "#f5faf0"
       }
     },
     {
@@ -1013,7 +1529,7 @@
       "featureCapturedAt": null,
       "unavailableReason": "One or both teams are outside the model's team-stat coverage.",
       "marketCoverage": {
-        "checkedAt": "2026-12-09T07:46:02.053256Z",
+        "checkedAt": "2026-12-09T13:18:24.358763Z",
         "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-09",
         "status": "matched",
         "books": []
@@ -1046,18 +1562,80 @@
       "featureCapturedAt": "2026-12-09T07:46:15.136Z",
       "unavailableReason": null,
       "marketCoverage": {
-        "checkedAt": "2026-12-09T07:46:02.053256Z",
+        "checkedAt": "2026-12-09T13:18:24.358763Z",
         "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-09",
         "status": "matched",
-        "books": []
+        "books": [
+          {
+            "sportsbook": "bet_rivers_co",
+            "status": "available"
+          },
+          {
+            "sportsbook": "betmgm",
+            "status": "available"
+          },
+          {
+            "sportsbook": "caesars",
+            "status": "available"
+          },
+          {
+            "sportsbook": "draftkings",
+            "status": "available"
+          },
+          {
+            "sportsbook": "fanduel",
+            "status": "available"
+          }
+        ]
       },
-      "markets": [],
+      "markets": [
+        {
+          "sportsbook": "bet_rivers_co",
+          "openingLine": 73.5,
+          "latestLine": 73.5,
+          "capturedAt": "2026-12-09T13:18:24.358763Z",
+          "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-09",
+          "closingVerified": false
+        },
+        {
+          "sportsbook": "betmgm",
+          "openingLine": 72.5,
+          "latestLine": 72.5,
+          "capturedAt": "2026-12-09T13:18:24.358763Z",
+          "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-09",
+          "closingVerified": false
+        },
+        {
+          "sportsbook": "caesars",
+          "openingLine": 72.5,
+          "latestLine": 73.5,
+          "capturedAt": "2026-12-09T13:18:24.358763Z",
+          "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-09",
+          "closingVerified": false
+        },
+        {
+          "sportsbook": "draftkings",
+          "openingLine": 72.5,
+          "latestLine": 73.5,
+          "capturedAt": "2026-12-09T13:18:24.358763Z",
+          "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-09",
+          "closingVerified": false
+        },
+        {
+          "sportsbook": "fanduel",
+          "openingLine": 72.5,
+          "latestLine": 72.5,
+          "capturedAt": "2026-12-09T13:18:24.358763Z",
+          "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-09",
+          "closingVerified": false
+        }
+      ],
       "signal": {
         "method": "model-signal-v1",
-        "score": null,
-        "label": "Unavailable",
-        "reason": "A pregame projection, both components, and the selected line are required.",
-        "fill": null
+        "score": 2,
+        "label": "Mixed",
+        "reason": "0.37-point gap; components do not both agree. Research score, not a hit percentage.",
+        "fill": "#f4f9ee"
       }
     },
     {
@@ -1079,32 +1657,80 @@
       "featureCapturedAt": "2026-12-09T07:46:15.136Z",
       "unavailableReason": null,
       "marketCoverage": {
-        "checkedAt": "2026-12-09T07:46:02.053256Z",
+        "checkedAt": "2026-12-09T13:18:24.358763Z",
         "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-09",
         "status": "matched",
         "books": [
           {
+            "sportsbook": "betmgm",
+            "status": "available"
+          },
+          {
+            "sportsbook": "caesars",
+            "status": "available"
+          },
+          {
+            "sportsbook": "draftkings",
+            "status": "available"
+          },
+          {
             "sportsbook": "fanatics",
+            "status": "available"
+          },
+          {
+            "sportsbook": "fanduel",
             "status": "available"
           }
         ]
       },
       "markets": [
         {
+          "sportsbook": "betmgm",
+          "openingLine": 67.5,
+          "latestLine": 67.5,
+          "capturedAt": "2026-12-09T13:18:24.358763Z",
+          "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-09",
+          "closingVerified": false
+        },
+        {
+          "sportsbook": "caesars",
+          "openingLine": 67.5,
+          "latestLine": 67.5,
+          "capturedAt": "2026-12-09T13:18:24.358763Z",
+          "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-09",
+          "closingVerified": false
+        },
+        {
+          "sportsbook": "draftkings",
+          "openingLine": 67.5,
+          "latestLine": 67.5,
+          "capturedAt": "2026-12-09T13:18:24.358763Z",
+          "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-09",
+          "closingVerified": false
+        },
+        {
           "sportsbook": "fanatics",
           "openingLine": 67.5,
-          "latestLine": 68.5,
-          "capturedAt": "2026-12-09T07:46:02.053256Z",
+          "latestLine": 67.5,
+          "capturedAt": "2026-12-09T13:18:24.358763Z",
+          "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-09",
+          "closingVerified": false
+        },
+        {
+          "sportsbook": "fanduel",
+          "openingLine": 67.5,
+          "latestLine": 67.5,
+          "capturedAt": "2026-12-09T13:18:24.358763Z",
           "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-09",
           "closingVerified": false
         }
       ],
       "signal": {
         "method": "model-signal-v1",
-        "score": null,
-        "label": "Unavailable",
-        "reason": "A pregame projection, both components, and the selected line are required.",
-        "fill": null
+        "score": 7,
+        "label": "Mixed",
+        "reason": "1.13-point gap; components do not both agree. Research score, not a hit percentage.",
+        "fill": "#f0f7ea"
       }
     },
     {
@@ -1126,32 +1752,92 @@
       "featureCapturedAt": "2026-12-09T07:46:15.136Z",
       "unavailableReason": null,
       "marketCoverage": {
-        "checkedAt": "2026-12-09T07:46:02.053256Z",
+        "checkedAt": "2026-12-09T13:18:24.358763Z",
         "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-09",
         "status": "matched",
         "books": [
           {
+            "sportsbook": "bet365",
+            "status": "available"
+          },
+          {
+            "sportsbook": "betmgm",
+            "status": "available"
+          },
+          {
+            "sportsbook": "caesars",
+            "status": "available"
+          },
+          {
+            "sportsbook": "draftkings",
+            "status": "available"
+          },
+          {
             "sportsbook": "fanatics",
+            "status": "available"
+          },
+          {
+            "sportsbook": "fanduel",
             "status": "available"
           }
         ]
       },
       "markets": [
         {
+          "sportsbook": "bet365",
+          "openingLine": 66.5,
+          "latestLine": 66.5,
+          "capturedAt": "2026-12-09T13:18:24.358763Z",
+          "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-09",
+          "closingVerified": false
+        },
+        {
+          "sportsbook": "betmgm",
+          "openingLine": 67.5,
+          "latestLine": 67.5,
+          "capturedAt": "2026-12-09T13:18:24.358763Z",
+          "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-09",
+          "closingVerified": false
+        },
+        {
+          "sportsbook": "caesars",
+          "openingLine": 67.5,
+          "latestLine": 67.5,
+          "capturedAt": "2026-12-09T13:18:24.358763Z",
+          "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-09",
+          "closingVerified": false
+        },
+        {
+          "sportsbook": "draftkings",
+          "openingLine": 67.5,
+          "latestLine": 67.5,
+          "capturedAt": "2026-12-09T13:18:24.358763Z",
+          "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-09",
+          "closingVerified": false
+        },
+        {
           "sportsbook": "fanatics",
           "openingLine": 66.5,
           "latestLine": 67.5,
-          "capturedAt": "2026-12-09T07:46:02.053256Z",
+          "capturedAt": "2026-12-09T13:18:24.358763Z",
+          "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-09",
+          "closingVerified": false
+        },
+        {
+          "sportsbook": "fanduel",
+          "openingLine": 67.5,
+          "latestLine": 67.5,
+          "capturedAt": "2026-12-09T13:18:24.358763Z",
           "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-09",
           "closingVerified": false
         }
       ],
       "signal": {
         "method": "model-signal-v1",
-        "score": null,
-        "label": "Unavailable",
-        "reason": "A pregame projection, both components, and the selected line are required.",
-        "fill": null
+        "score": 5,
+        "label": "Mixed",
+        "reason": "0.82-point gap; components do not both agree. Research score, not a hit percentage.",
+        "fill": "#f1f8ec"
       }
     },
     {
@@ -1173,32 +1859,116 @@
       "featureCapturedAt": "2026-12-09T07:46:15.136Z",
       "unavailableReason": null,
       "marketCoverage": {
-        "checkedAt": "2026-12-09T07:46:02.053256Z",
+        "checkedAt": "2026-12-09T13:18:24.358763Z",
         "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-09",
         "status": "matched",
         "books": [
           {
+            "sportsbook": "bet365",
+            "status": "available"
+          },
+          {
+            "sportsbook": "bet_rivers_co",
+            "status": "available"
+          },
+          {
+            "sportsbook": "betmgm",
+            "status": "available"
+          },
+          {
+            "sportsbook": "caesars",
+            "status": "available"
+          },
+          {
+            "sportsbook": "draftkings",
+            "status": "available"
+          },
+          {
             "sportsbook": "fanatics",
+            "status": "available"
+          },
+          {
+            "sportsbook": "fanduel",
+            "status": "available"
+          },
+          {
+            "sportsbook": "hardrock",
             "status": "available"
           }
         ]
       },
       "markets": [
         {
-          "sportsbook": "fanatics",
+          "sportsbook": "bet365",
           "openingLine": 72.5,
           "latestLine": 72.5,
-          "capturedAt": "2026-12-09T07:46:02.053256Z",
+          "capturedAt": "2026-12-09T13:18:24.358763Z",
+          "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-09",
+          "closingVerified": false
+        },
+        {
+          "sportsbook": "bet_rivers_co",
+          "openingLine": 70.5,
+          "latestLine": 70.5,
+          "capturedAt": "2026-12-09T13:18:24.358763Z",
+          "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-09",
+          "closingVerified": false
+        },
+        {
+          "sportsbook": "betmgm",
+          "openingLine": 71.5,
+          "latestLine": 71.5,
+          "capturedAt": "2026-12-09T13:18:24.358763Z",
+          "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-09",
+          "closingVerified": false
+        },
+        {
+          "sportsbook": "caesars",
+          "openingLine": 71.5,
+          "latestLine": 70.5,
+          "capturedAt": "2026-12-09T13:18:24.358763Z",
+          "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-09",
+          "closingVerified": false
+        },
+        {
+          "sportsbook": "draftkings",
+          "openingLine": 70.5,
+          "latestLine": 71.5,
+          "capturedAt": "2026-12-09T13:18:24.358763Z",
+          "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-09",
+          "closingVerified": false
+        },
+        {
+          "sportsbook": "fanatics",
+          "openingLine": 72.5,
+          "latestLine": 71.5,
+          "capturedAt": "2026-12-09T13:18:24.358763Z",
+          "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-09",
+          "closingVerified": false
+        },
+        {
+          "sportsbook": "fanduel",
+          "openingLine": 72.5,
+          "latestLine": 70.5,
+          "capturedAt": "2026-12-09T13:18:24.358763Z",
+          "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-09",
+          "closingVerified": false
+        },
+        {
+          "sportsbook": "hardrock",
+          "openingLine": 70.5,
+          "latestLine": 70.5,
+          "capturedAt": "2026-12-09T13:18:24.358763Z",
           "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-09",
           "closingVerified": false
         }
       ],
       "signal": {
         "method": "model-signal-v1",
-        "score": null,
-        "label": "Unavailable",
-        "reason": "A pregame projection, both components, and the selected line are required.",
-        "fill": null
+        "score": 3,
+        "label": "Mixed",
+        "reason": "0.48-point gap; components do not both agree. Research score, not a hit percentage.",
+        "fill": "#f3f9ed"
       }
     },
     {
@@ -1220,10 +1990,14 @@
       "featureCapturedAt": "2026-12-09T07:46:15.136Z",
       "unavailableReason": null,
       "marketCoverage": {
-        "checkedAt": "2026-12-09T07:46:02.053256Z",
+        "checkedAt": "2026-12-09T13:18:24.358763Z",
         "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-09",
         "status": "matched",
         "books": [
+          {
+            "sportsbook": "bet_rivers_co",
+            "status": "available"
+          },
           {
             "sportsbook": "fanatics",
             "status": "available"
@@ -1232,10 +2006,18 @@
       },
       "markets": [
         {
+          "sportsbook": "bet_rivers_co",
+          "openingLine": 67.5,
+          "latestLine": 67.5,
+          "capturedAt": "2026-12-09T13:18:24.358763Z",
+          "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-09",
+          "closingVerified": false
+        },
+        {
           "sportsbook": "fanatics",
           "openingLine": 68.5,
           "latestLine": 68.5,
-          "capturedAt": "2026-12-09T07:46:02.053256Z",
+          "capturedAt": "2026-12-09T13:18:24.358763Z",
           "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-09",
           "closingVerified": false
         }
@@ -1267,32 +2049,80 @@
       "featureCapturedAt": "2026-12-09T07:46:15.136Z",
       "unavailableReason": null,
       "marketCoverage": {
-        "checkedAt": "2026-12-09T07:46:02.053256Z",
+        "checkedAt": "2026-12-09T13:18:24.358763Z",
         "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-09",
         "status": "matched",
         "books": [
           {
+            "sportsbook": "bet_rivers_co",
+            "status": "available"
+          },
+          {
+            "sportsbook": "betmgm",
+            "status": "available"
+          },
+          {
+            "sportsbook": "draftkings",
+            "status": "available"
+          },
+          {
             "sportsbook": "fanatics",
+            "status": "available"
+          },
+          {
+            "sportsbook": "fanduel",
             "status": "available"
           }
         ]
       },
       "markets": [
         {
+          "sportsbook": "bet_rivers_co",
+          "openingLine": 75.5,
+          "latestLine": 75.5,
+          "capturedAt": "2026-12-09T13:18:24.358763Z",
+          "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-09",
+          "closingVerified": false
+        },
+        {
+          "sportsbook": "betmgm",
+          "openingLine": 75.5,
+          "latestLine": 75.5,
+          "capturedAt": "2026-12-09T13:18:24.358763Z",
+          "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-09",
+          "closingVerified": false
+        },
+        {
+          "sportsbook": "draftkings",
+          "openingLine": 75.5,
+          "latestLine": 75.5,
+          "capturedAt": "2026-12-09T13:18:24.358763Z",
+          "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-09",
+          "closingVerified": false
+        },
+        {
           "sportsbook": "fanatics",
           "openingLine": 77.5,
-          "latestLine": 77.5,
-          "capturedAt": "2026-12-09T07:46:02.053256Z",
+          "latestLine": 76.5,
+          "capturedAt": "2026-12-09T13:18:24.358763Z",
+          "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-09",
+          "closingVerified": false
+        },
+        {
+          "sportsbook": "fanduel",
+          "openingLine": 75.5,
+          "latestLine": 75.5,
+          "capturedAt": "2026-12-09T13:18:24.358763Z",
           "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-09",
           "closingVerified": false
         }
       ],
       "signal": {
         "method": "model-signal-v1",
-        "score": null,
-        "label": "Unavailable",
-        "reason": "A pregame projection, both components, and the selected line are required.",
-        "fill": null
+        "score": 4,
+        "label": "Mixed",
+        "reason": "0.63-point gap; components do not both agree. Research score, not a hit percentage.",
+        "fill": "#f2f8ec"
       }
     },
     {
@@ -1314,32 +2144,92 @@
       "featureCapturedAt": "2026-12-09T07:46:15.136Z",
       "unavailableReason": null,
       "marketCoverage": {
-        "checkedAt": "2026-12-09T07:46:02.053256Z",
+        "checkedAt": "2026-12-09T13:18:24.358763Z",
         "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-09",
         "status": "matched",
         "books": [
           {
+            "sportsbook": "bet_rivers_co",
+            "status": "available"
+          },
+          {
+            "sportsbook": "betmgm",
+            "status": "available"
+          },
+          {
+            "sportsbook": "caesars",
+            "status": "available"
+          },
+          {
+            "sportsbook": "draftkings",
+            "status": "available"
+          },
+          {
             "sportsbook": "fanatics",
+            "status": "available"
+          },
+          {
+            "sportsbook": "fanduel",
             "status": "available"
           }
         ]
       },
       "markets": [
         {
+          "sportsbook": "bet_rivers_co",
+          "openingLine": 68.5,
+          "latestLine": 68.5,
+          "capturedAt": "2026-12-09T13:18:24.358763Z",
+          "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-09",
+          "closingVerified": false
+        },
+        {
+          "sportsbook": "betmgm",
+          "openingLine": 67.5,
+          "latestLine": 67.5,
+          "capturedAt": "2026-12-09T13:18:24.358763Z",
+          "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-09",
+          "closingVerified": false
+        },
+        {
+          "sportsbook": "caesars",
+          "openingLine": 67.5,
+          "latestLine": 67.5,
+          "capturedAt": "2026-12-09T13:18:24.358763Z",
+          "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-09",
+          "closingVerified": false
+        },
+        {
+          "sportsbook": "draftkings",
+          "openingLine": 67.5,
+          "latestLine": 67.5,
+          "capturedAt": "2026-12-09T13:18:24.358763Z",
+          "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-09",
+          "closingVerified": false
+        },
+        {
           "sportsbook": "fanatics",
           "openingLine": 69.5,
-          "latestLine": 69.5,
-          "capturedAt": "2026-12-09T07:46:02.053256Z",
+          "latestLine": 68.5,
+          "capturedAt": "2026-12-09T13:18:24.358763Z",
+          "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-09",
+          "closingVerified": false
+        },
+        {
+          "sportsbook": "fanduel",
+          "openingLine": 67.5,
+          "latestLine": 67.5,
+          "capturedAt": "2026-12-09T13:18:24.358763Z",
           "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-09",
           "closingVerified": false
         }
       ],
       "signal": {
         "method": "model-signal-v1",
-        "score": null,
-        "label": "Unavailable",
-        "reason": "A pregame projection, both components, and the selected line are required.",
-        "fill": null
+        "score": 34,
+        "label": "Aligned",
+        "reason": "2.73-point gap; scoring and pace components agree. Research score, not a hit percentage.",
+        "fill": "#dcedd1"
       }
     },
     {
@@ -1361,18 +2251,68 @@
       "featureCapturedAt": "2026-12-09T07:46:15.136Z",
       "unavailableReason": null,
       "marketCoverage": {
-        "checkedAt": "2026-12-09T07:46:02.053256Z",
+        "checkedAt": "2026-12-09T13:18:24.358763Z",
         "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-09",
         "status": "matched",
-        "books": []
+        "books": [
+          {
+            "sportsbook": "betmgm",
+            "status": "available"
+          },
+          {
+            "sportsbook": "caesars",
+            "status": "available"
+          },
+          {
+            "sportsbook": "draftkings",
+            "status": "available"
+          },
+          {
+            "sportsbook": "fanduel",
+            "status": "available"
+          }
+        ]
       },
-      "markets": [],
+      "markets": [
+        {
+          "sportsbook": "betmgm",
+          "openingLine": 72.5,
+          "latestLine": 72.5,
+          "capturedAt": "2026-12-09T13:18:24.358763Z",
+          "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-09",
+          "closingVerified": false
+        },
+        {
+          "sportsbook": "caesars",
+          "openingLine": 72.5,
+          "latestLine": 72.5,
+          "capturedAt": "2026-12-09T13:18:24.358763Z",
+          "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-09",
+          "closingVerified": false
+        },
+        {
+          "sportsbook": "draftkings",
+          "openingLine": 72.5,
+          "latestLine": 72.5,
+          "capturedAt": "2026-12-09T13:18:24.358763Z",
+          "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-09",
+          "closingVerified": false
+        },
+        {
+          "sportsbook": "fanduel",
+          "openingLine": 72.5,
+          "latestLine": 72.5,
+          "capturedAt": "2026-12-09T13:18:24.358763Z",
+          "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-09",
+          "closingVerified": false
+        }
+      ],
       "signal": {
         "method": "model-signal-v1",
-        "score": null,
-        "label": "Unavailable",
-        "reason": "A pregame projection, both components, and the selected line are required.",
-        "fill": null
+        "score": 8,
+        "label": "Mixed",
+        "reason": "1.24-point gap; components do not both agree. Research score, not a hit percentage.",
+        "fill": "#eff7e9"
       }
     },
     {
@@ -1394,32 +2334,92 @@
       "featureCapturedAt": "2026-12-09T07:46:15.136Z",
       "unavailableReason": null,
       "marketCoverage": {
-        "checkedAt": "2026-12-09T07:46:02.053256Z",
+        "checkedAt": "2026-12-09T13:18:24.358763Z",
         "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-09",
         "status": "matched",
         "books": [
           {
+            "sportsbook": "bet365",
+            "status": "available"
+          },
+          {
+            "sportsbook": "bet_rivers_co",
+            "status": "available"
+          },
+          {
+            "sportsbook": "caesars",
+            "status": "available"
+          },
+          {
+            "sportsbook": "draftkings",
+            "status": "available"
+          },
+          {
             "sportsbook": "fanatics",
+            "status": "available"
+          },
+          {
+            "sportsbook": "fanduel",
             "status": "available"
           }
         ]
       },
       "markets": [
         {
-          "sportsbook": "fanatics",
+          "sportsbook": "bet365",
           "openingLine": 75.5,
           "latestLine": 75.5,
-          "capturedAt": "2026-12-09T07:46:02.053256Z",
+          "capturedAt": "2026-12-09T13:18:24.358763Z",
+          "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-09",
+          "closingVerified": false
+        },
+        {
+          "sportsbook": "bet_rivers_co",
+          "openingLine": 73.5,
+          "latestLine": 73.5,
+          "capturedAt": "2026-12-09T13:18:24.358763Z",
+          "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-09",
+          "closingVerified": false
+        },
+        {
+          "sportsbook": "caesars",
+          "openingLine": 74.5,
+          "latestLine": 73.5,
+          "capturedAt": "2026-12-09T13:18:24.358763Z",
+          "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-09",
+          "closingVerified": false
+        },
+        {
+          "sportsbook": "draftkings",
+          "openingLine": 74.5,
+          "latestLine": 73.5,
+          "capturedAt": "2026-12-09T13:18:24.358763Z",
+          "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-09",
+          "closingVerified": false
+        },
+        {
+          "sportsbook": "fanatics",
+          "openingLine": 75.5,
+          "latestLine": 73.5,
+          "capturedAt": "2026-12-09T13:18:24.358763Z",
+          "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-09",
+          "closingVerified": false
+        },
+        {
+          "sportsbook": "fanduel",
+          "openingLine": 74.5,
+          "latestLine": 74.5,
+          "capturedAt": "2026-12-09T13:18:24.358763Z",
           "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-09",
           "closingVerified": false
         }
       ],
       "signal": {
         "method": "model-signal-v1",
-        "score": null,
-        "label": "Unavailable",
-        "reason": "A pregame projection, both components, and the selected line are required.",
-        "fill": null
+        "score": 9,
+        "label": "Mixed",
+        "reason": "1.43-point gap; components do not both agree. Research score, not a hit percentage.",
+        "fill": "#eef7e8"
       }
     },
     {
@@ -1441,10 +2441,14 @@
       "featureCapturedAt": "2026-12-09T07:46:15.136Z",
       "unavailableReason": null,
       "marketCoverage": {
-        "checkedAt": "2026-12-09T07:46:02.053256Z",
+        "checkedAt": "2026-12-09T13:18:24.358763Z",
         "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-09",
         "status": "matched",
         "books": [
+          {
+            "sportsbook": "bet_rivers_co",
+            "status": "available"
+          },
           {
             "sportsbook": "fanatics",
             "status": "available"
@@ -1453,10 +2457,18 @@
       },
       "markets": [
         {
+          "sportsbook": "bet_rivers_co",
+          "openingLine": 62.5,
+          "latestLine": 62.5,
+          "capturedAt": "2026-12-09T13:18:24.358763Z",
+          "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-09",
+          "closingVerified": false
+        },
+        {
           "sportsbook": "fanatics",
           "openingLine": 61.5,
           "latestLine": 62.5,
-          "capturedAt": "2026-12-09T07:46:02.053256Z",
+          "capturedAt": "2026-12-09T13:18:24.358763Z",
           "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-09",
           "closingVerified": false
         }
@@ -1488,10 +2500,18 @@
       "featureCapturedAt": "2026-12-09T07:46:15.136Z",
       "unavailableReason": null,
       "marketCoverage": {
-        "checkedAt": "2026-12-09T07:46:02.053256Z",
+        "checkedAt": "2026-12-09T13:18:24.358763Z",
         "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-09",
         "status": "matched",
         "books": [
+          {
+            "sportsbook": "betmgm",
+            "status": "available"
+          },
+          {
+            "sportsbook": "draftkings",
+            "status": "available"
+          },
           {
             "sportsbook": "fanatics",
             "status": "available"
@@ -1500,20 +2520,36 @@
       },
       "markets": [
         {
+          "sportsbook": "betmgm",
+          "openingLine": 68.5,
+          "latestLine": 68.5,
+          "capturedAt": "2026-12-09T13:18:24.358763Z",
+          "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-09",
+          "closingVerified": false
+        },
+        {
+          "sportsbook": "draftkings",
+          "openingLine": 68.5,
+          "latestLine": 68.5,
+          "capturedAt": "2026-12-09T13:18:24.358763Z",
+          "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-09",
+          "closingVerified": false
+        },
+        {
           "sportsbook": "fanatics",
           "openingLine": 67.5,
           "latestLine": 68.5,
-          "capturedAt": "2026-12-09T07:46:02.053256Z",
+          "capturedAt": "2026-12-09T13:18:24.358763Z",
           "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-09",
           "closingVerified": false
         }
       ],
       "signal": {
         "method": "model-signal-v1",
-        "score": null,
-        "label": "Unavailable",
-        "reason": "A pregame projection, both components, and the selected line are required.",
-        "fill": null
+        "score": 40,
+        "label": "Aligned",
+        "reason": "3.21-point gap; scoring and pace components agree. Research score, not a hit percentage.",
+        "fill": "#d8ebcc"
       }
     },
     {
@@ -1535,7 +2571,7 @@
       "featureCapturedAt": null,
       "unavailableReason": "One or both teams are outside the model's team-stat coverage.",
       "marketCoverage": {
-        "checkedAt": "2026-12-09T07:46:02.053256Z",
+        "checkedAt": "2026-12-09T13:18:24.358763Z",
         "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-09",
         "status": "matched",
         "books": []
@@ -1568,7 +2604,7 @@
       "featureCapturedAt": null,
       "unavailableReason": "One or both teams are outside the model's team-stat coverage.",
       "marketCoverage": {
-        "checkedAt": "2026-12-09T07:46:02.053256Z",
+        "checkedAt": "2026-12-09T13:18:24.358763Z",
         "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-09",
         "status": "matched",
         "books": []
@@ -1601,7 +2637,7 @@
       "featureCapturedAt": null,
       "unavailableReason": "One or both teams are outside the model's team-stat coverage.",
       "marketCoverage": {
-        "checkedAt": "2026-12-09T07:46:02.053256Z",
+        "checkedAt": "2026-12-09T13:18:24.358763Z",
         "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-09",
         "status": "matched",
         "books": []
@@ -1634,12 +2670,16 @@
       "featureCapturedAt": "2026-12-09T07:46:15.136Z",
       "unavailableReason": null,
       "marketCoverage": {
-        "checkedAt": "2026-12-09T07:46:02.053256Z",
+        "checkedAt": "2026-12-09T13:18:24.358763Z",
         "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-09",
         "status": "matched",
         "books": [
           {
             "sportsbook": "fanatics",
+            "status": "available"
+          },
+          {
+            "sportsbook": "fanduel",
             "status": "available"
           }
         ]
@@ -1648,8 +2688,16 @@
         {
           "sportsbook": "fanatics",
           "openingLine": 67.5,
-          "latestLine": 67.5,
-          "capturedAt": "2026-12-09T07:46:02.053256Z",
+          "latestLine": 65.5,
+          "capturedAt": "2026-12-09T13:18:24.358763Z",
+          "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-09",
+          "closingVerified": false
+        },
+        {
+          "sportsbook": "fanduel",
+          "openingLine": 64.5,
+          "latestLine": 64.5,
+          "capturedAt": "2026-12-09T13:18:24.358763Z",
           "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-09",
           "closingVerified": false
         }
@@ -1681,32 +2729,80 @@
       "featureCapturedAt": "2026-12-09T07:46:15.136Z",
       "unavailableReason": null,
       "marketCoverage": {
-        "checkedAt": "2026-12-09T07:46:02.053256Z",
+        "checkedAt": "2026-12-09T13:18:24.358763Z",
         "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-09",
         "status": "matched",
         "books": [
           {
+            "sportsbook": "betmgm",
+            "status": "available"
+          },
+          {
+            "sportsbook": "caesars",
+            "status": "available"
+          },
+          {
+            "sportsbook": "draftkings",
+            "status": "available"
+          },
+          {
             "sportsbook": "fanatics",
+            "status": "available"
+          },
+          {
+            "sportsbook": "fanduel",
             "status": "available"
           }
         ]
       },
       "markets": [
         {
+          "sportsbook": "betmgm",
+          "openingLine": 71.5,
+          "latestLine": 71.5,
+          "capturedAt": "2026-12-09T13:18:24.358763Z",
+          "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-09",
+          "closingVerified": false
+        },
+        {
+          "sportsbook": "caesars",
+          "openingLine": 71.5,
+          "latestLine": 71.5,
+          "capturedAt": "2026-12-09T13:18:24.358763Z",
+          "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-09",
+          "closingVerified": false
+        },
+        {
+          "sportsbook": "draftkings",
+          "openingLine": 71.5,
+          "latestLine": 71.5,
+          "capturedAt": "2026-12-09T13:18:24.358763Z",
+          "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-09",
+          "closingVerified": false
+        },
+        {
           "sportsbook": "fanatics",
           "openingLine": 72.5,
-          "latestLine": 72.5,
-          "capturedAt": "2026-12-09T07:46:02.053256Z",
+          "latestLine": 71.5,
+          "capturedAt": "2026-12-09T13:18:24.358763Z",
+          "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-09",
+          "closingVerified": false
+        },
+        {
+          "sportsbook": "fanduel",
+          "openingLine": 71.5,
+          "latestLine": 71.5,
+          "capturedAt": "2026-12-09T13:18:24.358763Z",
           "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-09",
           "closingVerified": false
         }
       ],
       "signal": {
         "method": "model-signal-v1",
-        "score": null,
-        "label": "Unavailable",
-        "reason": "A pregame projection, both components, and the selected line are required.",
-        "fill": null
+        "score": 10,
+        "label": "Mixed",
+        "reason": "1.53-point gap; components do not both agree. Research score, not a hit percentage.",
+        "fill": "#eef6e7"
       }
     },
     {
@@ -1728,7 +2824,7 @@
       "featureCapturedAt": null,
       "unavailableReason": "One or both teams are outside the model's team-stat coverage.",
       "marketCoverage": {
-        "checkedAt": "2026-12-09T07:46:02.053256Z",
+        "checkedAt": "2026-12-09T13:18:24.358763Z",
         "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-09",
         "status": "matched",
         "books": []
@@ -1761,7 +2857,7 @@
       "featureCapturedAt": null,
       "unavailableReason": "One or both teams are outside the model's team-stat coverage.",
       "marketCoverage": {
-        "checkedAt": "2026-12-09T07:46:02.053256Z",
+        "checkedAt": "2026-12-09T13:18:24.358763Z",
         "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-09",
         "status": "matched",
         "books": []
@@ -1794,7 +2890,7 @@
       "featureCapturedAt": null,
       "unavailableReason": "One or both teams are outside the model's team-stat coverage.",
       "marketCoverage": {
-        "checkedAt": "2026-12-09T07:46:02.053256Z",
+        "checkedAt": "2026-12-09T13:18:24.358763Z",
         "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-09",
         "status": "matched",
         "books": []
@@ -1827,7 +2923,7 @@
       "featureCapturedAt": "2026-12-09T07:46:15.136Z",
       "unavailableReason": null,
       "marketCoverage": {
-        "checkedAt": "2026-12-09T07:46:02.053256Z",
+        "checkedAt": "2026-12-09T13:18:24.358763Z",
         "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-09",
         "status": "matched",
         "books": [
@@ -1842,7 +2938,7 @@
           "sportsbook": "fanatics",
           "openingLine": 63.5,
           "latestLine": 63.5,
-          "capturedAt": "2026-12-09T07:46:02.053256Z",
+          "capturedAt": "2026-12-09T13:18:24.358763Z",
           "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-09",
           "closingVerified": false
         }
@@ -1874,32 +2970,68 @@
       "featureCapturedAt": "2026-12-09T07:46:15.136Z",
       "unavailableReason": null,
       "marketCoverage": {
-        "checkedAt": "2026-12-09T07:46:02.053256Z",
+        "checkedAt": "2026-12-09T13:18:24.358763Z",
         "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-09",
         "status": "matched",
         "books": [
           {
+            "sportsbook": "caesars",
+            "status": "available"
+          },
+          {
+            "sportsbook": "draftkings",
+            "status": "available"
+          },
+          {
             "sportsbook": "fanatics",
+            "status": "available"
+          },
+          {
+            "sportsbook": "fanduel",
             "status": "available"
           }
         ]
       },
       "markets": [
         {
+          "sportsbook": "caesars",
+          "openingLine": 66.5,
+          "latestLine": 66.5,
+          "capturedAt": "2026-12-09T13:18:24.358763Z",
+          "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-09",
+          "closingVerified": false
+        },
+        {
+          "sportsbook": "draftkings",
+          "openingLine": 66.5,
+          "latestLine": 66.5,
+          "capturedAt": "2026-12-09T13:18:24.358763Z",
+          "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-09",
+          "closingVerified": false
+        },
+        {
           "sportsbook": "fanatics",
           "openingLine": 67.5,
-          "latestLine": 67.5,
-          "capturedAt": "2026-12-09T07:46:02.053256Z",
+          "latestLine": 66.5,
+          "capturedAt": "2026-12-09T13:18:24.358763Z",
+          "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-09",
+          "closingVerified": false
+        },
+        {
+          "sportsbook": "fanduel",
+          "openingLine": 66.5,
+          "latestLine": 66.5,
+          "capturedAt": "2026-12-09T13:18:24.358763Z",
           "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-09",
           "closingVerified": false
         }
       ],
       "signal": {
         "method": "model-signal-v1",
-        "score": null,
-        "label": "Unavailable",
-        "reason": "A pregame projection, both components, and the selected line are required.",
-        "fill": null
+        "score": 51,
+        "label": "Aligned",
+        "reason": "4.12-point gap; scoring and pace components agree. Research score, not a hit percentage.",
+        "fill": "#d0e7c2"
       }
     },
     {
@@ -1921,7 +3053,7 @@
       "featureCapturedAt": "2026-12-09T07:46:15.136Z",
       "unavailableReason": null,
       "marketCoverage": {
-        "checkedAt": "2026-12-09T07:46:02.053256Z",
+        "checkedAt": "2026-12-09T13:18:24.358763Z",
         "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-09",
         "status": "matched",
         "books": [
@@ -1936,7 +3068,7 @@
           "sportsbook": "fanatics",
           "openingLine": 70.5,
           "latestLine": 70.5,
-          "capturedAt": "2026-12-09T07:46:02.053256Z",
+          "capturedAt": "2026-12-09T13:18:24.358763Z",
           "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-09",
           "closingVerified": false
         }
@@ -1968,10 +3100,18 @@
       "featureCapturedAt": "2026-12-09T07:46:15.136Z",
       "unavailableReason": null,
       "marketCoverage": {
-        "checkedAt": "2026-12-09T07:46:02.053256Z",
+        "checkedAt": "2026-12-09T13:18:24.358763Z",
         "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-09",
         "status": "matched",
         "books": [
+          {
+            "sportsbook": "caesars",
+            "status": "available"
+          },
+          {
+            "sportsbook": "draftkings",
+            "status": "available"
+          },
           {
             "sportsbook": "fanatics",
             "status": "available"
@@ -1980,20 +3120,36 @@
       },
       "markets": [
         {
+          "sportsbook": "caesars",
+          "openingLine": 68.5,
+          "latestLine": 68.5,
+          "capturedAt": "2026-12-09T13:18:24.358763Z",
+          "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-09",
+          "closingVerified": false
+        },
+        {
+          "sportsbook": "draftkings",
+          "openingLine": 68.5,
+          "latestLine": 68.5,
+          "capturedAt": "2026-12-09T13:18:24.358763Z",
+          "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-09",
+          "closingVerified": false
+        },
+        {
           "sportsbook": "fanatics",
           "openingLine": 69.5,
-          "latestLine": 69.5,
-          "capturedAt": "2026-12-09T07:46:02.053256Z",
+          "latestLine": 68.5,
+          "capturedAt": "2026-12-09T13:18:24.358763Z",
           "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-09",
           "closingVerified": false
         }
       ],
       "signal": {
         "method": "model-signal-v1",
-        "score": null,
-        "label": "Unavailable",
-        "reason": "A pregame projection, both components, and the selected line are required.",
-        "fill": null
+        "score": 41,
+        "label": "Aligned",
+        "reason": "3.27-point gap; scoring and pace components agree. Research score, not a hit percentage.",
+        "fill": "#d7eacb"
       }
     },
     {
@@ -2015,7 +3171,7 @@
       "featureCapturedAt": null,
       "unavailableReason": "One or both teams are outside the model's team-stat coverage.",
       "marketCoverage": {
-        "checkedAt": "2026-12-09T07:46:02.053256Z",
+        "checkedAt": "2026-12-09T13:18:24.358763Z",
         "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-09",
         "status": "matched",
         "books": []
@@ -2048,10 +3204,14 @@
       "featureCapturedAt": "2026-12-09T07:46:15.136Z",
       "unavailableReason": null,
       "marketCoverage": {
-        "checkedAt": "2026-12-09T07:46:02.053256Z",
+        "checkedAt": "2026-12-09T13:18:24.358763Z",
         "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-09",
         "status": "matched",
         "books": [
+          {
+            "sportsbook": "bet365",
+            "status": "available"
+          },
           {
             "sportsbook": "caesars",
             "status": "available"
@@ -2063,15 +3223,27 @@
           {
             "sportsbook": "fanatics",
             "status": "available"
+          },
+          {
+            "sportsbook": "fanduel",
+            "status": "available"
           }
         ]
       },
       "markets": [
         {
+          "sportsbook": "bet365",
+          "openingLine": 78.5,
+          "latestLine": 78.5,
+          "capturedAt": "2026-12-09T13:18:24.358763Z",
+          "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-09",
+          "closingVerified": false
+        },
+        {
           "sportsbook": "caesars",
           "openingLine": 78.5,
           "latestLine": 78.5,
-          "capturedAt": "2026-12-09T07:46:02.053256Z",
+          "capturedAt": "2026-12-09T13:18:24.358763Z",
           "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-09",
           "closingVerified": false
         },
@@ -2079,7 +3251,7 @@
           "sportsbook": "draftkings",
           "openingLine": 78.5,
           "latestLine": 78.5,
-          "capturedAt": "2026-12-09T07:46:02.053256Z",
+          "capturedAt": "2026-12-09T13:18:24.358763Z",
           "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-09",
           "closingVerified": false
         },
@@ -2087,7 +3259,15 @@
           "sportsbook": "fanatics",
           "openingLine": 79.5,
           "latestLine": 78.5,
-          "capturedAt": "2026-12-09T07:46:02.053256Z",
+          "capturedAt": "2026-12-09T13:18:24.358763Z",
+          "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-09",
+          "closingVerified": false
+        },
+        {
+          "sportsbook": "fanduel",
+          "openingLine": 77.5,
+          "latestLine": 78.5,
+          "capturedAt": "2026-12-09T13:18:24.358763Z",
           "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-09",
           "closingVerified": false
         }
@@ -2119,7 +3299,7 @@
       "featureCapturedAt": null,
       "unavailableReason": "One or both teams are outside the model's team-stat coverage.",
       "marketCoverage": {
-        "checkedAt": "2026-12-09T07:46:02.053256Z",
+        "checkedAt": "2026-12-09T13:18:24.358763Z",
         "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-09",
         "status": "matched",
         "books": []
@@ -2152,7 +3332,7 @@
       "featureCapturedAt": null,
       "unavailableReason": "One or both teams are outside the model's team-stat coverage.",
       "marketCoverage": {
-        "checkedAt": "2026-12-09T07:46:02.053256Z",
+        "checkedAt": "2026-12-09T13:18:24.358763Z",
         "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-09",
         "status": "matched",
         "books": []
@@ -2185,7 +3365,7 @@
       "featureCapturedAt": "2026-12-09T07:46:15.136Z",
       "unavailableReason": null,
       "marketCoverage": {
-        "checkedAt": "2026-12-09T07:46:02.053256Z",
+        "checkedAt": "2026-12-09T13:18:24.358763Z",
         "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-09",
         "status": "matched",
         "books": [
@@ -2199,8 +3379,8 @@
         {
           "sportsbook": "fanatics",
           "openingLine": 75.5,
-          "latestLine": 75.5,
-          "capturedAt": "2026-12-09T07:46:02.053256Z",
+          "latestLine": 74.5,
+          "capturedAt": "2026-12-09T13:18:24.358763Z",
           "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-09",
           "closingVerified": false
         }
@@ -2232,7 +3412,7 @@
       "featureCapturedAt": "2026-12-09T07:46:15.136Z",
       "unavailableReason": null,
       "marketCoverage": {
-        "checkedAt": "2026-12-09T07:46:02.053256Z",
+        "checkedAt": "2026-12-09T13:18:24.358763Z",
         "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-09",
         "status": "matched",
         "books": [
@@ -2247,7 +3427,7 @@
           "sportsbook": "fanatics",
           "openingLine": 78.5,
           "latestLine": 78.5,
-          "capturedAt": "2026-12-09T07:46:02.053256Z",
+          "capturedAt": "2026-12-09T13:18:24.358763Z",
           "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-09",
           "closingVerified": false
         }
@@ -2279,7 +3459,7 @@
       "featureCapturedAt": null,
       "unavailableReason": "One or both teams are outside the model's team-stat coverage.",
       "marketCoverage": {
-        "checkedAt": "2026-12-09T07:46:02.053256Z",
+        "checkedAt": "2026-12-09T13:18:24.358763Z",
         "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-09",
         "status": "matched",
         "books": []
@@ -2312,10 +3492,18 @@
       "featureCapturedAt": "2026-12-09T07:46:15.136Z",
       "unavailableReason": null,
       "marketCoverage": {
-        "checkedAt": "2026-12-09T07:46:02.053256Z",
+        "checkedAt": "2026-12-09T13:18:24.358763Z",
         "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-09",
         "status": "matched",
         "books": [
+          {
+            "sportsbook": "caesars",
+            "status": "available"
+          },
+          {
+            "sportsbook": "draftkings",
+            "status": "available"
+          },
           {
             "sportsbook": "fanatics",
             "status": "available"
@@ -2324,20 +3512,36 @@
       },
       "markets": [
         {
+          "sportsbook": "caesars",
+          "openingLine": 62.5,
+          "latestLine": 62.5,
+          "capturedAt": "2026-12-09T13:18:24.358763Z",
+          "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-09",
+          "closingVerified": false
+        },
+        {
+          "sportsbook": "draftkings",
+          "openingLine": 62.5,
+          "latestLine": 62.5,
+          "capturedAt": "2026-12-09T13:18:24.358763Z",
+          "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-09",
+          "closingVerified": false
+        },
+        {
           "sportsbook": "fanatics",
           "openingLine": 63.5,
-          "latestLine": 63.5,
-          "capturedAt": "2026-12-09T07:46:02.053256Z",
+          "latestLine": 62.5,
+          "capturedAt": "2026-12-09T13:18:24.358763Z",
           "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-09",
           "closingVerified": false
         }
       ],
       "signal": {
         "method": "model-signal-v1",
-        "score": null,
-        "label": "Unavailable",
-        "reason": "A pregame projection, both components, and the selected line are required.",
-        "fill": null
+        "score": 84,
+        "label": "Aligned",
+        "reason": "6.76-point gap; scoring and pace components agree. Research score, not a hit percentage.",
+        "fill": "#b8daa4"
       }
     },
     {
@@ -2359,32 +3563,92 @@
       "featureCapturedAt": "2026-12-09T07:46:15.136Z",
       "unavailableReason": null,
       "marketCoverage": {
-        "checkedAt": "2026-12-09T07:46:02.053256Z",
+        "checkedAt": "2026-12-09T13:18:24.358763Z",
         "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-09",
         "status": "matched",
         "books": [
           {
+            "sportsbook": "bet_rivers_co",
+            "status": "available"
+          },
+          {
+            "sportsbook": "caesars",
+            "status": "available"
+          },
+          {
+            "sportsbook": "draftkings",
+            "status": "available"
+          },
+          {
             "sportsbook": "fanatics",
+            "status": "available"
+          },
+          {
+            "sportsbook": "fanduel",
+            "status": "available"
+          },
+          {
+            "sportsbook": "hardrock",
             "status": "available"
           }
         ]
       },
       "markets": [
         {
+          "sportsbook": "bet_rivers_co",
+          "openingLine": 68.5,
+          "latestLine": 68.5,
+          "capturedAt": "2026-12-09T13:18:24.358763Z",
+          "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-09",
+          "closingVerified": false
+        },
+        {
+          "sportsbook": "caesars",
+          "openingLine": 68.5,
+          "latestLine": 68.5,
+          "capturedAt": "2026-12-09T13:18:24.358763Z",
+          "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-09",
+          "closingVerified": false
+        },
+        {
+          "sportsbook": "draftkings",
+          "openingLine": 68.5,
+          "latestLine": 68.5,
+          "capturedAt": "2026-12-09T13:18:24.358763Z",
+          "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-09",
+          "closingVerified": false
+        },
+        {
           "sportsbook": "fanatics",
           "openingLine": 68.5,
           "latestLine": 68.5,
-          "capturedAt": "2026-12-09T07:46:02.053256Z",
+          "capturedAt": "2026-12-09T13:18:24.358763Z",
+          "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-09",
+          "closingVerified": false
+        },
+        {
+          "sportsbook": "fanduel",
+          "openingLine": 68.5,
+          "latestLine": 68.5,
+          "capturedAt": "2026-12-09T13:18:24.358763Z",
+          "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-09",
+          "closingVerified": false
+        },
+        {
+          "sportsbook": "hardrock",
+          "openingLine": 68.5,
+          "latestLine": 68.5,
+          "capturedAt": "2026-12-09T13:18:24.358763Z",
           "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-09",
           "closingVerified": false
         }
       ],
       "signal": {
         "method": "model-signal-v1",
-        "score": null,
-        "label": "Unavailable",
-        "reason": "A pregame projection, both components, and the selected line are required.",
-        "fill": null
+        "score": 75,
+        "label": "Aligned",
+        "reason": "6.01-point gap; scoring and pace components agree. Research score, not a hit percentage.",
+        "fill": "#bedead"
       }
     },
     {
@@ -2406,32 +3670,56 @@
       "featureCapturedAt": "2026-12-09T07:46:15.136Z",
       "unavailableReason": null,
       "marketCoverage": {
-        "checkedAt": "2026-12-09T07:46:02.053256Z",
+        "checkedAt": "2026-12-09T13:18:24.358763Z",
         "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-09",
         "status": "matched",
         "books": [
           {
+            "sportsbook": "draftkings",
+            "status": "available"
+          },
+          {
             "sportsbook": "fanatics",
+            "status": "available"
+          },
+          {
+            "sportsbook": "fanduel",
             "status": "available"
           }
         ]
       },
       "markets": [
         {
+          "sportsbook": "draftkings",
+          "openingLine": 67.5,
+          "latestLine": 67.5,
+          "capturedAt": "2026-12-09T13:18:24.358763Z",
+          "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-09",
+          "closingVerified": false
+        },
+        {
           "sportsbook": "fanatics",
           "openingLine": 68.5,
-          "latestLine": 68.5,
-          "capturedAt": "2026-12-09T07:46:02.053256Z",
+          "latestLine": 67.5,
+          "capturedAt": "2026-12-09T13:18:24.358763Z",
+          "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-09",
+          "closingVerified": false
+        },
+        {
+          "sportsbook": "fanduel",
+          "openingLine": 66.5,
+          "latestLine": 66.5,
+          "capturedAt": "2026-12-09T13:18:24.358763Z",
           "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-09",
           "closingVerified": false
         }
       ],
       "signal": {
         "method": "model-signal-v1",
-        "score": null,
-        "label": "Unavailable",
-        "reason": "A pregame projection, both components, and the selected line are required.",
-        "fill": null
+        "score": 29,
+        "label": "Aligned",
+        "reason": "2.32-point gap; scoring and pace components agree. Research score, not a hit percentage.",
+        "fill": "#e0efd6"
       }
     },
     {
@@ -2453,10 +3741,18 @@
       "featureCapturedAt": "2026-12-09T07:46:15.136Z",
       "unavailableReason": null,
       "marketCoverage": {
-        "checkedAt": "2026-12-09T07:46:02.053256Z",
+        "checkedAt": "2026-12-09T13:18:24.358763Z",
         "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-09",
         "status": "matched",
         "books": [
+          {
+            "sportsbook": "caesars",
+            "status": "available"
+          },
+          {
+            "sportsbook": "draftkings",
+            "status": "available"
+          },
           {
             "sportsbook": "fanatics",
             "status": "available"
@@ -2465,20 +3761,36 @@
       },
       "markets": [
         {
+          "sportsbook": "caesars",
+          "openingLine": 78.5,
+          "latestLine": 78.5,
+          "capturedAt": "2026-12-09T13:18:24.358763Z",
+          "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-09",
+          "closingVerified": false
+        },
+        {
+          "sportsbook": "draftkings",
+          "openingLine": 77.5,
+          "latestLine": 77.5,
+          "capturedAt": "2026-12-09T13:18:24.358763Z",
+          "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-09",
+          "closingVerified": false
+        },
+        {
           "sportsbook": "fanatics",
           "openingLine": 78.5,
           "latestLine": 78.5,
-          "capturedAt": "2026-12-09T07:46:02.053256Z",
+          "capturedAt": "2026-12-09T13:18:24.358763Z",
           "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-09",
           "closingVerified": false
         }
       ],
       "signal": {
         "method": "model-signal-v1",
-        "score": null,
-        "label": "Unavailable",
-        "reason": "A pregame projection, both components, and the selected line are required.",
-        "fill": null
+        "score": 1,
+        "label": "Mixed",
+        "reason": "0.20-point gap; components do not both agree. Research score, not a hit percentage.",
+        "fill": "#f4faef"
       }
     },
     {
@@ -2500,32 +3812,68 @@
       "featureCapturedAt": "2026-12-09T07:46:15.136Z",
       "unavailableReason": null,
       "marketCoverage": {
-        "checkedAt": "2026-12-09T07:46:02.053256Z",
+        "checkedAt": "2026-12-09T13:18:24.358763Z",
         "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-09",
         "status": "matched",
         "books": [
           {
+            "sportsbook": "caesars",
+            "status": "available"
+          },
+          {
+            "sportsbook": "draftkings",
+            "status": "available"
+          },
+          {
             "sportsbook": "fanatics",
+            "status": "available"
+          },
+          {
+            "sportsbook": "fanduel",
             "status": "available"
           }
         ]
       },
       "markets": [
         {
+          "sportsbook": "caesars",
+          "openingLine": 62.5,
+          "latestLine": 63.5,
+          "capturedAt": "2026-12-09T13:18:24.358763Z",
+          "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-09",
+          "closingVerified": false
+        },
+        {
+          "sportsbook": "draftkings",
+          "openingLine": 63.5,
+          "latestLine": 63.5,
+          "capturedAt": "2026-12-09T13:18:24.358763Z",
+          "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-09",
+          "closingVerified": false
+        },
+        {
           "sportsbook": "fanatics",
           "openingLine": 64.5,
-          "latestLine": 64.5,
-          "capturedAt": "2026-12-09T07:46:02.053256Z",
+          "latestLine": 63.5,
+          "capturedAt": "2026-12-09T13:18:24.358763Z",
+          "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-09",
+          "closingVerified": false
+        },
+        {
+          "sportsbook": "fanduel",
+          "openingLine": 62.5,
+          "latestLine": 62.5,
+          "capturedAt": "2026-12-09T13:18:24.358763Z",
           "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-09",
           "closingVerified": false
         }
       ],
       "signal": {
         "method": "model-signal-v1",
-        "score": null,
-        "label": "Unavailable",
-        "reason": "A pregame projection, both components, and the selected line are required.",
-        "fill": null
+        "score": 53,
+        "label": "Aligned",
+        "reason": "4.27-point gap; scoring and pace components agree. Research score, not a hit percentage.",
+        "fill": "#cee6c0"
       }
     },
     {
@@ -2547,7 +3895,7 @@
       "featureCapturedAt": "2026-12-09T07:46:15.136Z",
       "unavailableReason": null,
       "marketCoverage": {
-        "checkedAt": "2026-12-09T07:46:02.053256Z",
+        "checkedAt": "2026-12-09T13:18:24.358763Z",
         "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-09",
         "status": "matched",
         "books": [
@@ -2562,7 +3910,7 @@
           "sportsbook": "fanatics",
           "openingLine": 69.5,
           "latestLine": 70.5,
-          "capturedAt": "2026-12-09T07:46:02.053256Z",
+          "capturedAt": "2026-12-09T13:18:24.358763Z",
           "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-09",
           "closingVerified": false
         }
@@ -2594,7 +3942,7 @@
       "featureCapturedAt": null,
       "unavailableReason": "One or both teams are outside the model's team-stat coverage.",
       "marketCoverage": {
-        "checkedAt": "2026-12-09T07:46:02.053256Z",
+        "checkedAt": "2026-12-09T13:18:24.358763Z",
         "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-09",
         "status": "matched",
         "books": []
@@ -2627,32 +3975,68 @@
       "featureCapturedAt": "2026-12-09T07:46:15.136Z",
       "unavailableReason": null,
       "marketCoverage": {
-        "checkedAt": "2026-12-09T07:46:02.053256Z",
+        "checkedAt": "2026-12-09T13:18:24.358763Z",
         "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-09",
         "status": "matched",
         "books": [
           {
+            "sportsbook": "caesars",
+            "status": "available"
+          },
+          {
+            "sportsbook": "draftkings",
+            "status": "available"
+          },
+          {
             "sportsbook": "fanatics",
+            "status": "available"
+          },
+          {
+            "sportsbook": "fanduel",
             "status": "available"
           }
         ]
       },
       "markets": [
         {
+          "sportsbook": "caesars",
+          "openingLine": 69.5,
+          "latestLine": 69.5,
+          "capturedAt": "2026-12-09T13:18:24.358763Z",
+          "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-09",
+          "closingVerified": false
+        },
+        {
+          "sportsbook": "draftkings",
+          "openingLine": 69.5,
+          "latestLine": 69.5,
+          "capturedAt": "2026-12-09T13:18:24.358763Z",
+          "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-09",
+          "closingVerified": false
+        },
+        {
           "sportsbook": "fanatics",
           "openingLine": 68.5,
           "latestLine": 68.5,
-          "capturedAt": "2026-12-09T07:46:02.053256Z",
+          "capturedAt": "2026-12-09T13:18:24.358763Z",
+          "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-09",
+          "closingVerified": false
+        },
+        {
+          "sportsbook": "fanduel",
+          "openingLine": 68.5,
+          "latestLine": 68.5,
+          "capturedAt": "2026-12-09T13:18:24.358763Z",
           "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-09",
           "closingVerified": false
         }
       ],
       "signal": {
         "method": "model-signal-v1",
-        "score": null,
-        "label": "Unavailable",
-        "reason": "A pregame projection, both components, and the selected line are required.",
-        "fill": null
+        "score": 7,
+        "label": "Mixed",
+        "reason": "1.14-point gap; components do not both agree. Research score, not a hit percentage.",
+        "fill": "#f0f7ea"
       }
     },
     {
@@ -2674,32 +4058,56 @@
       "featureCapturedAt": "2026-12-09T07:46:15.136Z",
       "unavailableReason": null,
       "marketCoverage": {
-        "checkedAt": "2026-12-09T07:46:02.053256Z",
+        "checkedAt": "2026-12-09T13:18:24.358763Z",
         "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-09",
         "status": "matched",
         "books": [
           {
+            "sportsbook": "draftkings",
+            "status": "available"
+          },
+          {
             "sportsbook": "fanatics",
+            "status": "available"
+          },
+          {
+            "sportsbook": "fanduel",
             "status": "available"
           }
         ]
       },
       "markets": [
         {
+          "sportsbook": "draftkings",
+          "openingLine": 69.5,
+          "latestLine": 69.5,
+          "capturedAt": "2026-12-09T13:18:24.358763Z",
+          "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-09",
+          "closingVerified": false
+        },
+        {
           "sportsbook": "fanatics",
           "openingLine": 69.5,
           "latestLine": 69.5,
-          "capturedAt": "2026-12-09T07:46:02.053256Z",
+          "capturedAt": "2026-12-09T13:18:24.358763Z",
+          "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-09",
+          "closingVerified": false
+        },
+        {
+          "sportsbook": "fanduel",
+          "openingLine": 68.5,
+          "latestLine": 68.5,
+          "capturedAt": "2026-12-09T13:18:24.358763Z",
           "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-09",
           "closingVerified": false
         }
       ],
       "signal": {
         "method": "model-signal-v1",
-        "score": null,
-        "label": "Unavailable",
-        "reason": "A pregame projection, both components, and the selected line are required.",
-        "fill": null
+        "score": 26,
+        "label": "Aligned",
+        "reason": "2.11-point gap; scoring and pace components agree. Research score, not a hit percentage.",
+        "fill": "#e2f0d9"
       }
     },
     {
@@ -2721,32 +4129,68 @@
       "featureCapturedAt": "2026-12-09T07:46:15.136Z",
       "unavailableReason": null,
       "marketCoverage": {
-        "checkedAt": "2026-12-09T07:46:02.053256Z",
+        "checkedAt": "2026-12-09T13:18:24.358763Z",
         "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-09",
         "status": "matched",
         "books": [
           {
+            "sportsbook": "caesars",
+            "status": "available"
+          },
+          {
+            "sportsbook": "draftkings",
+            "status": "available"
+          },
+          {
             "sportsbook": "fanatics",
+            "status": "available"
+          },
+          {
+            "sportsbook": "fanduel",
             "status": "available"
           }
         ]
       },
       "markets": [
         {
+          "sportsbook": "caesars",
+          "openingLine": 67.5,
+          "latestLine": 67.5,
+          "capturedAt": "2026-12-09T13:18:24.358763Z",
+          "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-09",
+          "closingVerified": false
+        },
+        {
+          "sportsbook": "draftkings",
+          "openingLine": 67.5,
+          "latestLine": 67.5,
+          "capturedAt": "2026-12-09T13:18:24.358763Z",
+          "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-09",
+          "closingVerified": false
+        },
+        {
           "sportsbook": "fanatics",
           "openingLine": 69.5,
-          "latestLine": 69.5,
-          "capturedAt": "2026-12-09T07:46:02.053256Z",
+          "latestLine": 68.5,
+          "capturedAt": "2026-12-09T13:18:24.358763Z",
+          "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-09",
+          "closingVerified": false
+        },
+        {
+          "sportsbook": "fanduel",
+          "openingLine": 67.5,
+          "latestLine": 67.5,
+          "capturedAt": "2026-12-09T13:18:24.358763Z",
           "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-09",
           "closingVerified": false
         }
       ],
       "signal": {
         "method": "model-signal-v1",
-        "score": null,
-        "label": "Unavailable",
-        "reason": "A pregame projection, both components, and the selected line are required.",
-        "fill": null
+        "score": 48,
+        "label": "Aligned",
+        "reason": "3.87-point gap; scoring and pace components agree. Research score, not a hit percentage.",
+        "fill": "#d2e8c5"
       }
     },
     {
@@ -2768,7 +4212,7 @@
       "featureCapturedAt": null,
       "unavailableReason": "One or both teams are outside the model's team-stat coverage.",
       "marketCoverage": {
-        "checkedAt": "2026-12-09T07:46:02.053256Z",
+        "checkedAt": "2026-12-09T13:18:24.358763Z",
         "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-09",
         "status": "matched",
         "books": []
@@ -2801,32 +4245,68 @@
       "featureCapturedAt": "2026-12-09T07:46:15.136Z",
       "unavailableReason": null,
       "marketCoverage": {
-        "checkedAt": "2026-12-09T07:46:02.053256Z",
+        "checkedAt": "2026-12-09T13:18:24.358763Z",
         "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-09",
         "status": "matched",
         "books": [
           {
+            "sportsbook": "caesars",
+            "status": "available"
+          },
+          {
+            "sportsbook": "draftkings",
+            "status": "available"
+          },
+          {
             "sportsbook": "fanatics",
+            "status": "available"
+          },
+          {
+            "sportsbook": "fanduel",
             "status": "available"
           }
         ]
       },
       "markets": [
         {
+          "sportsbook": "caesars",
+          "openingLine": 77.5,
+          "latestLine": 77.5,
+          "capturedAt": "2026-12-09T13:18:24.358763Z",
+          "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-09",
+          "closingVerified": false
+        },
+        {
+          "sportsbook": "draftkings",
+          "openingLine": 78.5,
+          "latestLine": 77.5,
+          "capturedAt": "2026-12-09T13:18:24.358763Z",
+          "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-09",
+          "closingVerified": false
+        },
+        {
           "sportsbook": "fanatics",
           "openingLine": 78.5,
           "latestLine": 78.5,
-          "capturedAt": "2026-12-09T07:46:02.053256Z",
+          "capturedAt": "2026-12-09T13:18:24.358763Z",
+          "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-09",
+          "closingVerified": false
+        },
+        {
+          "sportsbook": "fanduel",
+          "openingLine": 77.5,
+          "latestLine": 76.5,
+          "capturedAt": "2026-12-09T13:18:24.358763Z",
           "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-09",
           "closingVerified": false
         }
       ],
       "signal": {
         "method": "model-signal-v1",
-        "score": null,
-        "label": "Unavailable",
-        "reason": "A pregame projection, both components, and the selected line are required.",
-        "fill": null
+        "score": 48,
+        "label": "Aligned",
+        "reason": "3.84-point gap; scoring and pace components agree. Research score, not a hit percentage.",
+        "fill": "#d2e8c5"
       }
     },
     {
@@ -2848,7 +4328,7 @@
       "featureCapturedAt": null,
       "unavailableReason": "One or both teams are outside the model's team-stat coverage.",
       "marketCoverage": {
-        "checkedAt": "2026-12-09T07:46:02.053256Z",
+        "checkedAt": "2026-12-09T13:18:24.358763Z",
         "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-09",
         "status": "not_matched",
         "books": []
@@ -4835,28 +6315,58 @@
     },
     {
       "date": "2026-12-09",
-      "checkedAt": "2026-12-09T07:46:02.053256Z",
+      "checkedAt": "2026-12-09T13:18:24.358763Z",
       "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-09",
       "boardGames": 53,
       "matchedGames": 53,
       "unmatchedGames": 0,
       "books": [
         {
+          "sportsbook": "bet365",
+          "sourceLines": 9,
+          "importedLines": 9,
+          "unmatchedLines": 0
+        },
+        {
+          "sportsbook": "bet_rivers_co",
+          "sourceLines": 14,
+          "importedLines": 14,
+          "unmatchedLines": 0
+        },
+        {
+          "sportsbook": "betmgm",
+          "sourceLines": 15,
+          "importedLines": 15,
+          "unmatchedLines": 0
+        },
+        {
           "sportsbook": "caesars",
-          "sourceLines": 1,
-          "importedLines": 1,
+          "sourceLines": 23,
+          "importedLines": 23,
           "unmatchedLines": 0
         },
         {
           "sportsbook": "draftkings",
-          "sourceLines": 1,
-          "importedLines": 1,
+          "sourceLines": 30,
+          "importedLines": 30,
           "unmatchedLines": 0
         },
         {
           "sportsbook": "fanatics",
           "sourceLines": 36,
           "importedLines": 36,
+          "unmatchedLines": 0
+        },
+        {
+          "sportsbook": "fanduel",
+          "sourceLines": 26,
+          "importedLines": 26,
+          "unmatchedLines": 0
+        },
+        {
+          "sportsbook": "hardrock",
+          "sourceLines": 8,
+          "importedLines": 8,
           "unmatchedLines": 0
         }
       ]
