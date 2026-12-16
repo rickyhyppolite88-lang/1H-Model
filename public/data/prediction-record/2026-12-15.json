@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-15T08:48:07.180Z",
+  "updatedAt": "2026-12-16T03:14:32.911Z",
   "entryPolicy": {
     "method": "last-pretip-v1",
     "startedAt": "2026-11-10T21:33:29.039Z",
@@ -6806,7 +6806,1804 @@
           "name": "Seattle U Redhawks"
         }
       }
+    },
+    {
+      "id": "2026-27_401920802_v2",
+      "season": "2026-27",
+      "gameId": "401920802",
+      "gameDate": "2026-12-15",
+      "version": 2,
+      "recordedAt": "2026-12-16T03:14:32.911Z",
+      "signalCalculatedAt": "2026-12-16T03:14:32.911Z",
+      "origin": "batch_capture",
+      "evidence": null,
+      "inputSnapshots": {
+        "prior": "data/input-snapshots/5d7d1cdd590b01d65ca838308bd098bc8be58fdb5d96faf922f4c44677d6d7de.json",
+        "current": "data/input-snapshots/58516fc8adeca3b2bd21bda77b6e02a5a81d80169586624e26d6cf3d3547091c.json",
+        "currentMatchesFrozenInputs": false
+      },
+      "modelVersion": "season-bridge-v1",
+      "source": {
+        "repository": "https://github.com/rickyhyppolite88-lang/1H-Model",
+        "projectionCode": "https://github.com/rickyhyppolite88-lang/1H-Model/blob/5e5abdc556467e24f17c57b608c6cfd5ae0c1f03/src/model/predictor.ts",
+        "batchCode": "https://github.com/rickyhyppolite88-lang/1H-Model/blob/5e5abdc556467e24f17c57b608c6cfd5ae0c1f03/src/model/predictions.ts",
+        "revision": "5e5abdc556467e24f17c57b608c6cfd5ae0c1f03"
+      },
+      "state": "unavailable",
+      "sportsbook": "draftkings",
+      "basis": "latest",
+      "comparison": {
+        "line": null,
+        "signedEdge": null,
+        "lean": null
+      },
+      "signal": {
+        "method": "model-signal-v1",
+        "score": null,
+        "label": "Closed",
+        "reason": "Tipoff has passed; current games are not ranked as upcoming picks.",
+        "fill": null
+      },
+      "prediction": {
+        "gameId": "401920802",
+        "startsAt": "2026-12-16T01:00:00Z",
+        "awayTeam": "Auburn Tigers",
+        "homeTeam": "Middle Tennessee Blue Raiders",
+        "awayConference": "SEC",
+        "homeConference": "Conference USA",
+        "awayRank": null,
+        "homeRank": null,
+        "rankingsKnown": true,
+        "status": "Final",
+        "projectedFirstHalfTotal": null,
+        "actualFirstHalfTotal": 89,
+        "simpleTotal": null,
+        "paceAdjustedTotal": null,
+        "featureKind": null,
+        "featureCapturedAt": null,
+        "unavailableReason": "No valid pregame feature archive or eligible season-debut reconstruction.",
+        "marketCoverage": {
+          "checkedAt": "2026-12-16T03:14:14.267308Z",
+          "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-15",
+          "status": "not_matched",
+          "books": []
+        },
+        "markets": [
+          {
+            "sportsbook": "fanatics",
+            "openingLine": 69.5,
+            "latestLine": null,
+            "capturedAt": "2026-12-15T08:47:52.349894Z",
+            "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-15",
+            "closingVerified": false
+          }
+        ],
+        "signal": {
+          "method": "model-signal-v1",
+          "score": null,
+          "label": "Closed",
+          "reason": "Tipoff has passed; current games are not ranked as upcoming picks.",
+          "fill": null
+        }
+      },
+      "features": {
+        "kind": "captured_pregame",
+        "capturedAt": "2026-12-15T07:44:15.626Z",
+        "priorAsOf": "2026-04-07",
+        "currentAsOf": "2026-12-15",
+        "modelVersion": "season-bridge-v1",
+        "statsRetrievedAt": "2026-12-15T07:43:57.187564Z",
+        "away": {
+          "id": "middle-tennessee-st-blue-raiders",
+          "name": "Middle Tenn",
+          "firstHalfPoints": 33.36291852919971,
+          "pace": 70.4005075702956,
+          "offensiveEfficiency": 1.036060043258832,
+          "defensiveEfficiency": 1.0698005767844267,
+          "currentWeight": 0.5789473684210527,
+          "currentGames": 11,
+          "priorAvailable": true,
+          "strengthOfSchedule": -3.7,
+          "notes": [
+            "Roster continuity is not measured; league regression reduces reliance on last year's roster."
+          ]
+        },
+        "home": {
+          "id": "auburn-tigers",
+          "name": "Auburn",
+          "firstHalfPoints": 37.98752511415525,
+          "pace": 70.57609132420092,
+          "offensiveEfficiency": 1.153196712328767,
+          "defensiveEfficiency": 0.9885783866057838,
+          "currentWeight": 0.5555555555555556,
+          "currentGames": 10,
+          "priorAvailable": true,
+          "strengthOfSchedule": 8.6,
+          "notes": [
+            "Roster continuity is not measured; league regression reduces reliance on last year's roster."
+          ]
+        }
+      },
+      "quotes": [
+        {
+          "sportsbook": "fanatics",
+          "opening": {
+            "total": 69.5,
+            "overPrice": -105,
+            "underPrice": -115
+          },
+          "latest": {
+            "total": 68.5,
+            "overPrice": -110,
+            "underPrice": -110
+          },
+          "openingCapturedAt": "2026-12-15T07:43:59.412935Z",
+          "latestCapturedAt": "2026-12-15T08:47:52.349894Z",
+          "closingVerified": false,
+          "quoteTimestamp": null,
+          "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-15"
+        }
+      ],
+      "participants": {
+        "away": {
+          "espnId": "2",
+          "modelId": "auburn-tigers",
+          "name": "Auburn Tigers"
+        },
+        "home": {
+          "espnId": "2393",
+          "modelId": "middle-tennessee-st-blue-raiders",
+          "name": "Middle Tennessee Blue Raiders"
+        }
+      }
+    },
+    {
+      "id": "2026-27_401917575_v2",
+      "season": "2026-27",
+      "gameId": "401917575",
+      "gameDate": "2026-12-15",
+      "version": 2,
+      "recordedAt": "2026-12-16T03:14:32.911Z",
+      "signalCalculatedAt": "2026-12-16T03:14:32.911Z",
+      "origin": "batch_capture",
+      "evidence": null,
+      "inputSnapshots": {
+        "prior": "data/input-snapshots/5d7d1cdd590b01d65ca838308bd098bc8be58fdb5d96faf922f4c44677d6d7de.json",
+        "current": "data/input-snapshots/58516fc8adeca3b2bd21bda77b6e02a5a81d80169586624e26d6cf3d3547091c.json",
+        "currentMatchesFrozenInputs": false
+      },
+      "modelVersion": "season-bridge-v1",
+      "source": {
+        "repository": "https://github.com/rickyhyppolite88-lang/1H-Model",
+        "projectionCode": "https://github.com/rickyhyppolite88-lang/1H-Model/blob/5e5abdc556467e24f17c57b608c6cfd5ae0c1f03/src/model/predictor.ts",
+        "batchCode": "https://github.com/rickyhyppolite88-lang/1H-Model/blob/5e5abdc556467e24f17c57b608c6cfd5ae0c1f03/src/model/predictions.ts",
+        "revision": "5e5abdc556467e24f17c57b608c6cfd5ae0c1f03"
+      },
+      "state": "historical",
+      "sportsbook": "draftkings",
+      "basis": "latest",
+      "comparison": {
+        "line": null,
+        "signedEdge": null,
+        "lean": null
+      },
+      "signal": {
+        "method": "model-signal-v1",
+        "score": null,
+        "label": "Closed",
+        "reason": "Tipoff has passed; current games are not ranked as upcoming picks.",
+        "fill": null
+      },
+      "prediction": {
+        "gameId": "401917575",
+        "startsAt": "2026-12-16T02:00:00Z",
+        "awayTeam": "Pacific Tigers",
+        "homeTeam": "New Mexico State Aggies",
+        "awayConference": "West Coast",
+        "homeConference": "Conference USA",
+        "awayRank": null,
+        "homeRank": null,
+        "rankingsKnown": true,
+        "status": "In Progress",
+        "projectedFirstHalfTotal": 67.88603586886605,
+        "actualFirstHalfTotal": 41,
+        "simpleTotal": 65.92785327245053,
+        "paceAdjustedTotal": 70.82330976348932,
+        "featureKind": "captured_pregame",
+        "featureCapturedAt": "2026-12-15T07:44:15.626Z",
+        "unavailableReason": null,
+        "marketCoverage": {
+          "checkedAt": "2026-12-16T03:14:14.267308Z",
+          "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-15",
+          "status": "not_matched",
+          "books": []
+        },
+        "markets": [
+          {
+            "sportsbook": "fanatics",
+            "openingLine": 63.5,
+            "latestLine": null,
+            "capturedAt": "2026-12-15T08:47:52.349894Z",
+            "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-15",
+            "closingVerified": false
+          }
+        ],
+        "signal": {
+          "method": "model-signal-v1",
+          "score": null,
+          "label": "Closed",
+          "reason": "Tipoff has passed; current games are not ranked as upcoming picks.",
+          "fill": null
+        }
+      },
+      "features": {
+        "kind": "captured_pregame",
+        "capturedAt": "2026-12-15T07:44:15.626Z",
+        "priorAsOf": "2026-04-07",
+        "currentAsOf": "2026-12-15",
+        "modelVersion": "season-bridge-v1",
+        "statsRetrievedAt": "2026-12-15T07:43:57.187564Z",
+        "away": {
+          "id": "pacific-tigers",
+          "name": "Pacific",
+          "firstHalfPoints": 34.904772602739726,
+          "pace": 67.97048219178083,
+          "offensiveEfficiency": 1.0378570410958905,
+          "defensiveEfficiency": 0.9932205479452053,
+          "currentWeight": 0.6,
+          "currentGames": 12,
+          "priorAvailable": true,
+          "strengthOfSchedule": -3.6,
+          "notes": [
+            "Roster continuity is not measured; league regression reduces reliance on last year's roster."
+          ]
+        },
+        "home": {
+          "id": "new-mexico-st-aggies",
+          "name": "New Mexico St",
+          "firstHalfPoints": 31.023080669710808,
+          "pace": 70.61164687975646,
+          "offensiveEfficiency": 0.9948411567732116,
+          "defensiveEfficiency": 1.0625339421613391,
+          "currentWeight": 0.5555555555555556,
+          "currentGames": 10,
+          "priorAvailable": true,
+          "strengthOfSchedule": 1.2,
+          "notes": [
+            "Roster continuity is not measured; league regression reduces reliance on last year's roster."
+          ]
+        }
+      },
+      "quotes": [
+        {
+          "sportsbook": "fanatics",
+          "opening": {
+            "total": 63.5,
+            "overPrice": 105,
+            "underPrice": -130
+          },
+          "latest": {
+            "total": 63.5,
+            "overPrice": -120,
+            "underPrice": 100
+          },
+          "openingCapturedAt": "2026-12-15T07:43:59.412935Z",
+          "latestCapturedAt": "2026-12-15T08:47:52.349894Z",
+          "closingVerified": false,
+          "quoteTimestamp": null,
+          "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-15"
+        }
+      ],
+      "participants": {
+        "away": {
+          "espnId": "279",
+          "modelId": "pacific-tigers",
+          "name": "Pacific Tigers"
+        },
+        "home": {
+          "espnId": "166",
+          "modelId": "new-mexico-st-aggies",
+          "name": "New Mexico State Aggies"
+        }
+      }
     }
   ],
-  "results": []
+  "results": [
+    {
+      "id": "2026-27:401919854_result1",
+      "season": "2026-27",
+      "gameId": "401919854",
+      "observedAt": "2026-12-16T03:14:32.911Z",
+      "sourceCapturedAt": "2026-12-16T03:14:13.412859Z",
+      "startsAt": "2026-12-15T16:00:00Z",
+      "awayPoints": 20,
+      "homePoints": 46,
+      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard?dates=20261215&groups=50&limit=1000",
+      "participants": {
+        "away": {
+          "espnId": "2517",
+          "modelId": null,
+          "name": "Regis College Pride"
+        },
+        "home": {
+          "espnId": "284",
+          "modelId": "stonehill-skyhawks",
+          "name": "Stonehill Skyhawks"
+        }
+      },
+      "context": {
+        "neutralSite": false,
+        "conferenceGame": false,
+        "matchupType": "nonconference_regular",
+        "eventLabel": null,
+        "venueId": "7341",
+        "venueKey": "id:7341",
+        "venueName": "Merkert Gymnasium",
+        "city": "South Easton",
+        "state": "MA"
+      }
+    },
+    {
+      "id": "2026-27:401926119_result1",
+      "season": "2026-27",
+      "gameId": "401926119",
+      "observedAt": "2026-12-16T03:14:32.911Z",
+      "sourceCapturedAt": "2026-12-16T03:14:13.412859Z",
+      "startsAt": "2026-12-15T17:00:00Z",
+      "awayPoints": 12,
+      "homePoints": 41,
+      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard?dates=20261215&groups=50&limit=1000",
+      "participants": {
+        "away": {
+          "espnId": "2081",
+          "modelId": null,
+          "name": "Bryan Lions"
+        },
+        "home": {
+          "espnId": "2535",
+          "modelId": "samford-bulldogs",
+          "name": "Samford Bulldogs"
+        }
+      },
+      "context": {
+        "neutralSite": false,
+        "conferenceGame": false,
+        "matchupType": "nonconference_regular",
+        "eventLabel": null,
+        "venueId": "2191",
+        "venueKey": "id:2191",
+        "venueName": "Pete Hanna Center",
+        "city": "Homewood",
+        "state": "AL"
+      }
+    },
+    {
+      "id": "2026-27:401928349_result1",
+      "season": "2026-27",
+      "gameId": "401928349",
+      "observedAt": "2026-12-16T03:14:32.911Z",
+      "sourceCapturedAt": "2026-12-16T03:14:13.412859Z",
+      "startsAt": "2026-12-15T17:00:00Z",
+      "awayPoints": 35,
+      "homePoints": 45,
+      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard?dates=20261215&groups=50&limit=1000",
+      "participants": {
+        "away": {
+          "espnId": "2019",
+          "modelId": null,
+          "name": "Allen Yellow Jackets"
+        },
+        "home": {
+          "espnId": "2506",
+          "modelId": "presbyterian-blue-hose",
+          "name": "Presbyterian Blue Hose"
+        }
+      },
+      "context": {
+        "neutralSite": false,
+        "conferenceGame": false,
+        "matchupType": "nonconference_regular",
+        "eventLabel": null,
+        "venueId": "2046",
+        "venueKey": "id:2046",
+        "venueName": "Templeton Center",
+        "city": "Clinton",
+        "state": "SC"
+      }
+    },
+    {
+      "id": "2026-27:401929361_result1",
+      "season": "2026-27",
+      "gameId": "401929361",
+      "observedAt": "2026-12-16T03:14:32.911Z",
+      "sourceCapturedAt": "2026-12-16T03:14:13.412859Z",
+      "startsAt": "2026-12-15T17:00:00Z",
+      "awayPoints": 27,
+      "homePoints": 45,
+      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard?dates=20261215&groups=50&limit=1000",
+      "participants": {
+        "away": {
+          "espnId": "2326",
+          "modelId": null,
+          "name": "LeTourneau Yellow Jackets"
+        },
+        "home": {
+          "espnId": "250",
+          "modelId": "texas-arlington-mavericks",
+          "name": "UT Arlington Mavericks"
+        }
+      },
+      "context": {
+        "neutralSite": false,
+        "conferenceGame": false,
+        "matchupType": "nonconference_regular",
+        "eventLabel": null,
+        "venueId": "3416",
+        "venueKey": "id:3416",
+        "venueName": "College Park Center",
+        "city": "Arlington",
+        "state": "TX"
+      }
+    },
+    {
+      "id": "2026-27:401920968_result1",
+      "season": "2026-27",
+      "gameId": "401920968",
+      "observedAt": "2026-12-16T03:14:32.911Z",
+      "sourceCapturedAt": "2026-12-16T03:14:13.412859Z",
+      "startsAt": "2026-12-15T22:00:00Z",
+      "awayPoints": 26,
+      "homePoints": 42,
+      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard?dates=20261215&groups=50&limit=1000",
+      "participants": {
+        "away": {
+          "espnId": "2453",
+          "modelId": "north-alabama-lions",
+          "name": "North Alabama Lions"
+        },
+        "home": {
+          "espnId": "2413",
+          "modelId": "morehead-st-eagles",
+          "name": "Morehead State Eagles"
+        }
+      },
+      "context": {
+        "neutralSite": false,
+        "conferenceGame": false,
+        "matchupType": "nonconference_regular",
+        "eventLabel": null,
+        "venueId": "2174",
+        "venueKey": "id:2174",
+        "venueName": "Ellis T. Johnson Arena",
+        "city": "Morehead",
+        "state": "KY"
+      }
+    },
+    {
+      "id": "2026-27:401924885_result1",
+      "season": "2026-27",
+      "gameId": "401924885",
+      "observedAt": "2026-12-16T03:14:32.911Z",
+      "sourceCapturedAt": "2026-12-16T03:14:13.412859Z",
+      "startsAt": "2026-12-15T22:00:00Z",
+      "awayPoints": 40,
+      "homePoints": 40,
+      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard?dates=20261215&groups=50&limit=1000",
+      "participants": {
+        "away": {
+          "espnId": "2561",
+          "modelId": "siena-saints",
+          "name": "Siena Saints"
+        },
+        "home": {
+          "espnId": "2405",
+          "modelId": "monmouth-nj-hawks",
+          "name": "Monmouth Hawks"
+        }
+      },
+      "context": {
+        "neutralSite": false,
+        "conferenceGame": false,
+        "matchupType": "nonconference_regular",
+        "eventLabel": null,
+        "venueId": "2163",
+        "venueKey": "id:2163",
+        "venueName": "Hackensack Meridian Athletic Center",
+        "city": "West Long Branch",
+        "state": "NJ"
+      }
+    },
+    {
+      "id": "2026-27:401926121_result1",
+      "season": "2026-27",
+      "gameId": "401926121",
+      "observedAt": "2026-12-16T03:14:32.911Z",
+      "sourceCapturedAt": "2026-12-16T03:14:13.412859Z",
+      "startsAt": "2026-12-15T22:00:00Z",
+      "awayPoints": 27,
+      "homePoints": 46,
+      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard?dates=20261215&groups=50&limit=1000",
+      "participants": {
+        "away": {
+          "espnId": "2637",
+          "modelId": null,
+          "name": "Texas College Steers"
+        },
+        "home": {
+          "espnId": "2504",
+          "modelId": "prairie-view-am-panthers",
+          "name": "Prairie View A&M Panthers"
+        }
+      },
+      "context": {
+        "neutralSite": false,
+        "conferenceGame": false,
+        "matchupType": "nonconference_regular",
+        "eventLabel": null,
+        "venueId": "2027",
+        "venueKey": "id:2027",
+        "venueName": "William J. Nicks Building",
+        "city": "Prairie View",
+        "state": "TX"
+      }
+    },
+    {
+      "id": "2026-27:401916322_result1",
+      "season": "2026-27",
+      "gameId": "401916322",
+      "observedAt": "2026-12-16T03:14:32.911Z",
+      "sourceCapturedAt": "2026-12-16T03:14:13.412859Z",
+      "startsAt": "2026-12-15T23:00:00Z",
+      "awayPoints": 34,
+      "homePoints": 39,
+      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard?dates=20261215&groups=50&limit=1000",
+      "participants": {
+        "away": {
+          "espnId": "2619",
+          "modelId": "stony-brook-seawolves",
+          "name": "Stony Brook Seawolves"
+        },
+        "home": {
+          "espnId": "194",
+          "modelId": "ohio-st-buckeyes",
+          "name": "Ohio State Buckeyes"
+        }
+      },
+      "context": {
+        "neutralSite": false,
+        "conferenceGame": false,
+        "matchupType": "nonconference_regular",
+        "eventLabel": null,
+        "venueId": "317",
+        "venueKey": "id:317",
+        "venueName": "Schottenstein Center",
+        "city": "Columbus",
+        "state": "OH"
+      }
+    },
+    {
+      "id": "2026-27:401909570_result1",
+      "season": "2026-27",
+      "gameId": "401909570",
+      "observedAt": "2026-12-16T03:14:32.911Z",
+      "sourceCapturedAt": "2026-12-16T03:14:13.412859Z",
+      "startsAt": "2026-12-16T00:00:00Z",
+      "awayPoints": 29,
+      "homePoints": 42,
+      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard?dates=20261215&groups=50&limit=1000",
+      "participants": {
+        "away": {
+          "espnId": "2097",
+          "modelId": "campbell-fighting-camels",
+          "name": "Campbell Fighting Camels"
+        },
+        "home": {
+          "espnId": "150",
+          "modelId": "duke-blue-devils",
+          "name": "Duke Blue Devils"
+        }
+      },
+      "context": {
+        "neutralSite": false,
+        "conferenceGame": false,
+        "matchupType": "nonconference_regular",
+        "eventLabel": null,
+        "venueId": "1914",
+        "venueKey": "id:1914",
+        "venueName": "Cameron Indoor Stadium",
+        "city": "Durham",
+        "state": "NC"
+      }
+    },
+    {
+      "id": "2026-27:401909713_result1",
+      "season": "2026-27",
+      "gameId": "401909713",
+      "observedAt": "2026-12-16T03:14:32.911Z",
+      "sourceCapturedAt": "2026-12-16T03:14:13.412859Z",
+      "startsAt": "2026-12-16T00:00:00Z",
+      "awayPoints": 39,
+      "homePoints": 43,
+      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard?dates=20261215&groups=50&limit=1000",
+      "participants": {
+        "away": {
+          "espnId": "2182",
+          "modelId": "drexel-dragons",
+          "name": "Drexel Dragons"
+        },
+        "home": {
+          "espnId": "221",
+          "modelId": "pittsburgh-panthers",
+          "name": "Pittsburgh Panthers"
+        }
+      },
+      "context": {
+        "neutralSite": false,
+        "conferenceGame": false,
+        "matchupType": "nonconference_regular",
+        "eventLabel": null,
+        "venueId": "2025",
+        "venueKey": "id:2025",
+        "venueName": "Petersen Events Center",
+        "city": "Pittsburgh",
+        "state": "PA"
+      }
+    },
+    {
+      "id": "2026-27:401911192_result1",
+      "season": "2026-27",
+      "gameId": "401911192",
+      "observedAt": "2026-12-16T03:14:32.911Z",
+      "sourceCapturedAt": "2026-12-16T03:14:13.412859Z",
+      "startsAt": "2026-12-16T00:00:00Z",
+      "awayPoints": 37,
+      "homePoints": 26,
+      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard?dates=20261215&groups=50&limit=1000",
+      "participants": {
+        "away": {
+          "espnId": "292",
+          "modelId": "texas-rio-grande-valley-vaqueros",
+          "name": "UT Rio Grande Valley Vaqueros"
+        },
+        "home": {
+          "espnId": "2168",
+          "modelId": "dayton-flyers",
+          "name": "Dayton Flyers"
+        }
+      },
+      "context": {
+        "neutralSite": false,
+        "conferenceGame": false,
+        "matchupType": "nonconference_regular",
+        "eventLabel": null,
+        "venueId": "2039",
+        "venueKey": "id:2039",
+        "venueName": "UD Arena",
+        "city": "Dayton",
+        "state": "OH"
+      }
+    },
+    {
+      "id": "2026-27:401912713_result1",
+      "season": "2026-27",
+      "gameId": "401912713",
+      "observedAt": "2026-12-16T03:14:32.911Z",
+      "sourceCapturedAt": "2026-12-16T03:14:13.412859Z",
+      "startsAt": "2026-12-16T00:00:00Z",
+      "awayPoints": 36,
+      "homePoints": 29,
+      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard?dates=20261215&groups=50&limit=1000",
+      "participants": {
+        "away": {
+          "espnId": "153",
+          "modelId": "north-carolina-tar-heels",
+          "name": "North Carolina Tar Heels"
+        },
+        "home": {
+          "espnId": "152",
+          "modelId": "nc-state-wolfpack",
+          "name": "NC State Wolfpack"
+        }
+      },
+      "context": {
+        "neutralSite": true,
+        "conferenceGame": true,
+        "matchupType": "conference_regular",
+        "eventLabel": "Old Dominion Freight Line Tobacco Road Classic",
+        "venueId": "349",
+        "venueKey": "id:349",
+        "venueName": "First Horizon Coliseum",
+        "city": "Greensboro",
+        "state": "NC"
+      }
+    },
+    {
+      "id": "2026-27:401920206_result1",
+      "season": "2026-27",
+      "gameId": "401920206",
+      "observedAt": "2026-12-16T03:14:32.911Z",
+      "sourceCapturedAt": "2026-12-16T03:14:13.412859Z",
+      "startsAt": "2026-12-16T00:00:00Z",
+      "awayPoints": 11,
+      "homePoints": 30,
+      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard?dates=20261215&groups=50&limit=1000",
+      "participants": {
+        "away": {
+          "espnId": "2115",
+          "modelId": "central-conn-st-blue-devils",
+          "name": "Central Connecticut Blue Devils"
+        },
+        "home": {
+          "espnId": "2670",
+          "modelId": "vcu-rams",
+          "name": "VCU Rams"
+        }
+      },
+      "context": {
+        "neutralSite": false,
+        "conferenceGame": false,
+        "matchupType": "nonconference_regular",
+        "eventLabel": null,
+        "venueId": "2051",
+        "venueKey": "id:2051",
+        "venueName": "Siegel Center",
+        "city": "Richmond",
+        "state": "VA"
+      }
+    },
+    {
+      "id": "2026-27:401920418_result1",
+      "season": "2026-27",
+      "gameId": "401920418",
+      "observedAt": "2026-12-16T03:14:32.911Z",
+      "sourceCapturedAt": "2026-12-16T03:14:13.412859Z",
+      "startsAt": "2026-12-16T00:00:00Z",
+      "awayPoints": 21,
+      "homePoints": 44,
+      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard?dates=20261215&groups=50&limit=1000",
+      "participants": {
+        "away": {
+          "espnId": "2428",
+          "modelId": "north-carolina-central-eagles",
+          "name": "North Carolina Central Eagles"
+        },
+        "home": {
+          "espnId": "2272",
+          "modelId": "high-point-panthers",
+          "name": "High Point Panthers"
+        }
+      },
+      "context": {
+        "neutralSite": false,
+        "conferenceGame": false,
+        "matchupType": "nonconference_regular",
+        "eventLabel": null,
+        "venueId": "7116",
+        "venueKey": "id:7116",
+        "venueName": "Qubein Center",
+        "city": "High Point",
+        "state": "NC"
+      }
+    },
+    {
+      "id": "2026-27:401920689_result1",
+      "season": "2026-27",
+      "gameId": "401920689",
+      "observedAt": "2026-12-16T03:14:32.911Z",
+      "sourceCapturedAt": "2026-12-16T03:14:13.412859Z",
+      "startsAt": "2026-12-16T00:00:00Z",
+      "awayPoints": 21,
+      "homePoints": 54,
+      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard?dates=20261215&groups=50&limit=1000",
+      "participants": {
+        "away": {
+          "espnId": "2169",
+          "modelId": "delaware-state-hornets",
+          "name": "Delaware State Hornets"
+        },
+        "home": {
+          "espnId": "41",
+          "modelId": "connecticut-huskies",
+          "name": "UConn Huskies"
+        }
+      },
+      "context": {
+        "neutralSite": false,
+        "conferenceGame": false,
+        "matchupType": "nonconference_regular",
+        "eventLabel": null,
+        "venueId": "64",
+        "venueKey": "id:64",
+        "venueName": "PeoplesBank Arena",
+        "city": "Hartford",
+        "state": "CT"
+      }
+    },
+    {
+      "id": "2026-27:401920754_result1",
+      "season": "2026-27",
+      "gameId": "401920754",
+      "observedAt": "2026-12-16T03:14:32.911Z",
+      "sourceCapturedAt": "2026-12-16T03:14:13.412859Z",
+      "startsAt": "2026-12-16T00:00:00Z",
+      "awayPoints": 31,
+      "homePoints": 44,
+      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard?dates=20261215&groups=50&limit=1000",
+      "participants": {
+        "away": {
+          "espnId": "2754",
+          "modelId": "youngstown-st-penguins",
+          "name": "Youngstown State Penguins"
+        },
+        "home": {
+          "espnId": "145",
+          "modelId": "mississippi-rebels",
+          "name": "Ole Miss Rebels"
+        }
+      },
+      "context": {
+        "neutralSite": false,
+        "conferenceGame": false,
+        "matchupType": "nonconference_regular",
+        "eventLabel": null,
+        "venueId": "5168",
+        "venueKey": "id:5168",
+        "venueName": "The Sandy and John Black Pavilion at Ole Miss",
+        "city": "Oxford",
+        "state": "MS"
+      }
+    },
+    {
+      "id": "2026-27:401920892_result1",
+      "season": "2026-27",
+      "gameId": "401920892",
+      "observedAt": "2026-12-16T03:14:32.911Z",
+      "sourceCapturedAt": "2026-12-16T03:14:13.412859Z",
+      "startsAt": "2026-12-16T00:00:00Z",
+      "awayPoints": 35,
+      "homePoints": 31,
+      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard?dates=20261215&groups=50&limit=1000",
+      "participants": {
+        "away": {
+          "espnId": "2430",
+          "modelId": "unc-greensboro-spartans",
+          "name": "UNC Greensboro Spartans"
+        },
+        "home": {
+          "espnId": "2550",
+          "modelId": "seton-hall-pirates",
+          "name": "Seton Hall Pirates"
+        }
+      },
+      "context": {
+        "neutralSite": false,
+        "conferenceGame": false,
+        "matchupType": "nonconference_regular",
+        "eventLabel": null,
+        "venueId": "1826",
+        "venueKey": "id:1826",
+        "venueName": "Prudential Center",
+        "city": "Newark",
+        "state": "NJ"
+      }
+    },
+    {
+      "id": "2026-27:401920909_result1",
+      "season": "2026-27",
+      "gameId": "401920909",
+      "observedAt": "2026-12-16T03:14:32.911Z",
+      "sourceCapturedAt": "2026-12-16T03:14:13.412859Z",
+      "startsAt": "2026-12-16T00:00:00Z",
+      "awayPoints": 35,
+      "homePoints": 32,
+      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard?dates=20261215&groups=50&limit=1000",
+      "participants": {
+        "away": {
+          "espnId": "48",
+          "modelId": "delaware-blue-hens",
+          "name": "Delaware Blue Hens"
+        },
+        "home": {
+          "espnId": "2184",
+          "modelId": "duquesne-dukes",
+          "name": "Duquesne Dukes"
+        }
+      },
+      "context": {
+        "neutralSite": false,
+        "conferenceGame": false,
+        "matchupType": "nonconference_regular",
+        "eventLabel": null,
+        "venueId": "1958",
+        "venueKey": "id:1958",
+        "venueName": "UPMC Cooper Fieldhouse",
+        "city": "Pittsburgh",
+        "state": "PA"
+      }
+    },
+    {
+      "id": "2026-27:401921195_result1",
+      "season": "2026-27",
+      "gameId": "401921195",
+      "observedAt": "2026-12-16T03:14:32.911Z",
+      "sourceCapturedAt": "2026-12-16T03:14:13.412859Z",
+      "startsAt": "2026-12-16T00:00:00Z",
+      "awayPoints": 37,
+      "homePoints": 46,
+      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard?dates=20261215&groups=50&limit=1000",
+      "participants": {
+        "away": {
+          "espnId": "314",
+          "modelId": "iona-gaels",
+          "name": "Iona Gaels"
+        },
+        "home": {
+          "espnId": "2429",
+          "modelId": "charlotte-49ers",
+          "name": "Charlotte 49ers"
+        }
+      },
+      "context": {
+        "neutralSite": false,
+        "conferenceGame": false,
+        "matchupType": "nonconference_regular",
+        "eventLabel": null,
+        "venueId": "239",
+        "venueKey": "id:239",
+        "venueName": "Halton Arena",
+        "city": "Charlotte",
+        "state": "NC"
+      }
+    },
+    {
+      "id": "2026-27:401921290_result1",
+      "season": "2026-27",
+      "gameId": "401921290",
+      "observedAt": "2026-12-16T03:14:32.911Z",
+      "sourceCapturedAt": "2026-12-16T03:14:13.412859Z",
+      "startsAt": "2026-12-16T00:00:00Z",
+      "awayPoints": 26,
+      "homePoints": 44,
+      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard?dates=20261215&groups=50&limit=1000",
+      "participants": {
+        "away": {
+          "espnId": "477",
+          "modelId": null,
+          "name": "Lesley Lynx"
+        },
+        "home": {
+          "espnId": "107",
+          "modelId": "holy-cross-crusaders",
+          "name": "Holy Cross Crusaders"
+        }
+      },
+      "context": {
+        "neutralSite": false,
+        "conferenceGame": false,
+        "matchupType": "nonconference_regular",
+        "eventLabel": null,
+        "venueId": "137",
+        "venueKey": "id:137",
+        "venueName": "Hart Center Arena",
+        "city": "Worcester",
+        "state": "MA"
+      }
+    },
+    {
+      "id": "2026-27:401922057_result1",
+      "season": "2026-27",
+      "gameId": "401922057",
+      "observedAt": "2026-12-16T03:14:32.911Z",
+      "sourceCapturedAt": "2026-12-16T03:14:13.412859Z",
+      "startsAt": "2026-12-16T00:00:00Z",
+      "awayPoints": 13,
+      "homePoints": 43,
+      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard?dates=20261215&groups=50&limit=1000",
+      "participants": {
+        "away": {
+          "espnId": "495",
+          "modelId": null,
+          "name": "Bluefield Ramblin' Rams"
+        },
+        "home": {
+          "espnId": "2515",
+          "modelId": "radford-highlanders",
+          "name": "Radford Highlanders"
+        }
+      },
+      "context": {
+        "neutralSite": false,
+        "conferenceGame": false,
+        "matchupType": "nonconference_regular",
+        "eventLabel": null,
+        "venueId": "1901",
+        "venueKey": "id:1901",
+        "venueName": "The Dedmon Center",
+        "city": "Radford",
+        "state": "VA"
+      }
+    },
+    {
+      "id": "2026-27:401922512_result1",
+      "season": "2026-27",
+      "gameId": "401922512",
+      "observedAt": "2026-12-16T03:14:32.911Z",
+      "sourceCapturedAt": "2026-12-16T03:14:13.412859Z",
+      "startsAt": "2026-12-16T00:00:00Z",
+      "awayPoints": 32,
+      "homePoints": 41,
+      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard?dates=20261215&groups=50&limit=1000",
+      "participants": {
+        "away": {
+          "espnId": "282",
+          "modelId": "indiana-st-sycamores",
+          "name": "Indiana State Sycamores"
+        },
+        "home": {
+          "espnId": "82",
+          "modelId": "illinois-chicago-flames",
+          "name": "UIC Flames"
+        }
+      },
+      "context": {
+        "neutralSite": false,
+        "conferenceGame": true,
+        "matchupType": "conference_regular",
+        "eventLabel": null,
+        "venueId": "1895",
+        "venueKey": "id:1895",
+        "venueName": "Credit Union 1 Arena",
+        "city": "Chicago",
+        "state": "IL"
+      }
+    },
+    {
+      "id": "2026-27:401926110_result1",
+      "season": "2026-27",
+      "gameId": "401926110",
+      "observedAt": "2026-12-16T03:14:32.911Z",
+      "sourceCapturedAt": "2026-12-16T03:14:13.412859Z",
+      "startsAt": "2026-12-16T00:00:00Z",
+      "awayPoints": 23,
+      "homePoints": 41,
+      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard?dates=20261215&groups=50&limit=1000",
+      "participants": {
+        "away": {
+          "espnId": "94",
+          "modelId": "northern-kentucky-norse",
+          "name": "Northern Kentucky Norse"
+        },
+        "home": {
+          "espnId": "2193",
+          "modelId": "east-tennessee-st-buccaneers",
+          "name": "East Tennessee State Buccaneers"
+        }
+      },
+      "context": {
+        "neutralSite": false,
+        "conferenceGame": false,
+        "matchupType": "nonconference_regular",
+        "eventLabel": null,
+        "venueId": "4935",
+        "venueKey": "id:4935",
+        "venueName": "Freedom Hall (TN)",
+        "city": "Johnson City",
+        "state": "TN"
+      }
+    },
+    {
+      "id": "2026-27:401929043_result1",
+      "season": "2026-27",
+      "gameId": "401929043",
+      "observedAt": "2026-12-16T03:14:32.911Z",
+      "sourceCapturedAt": "2026-12-16T03:14:13.412859Z",
+      "startsAt": "2026-12-16T00:00:00Z",
+      "awayPoints": 21,
+      "homePoints": 49,
+      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard?dates=20261215&groups=50&limit=1000",
+      "participants": {
+        "away": {
+          "espnId": "433",
+          "modelId": null,
+          "name": "Westminster (MO) Blue Jays"
+        },
+        "home": {
+          "espnId": "2815",
+          "modelId": "lindenwood-lions",
+          "name": "Lindenwood Lions"
+        }
+      },
+      "context": {
+        "neutralSite": false,
+        "conferenceGame": false,
+        "matchupType": "nonconference_regular",
+        "eventLabel": null,
+        "venueId": "6839",
+        "venueKey": "id:6839",
+        "venueName": "Hyland Arena",
+        "city": "Saint Charles",
+        "state": "MO"
+      }
+    },
+    {
+      "id": "2026-27:401906798_result1",
+      "season": "2026-27",
+      "gameId": "401906798",
+      "observedAt": "2026-12-16T03:14:32.911Z",
+      "sourceCapturedAt": "2026-12-16T03:14:13.412859Z",
+      "startsAt": "2026-12-16T00:30:00Z",
+      "awayPoints": 17,
+      "homePoints": 45,
+      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard?dates=20261215&groups=50&limit=1000",
+      "participants": {
+        "away": {
+          "espnId": "2400",
+          "modelId": "mississippi-valley-state-delta-devils",
+          "name": "Mississippi Valley State Delta Devils"
+        },
+        "home": {
+          "espnId": "344",
+          "modelId": "mississippi-state-bulldogs",
+          "name": "Mississippi State Bulldogs"
+        }
+      },
+      "context": {
+        "neutralSite": false,
+        "conferenceGame": false,
+        "matchupType": "nonconference_regular",
+        "eventLabel": null,
+        "venueId": "2095",
+        "venueKey": "id:2095",
+        "venueName": "Humphrey Coliseum",
+        "city": "Starkville",
+        "state": "MS"
+      }
+    },
+    {
+      "id": "2026-27:401917943_result1",
+      "season": "2026-27",
+      "gameId": "401917943",
+      "observedAt": "2026-12-16T03:14:32.911Z",
+      "sourceCapturedAt": "2026-12-16T03:14:13.412859Z",
+      "startsAt": "2026-12-16T00:30:00Z",
+      "awayPoints": 44,
+      "homePoints": 44,
+      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard?dates=20261215&groups=50&limit=1000",
+      "participants": {
+        "away": {
+          "espnId": "2837",
+          "modelId": "east-texas-am-lions",
+          "name": "East Texas A&M Lions"
+        },
+        "home": {
+          "espnId": "2110",
+          "modelId": "central-arkansas-bears",
+          "name": "Central Arkansas Bears"
+        }
+      },
+      "context": {
+        "neutralSite": false,
+        "conferenceGame": false,
+        "matchupType": "nonconference_regular",
+        "eventLabel": null,
+        "venueId": "1908",
+        "venueKey": "id:1908",
+        "venueName": "Farris Center",
+        "city": "Conway",
+        "state": "AR"
+      }
+    },
+    {
+      "id": "2026-27:401921137_result1",
+      "season": "2026-27",
+      "gameId": "401921137",
+      "observedAt": "2026-12-16T03:14:32.911Z",
+      "sourceCapturedAt": "2026-12-16T03:14:13.412859Z",
+      "startsAt": "2026-12-16T00:30:00Z",
+      "awayPoints": 21,
+      "homePoints": 31,
+      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard?dates=20261215&groups=50&limit=1000",
+      "participants": {
+        "away": {
+          "espnId": "2916",
+          "modelId": "incarnate-word-cardinals",
+          "name": "Incarnate Word Cardinals"
+        },
+        "home": {
+          "espnId": "2641",
+          "modelId": "texas-tech-red-raiders",
+          "name": "Texas Tech Red Raiders"
+        }
+      },
+      "context": {
+        "neutralSite": false,
+        "conferenceGame": false,
+        "matchupType": "nonconference_regular",
+        "eventLabel": null,
+        "venueId": "2047",
+        "venueKey": "id:2047",
+        "venueName": "United Supermarkets Arena",
+        "city": "Lubbock",
+        "state": "TX"
+      }
+    },
+    {
+      "id": "2026-27:401929622_result1",
+      "season": "2026-27",
+      "gameId": "401929622",
+      "observedAt": "2026-12-16T03:14:32.911Z",
+      "sourceCapturedAt": "2026-12-16T03:14:13.412859Z",
+      "startsAt": "2026-12-16T00:30:00Z",
+      "awayPoints": 24,
+      "homePoints": 43,
+      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard?dates=20261215&groups=50&limit=1000",
+      "participants": {
+        "away": {
+          "espnId": "3158",
+          "modelId": null,
+          "name": "Our Lady of the Lake Saints"
+        },
+        "home": {
+          "espnId": "2636",
+          "modelId": "texas-san-antonio-roadrunners",
+          "name": "UTSA Roadrunners"
+        }
+      },
+      "context": {
+        "neutralSite": false,
+        "conferenceGame": false,
+        "matchupType": "nonconference_regular",
+        "eventLabel": null,
+        "venueId": "2115",
+        "venueKey": "id:2115",
+        "venueName": "UTSA Convocation Center",
+        "city": "San Antonio",
+        "state": "TX"
+      }
+    },
+    {
+      "id": "2026-27:401909499_result1",
+      "season": "2026-27",
+      "gameId": "401909499",
+      "observedAt": "2026-12-16T03:14:32.911Z",
+      "sourceCapturedAt": "2026-12-16T03:14:13.412859Z",
+      "startsAt": "2026-12-16T01:00:00Z",
+      "awayPoints": 30,
+      "homePoints": 34,
+      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard?dates=20261215&groups=50&limit=1000",
+      "participants": {
+        "away": {
+          "espnId": "116",
+          "modelId": "mount-st-marys-mountaineers",
+          "name": "Mount St. Mary's Mountaineers"
+        },
+        "home": {
+          "espnId": "156",
+          "modelId": "creighton-bluejays",
+          "name": "Creighton Bluejays"
+        }
+      },
+      "context": {
+        "neutralSite": false,
+        "conferenceGame": false,
+        "matchupType": "nonconference_regular",
+        "eventLabel": null,
+        "venueId": "353",
+        "venueKey": "id:353",
+        "venueName": "CHI Health Center Omaha",
+        "city": "Omaha",
+        "state": "NE"
+      }
+    },
+    {
+      "id": "2026-27:401911258_result1",
+      "season": "2026-27",
+      "gameId": "401911258",
+      "observedAt": "2026-12-16T03:14:32.911Z",
+      "sourceCapturedAt": "2026-12-16T03:14:13.412859Z",
+      "startsAt": "2026-12-16T01:00:00Z",
+      "awayPoints": 32,
+      "homePoints": 50,
+      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard?dates=20261215&groups=50&limit=1000",
+      "participants": {
+        "away": {
+          "espnId": "50",
+          "modelId": "florida-am-rattlers",
+          "name": "Florida A&M Rattlers"
+        },
+        "home": {
+          "espnId": "139",
+          "modelId": "saint-louis-billikens",
+          "name": "Saint Louis Billikens"
+        }
+      },
+      "context": {
+        "neutralSite": false,
+        "conferenceGame": false,
+        "matchupType": "nonconference_regular",
+        "eventLabel": null,
+        "venueId": "1947",
+        "venueKey": "id:1947",
+        "venueName": "Chaifetz Arena",
+        "city": "St. Louis",
+        "state": "MO"
+      }
+    },
+    {
+      "id": "2026-27:401916300_result1",
+      "season": "2026-27",
+      "gameId": "401916300",
+      "observedAt": "2026-12-16T03:14:32.911Z",
+      "sourceCapturedAt": "2026-12-16T03:14:13.412859Z",
+      "startsAt": "2026-12-16T01:00:00Z",
+      "awayPoints": 34,
+      "homePoints": 31,
+      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard?dates=20261215&groups=50&limit=1000",
+      "participants": {
+        "away": {
+          "espnId": "2415",
+          "modelId": "morgan-st-bears",
+          "name": "Morgan State Bears"
+        },
+        "home": {
+          "espnId": "120",
+          "modelId": "maryland-terrapins",
+          "name": "Maryland Terrapins"
+        }
+      },
+      "context": {
+        "neutralSite": false,
+        "conferenceGame": false,
+        "matchupType": "nonconference_regular",
+        "eventLabel": null,
+        "venueId": "2133",
+        "venueKey": "id:2133",
+        "venueName": "XFINITY Center",
+        "city": "College Park",
+        "state": "MD"
+      }
+    },
+    {
+      "id": "2026-27:401920375_result1",
+      "season": "2026-27",
+      "gameId": "401920375",
+      "observedAt": "2026-12-16T03:14:32.911Z",
+      "sourceCapturedAt": "2026-12-16T03:14:13.412859Z",
+      "startsAt": "2026-12-16T01:00:00Z",
+      "awayPoints": 24,
+      "homePoints": 36,
+      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard?dates=20261215&groups=50&limit=1000",
+      "participants": {
+        "away": {
+          "espnId": "28",
+          "modelId": "uc-san-diego-tritons",
+          "name": "UC San Diego Tritons"
+        },
+        "home": {
+          "espnId": "2900",
+          "modelId": "st-thomas-mn-tommies",
+          "name": "St. Thomas Tommies"
+        }
+      },
+      "context": {
+        "neutralSite": false,
+        "conferenceGame": false,
+        "matchupType": "nonconference_regular",
+        "eventLabel": null,
+        "venueId": "11629",
+        "venueKey": "id:11629",
+        "venueName": "Lee & Penny Anderson Arena",
+        "city": "Saint Paul",
+        "state": "MN"
+      }
+    },
+    {
+      "id": "2026-27:401920802_result1",
+      "season": "2026-27",
+      "gameId": "401920802",
+      "observedAt": "2026-12-16T03:14:32.911Z",
+      "sourceCapturedAt": "2026-12-16T03:14:13.412859Z",
+      "startsAt": "2026-12-16T01:00:00Z",
+      "awayPoints": 59,
+      "homePoints": 30,
+      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard?dates=20261215&groups=50&limit=1000",
+      "participants": {
+        "away": {
+          "espnId": "2",
+          "modelId": "auburn-tigers",
+          "name": "Auburn Tigers"
+        },
+        "home": {
+          "espnId": "2393",
+          "modelId": "middle-tennessee-st-blue-raiders",
+          "name": "Middle Tennessee Blue Raiders"
+        }
+      },
+      "context": {
+        "neutralSite": true,
+        "conferenceGame": false,
+        "matchupType": "nonconference_regular",
+        "eventLabel": "Rocket City Classic",
+        "venueId": "630",
+        "venueKey": "id:630",
+        "venueName": "Propst Arena",
+        "city": "Huntsville",
+        "state": "AL"
+      }
+    },
+    {
+      "id": "2026-27:401921039_result1",
+      "season": "2026-27",
+      "gameId": "401921039",
+      "observedAt": "2026-12-16T03:14:32.911Z",
+      "sourceCapturedAt": "2026-12-16T03:14:13.412859Z",
+      "startsAt": "2026-12-16T01:00:00Z",
+      "awayPoints": 31,
+      "homePoints": 44,
+      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard?dates=20261215&groups=50&limit=1000",
+      "participants": {
+        "away": {
+          "espnId": "2296",
+          "modelId": "jackson-state-tigers",
+          "name": "Jackson State Tigers"
+        },
+        "home": {
+          "espnId": "202",
+          "modelId": "tulsa-golden-hurricane",
+          "name": "Tulsa Golden Hurricane"
+        }
+      },
+      "context": {
+        "neutralSite": false,
+        "conferenceGame": false,
+        "matchupType": "nonconference_regular",
+        "eventLabel": null,
+        "venueId": "2049",
+        "venueKey": "id:2049",
+        "venueName": "Reynolds Center",
+        "city": "Tulsa",
+        "state": "OK"
+      }
+    },
+    {
+      "id": "2026-27:401922511_result1",
+      "season": "2026-27",
+      "gameId": "401922511",
+      "observedAt": "2026-12-16T03:14:32.911Z",
+      "sourceCapturedAt": "2026-12-16T03:14:13.412859Z",
+      "startsAt": "2026-12-16T01:00:00Z",
+      "awayPoints": 29,
+      "homePoints": 32,
+      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard?dates=20261215&groups=50&limit=1000",
+      "participants": {
+        "away": {
+          "espnId": "2181",
+          "modelId": "drake-bulldogs",
+          "name": "Drake Bulldogs"
+        },
+        "home": {
+          "espnId": "339",
+          "modelId": "evansville-purple-aces",
+          "name": "Evansville Purple Aces"
+        }
+      },
+      "context": {
+        "neutralSite": false,
+        "conferenceGame": true,
+        "matchupType": "conference_regular",
+        "eventLabel": null,
+        "venueId": "2462",
+        "venueKey": "id:2462",
+        "venueName": "Ford Center",
+        "city": "Evansville",
+        "state": "IN"
+      }
+    },
+    {
+      "id": "2026-27:401925643_result1",
+      "season": "2026-27",
+      "gameId": "401925643",
+      "observedAt": "2026-12-16T03:14:32.911Z",
+      "sourceCapturedAt": "2026-12-16T03:14:13.412859Z",
+      "startsAt": "2026-12-16T01:00:00Z",
+      "awayPoints": 10,
+      "homePoints": 37,
+      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard?dates=20261215&groups=50&limit=1000",
+      "participants": {
+        "away": {
+          "espnId": "2917",
+          "modelId": null,
+          "name": "LeMoyne-Owen Magicians"
+        },
+        "home": {
+          "espnId": "2010",
+          "modelId": "alabama-am-bulldogs",
+          "name": "Alabama A&M Bulldogs"
+        }
+      },
+      "context": {
+        "neutralSite": false,
+        "conferenceGame": false,
+        "matchupType": "nonconference_regular",
+        "eventLabel": null,
+        "venueId": "7507",
+        "venueKey": "id:7507",
+        "venueName": "Event Center",
+        "city": "Huntsville",
+        "state": "AL"
+      }
+    },
+    {
+      "id": "2026-27:401926872_result1",
+      "season": "2026-27",
+      "gameId": "401926872",
+      "observedAt": "2026-12-16T03:14:32.911Z",
+      "sourceCapturedAt": "2026-12-16T03:14:13.412859Z",
+      "startsAt": "2026-12-16T01:00:00Z",
+      "awayPoints": 35,
+      "homePoints": 47,
+      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard?dates=20261215&groups=50&limit=1000",
+      "participants": {
+        "away": {
+          "espnId": "270",
+          "modelId": "milwaukee-panthers",
+          "name": "Milwaukee Panthers"
+        },
+        "home": {
+          "espnId": "2031",
+          "modelId": "little-rock-trojans",
+          "name": "Little Rock Trojans"
+        }
+      },
+      "context": {
+        "neutralSite": false,
+        "conferenceGame": false,
+        "matchupType": "nonconference_regular",
+        "eventLabel": null,
+        "venueId": "2180",
+        "venueKey": "id:2180",
+        "venueName": "Jack Stephens Center",
+        "city": "Little Rock",
+        "state": "AR"
+      }
+    },
+    {
+      "id": "2026-27:401928798_result1",
+      "season": "2026-27",
+      "gameId": "401928798",
+      "observedAt": "2026-12-16T03:14:32.911Z",
+      "sourceCapturedAt": "2026-12-16T03:14:13.412859Z",
+      "startsAt": "2026-12-16T01:45:00Z",
+      "awayPoints": 23,
+      "homePoints": 32,
+      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard?dates=20261215&groups=50&limit=1000",
+      "participants": {
+        "away": {
+          "espnId": "2534",
+          "modelId": "sam-houston-st-bearkats",
+          "name": "Sam Houston Bearkats"
+        },
+        "home": {
+          "espnId": "2437",
+          "modelId": "nebraska-omaha-mavericks",
+          "name": "Omaha Mavericks"
+        }
+      },
+      "context": {
+        "neutralSite": false,
+        "conferenceGame": false,
+        "matchupType": "nonconference_regular",
+        "eventLabel": null,
+        "venueId": "5059",
+        "venueKey": "id:5059",
+        "venueName": "Baxter Arena",
+        "city": "Omaha",
+        "state": "NE"
+      }
+    },
+    {
+      "id": "2026-27:401909734_result1",
+      "season": "2026-27",
+      "gameId": "401909734",
+      "observedAt": "2026-12-16T03:14:32.911Z",
+      "sourceCapturedAt": "2026-12-16T03:14:13.412859Z",
+      "startsAt": "2026-12-16T02:00:00Z",
+      "awayPoints": 28,
+      "homePoints": 49,
+      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard?dates=20261215&groups=50&limit=1000",
+      "participants": {
+        "away": {
+          "espnId": "2241",
+          "modelId": "gardner-webb-runnin-bulldogs",
+          "name": "Gardner-Webb Runnin' Bulldogs"
+        },
+        "home": {
+          "espnId": "154",
+          "modelId": "wake-forest-demon-deacons",
+          "name": "Wake Forest Demon Deacons"
+        }
+      },
+      "context": {
+        "neutralSite": false,
+        "conferenceGame": false,
+        "matchupType": "nonconference_regular",
+        "eventLabel": null,
+        "venueId": "2120",
+        "venueKey": "id:2120",
+        "venueName": "LJVM Coliseum",
+        "city": "Winston-Salem",
+        "state": "NC"
+      }
+    },
+    {
+      "id": "2026-27:401909767_result1",
+      "season": "2026-27",
+      "gameId": "401909767",
+      "observedAt": "2026-12-16T03:14:32.911Z",
+      "sourceCapturedAt": "2026-12-16T03:14:13.412859Z",
+      "startsAt": "2026-12-16T02:00:00Z",
+      "awayPoints": 33,
+      "homePoints": 42,
+      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard?dates=20261215&groups=50&limit=1000",
+      "participants": {
+        "away": {
+          "espnId": "13",
+          "modelId": "cal-poly-slo-mustangs",
+          "name": "Cal Poly Mustangs"
+        },
+        "home": {
+          "espnId": "38",
+          "modelId": "colorado-buffaloes",
+          "name": "Colorado Buffaloes"
+        }
+      },
+      "context": {
+        "neutralSite": false,
+        "conferenceGame": false,
+        "matchupType": "nonconference_regular",
+        "eventLabel": null,
+        "venueId": "2207",
+        "venueKey": "id:2207",
+        "venueName": "CU Events Center",
+        "city": "Boulder",
+        "state": "CO"
+      }
+    },
+    {
+      "id": "2026-27:401917575_result1",
+      "season": "2026-27",
+      "gameId": "401917575",
+      "observedAt": "2026-12-16T03:14:32.911Z",
+      "sourceCapturedAt": "2026-12-16T03:14:13.412859Z",
+      "startsAt": "2026-12-16T02:00:00Z",
+      "awayPoints": 17,
+      "homePoints": 24,
+      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard?dates=20261215&groups=50&limit=1000",
+      "participants": {
+        "away": {
+          "espnId": "279",
+          "modelId": "pacific-tigers",
+          "name": "Pacific Tigers"
+        },
+        "home": {
+          "espnId": "166",
+          "modelId": "new-mexico-st-aggies",
+          "name": "New Mexico State Aggies"
+        }
+      },
+      "context": {
+        "neutralSite": false,
+        "conferenceGame": false,
+        "matchupType": "nonconference_regular",
+        "eventLabel": null,
+        "venueId": "1937",
+        "venueKey": "id:1937",
+        "venueName": "Pan American Center",
+        "city": "Las Cruces",
+        "state": "NM"
+      }
+    },
+    {
+      "id": "2026-27:401918080_result1",
+      "season": "2026-27",
+      "gameId": "401918080",
+      "observedAt": "2026-12-16T03:14:32.911Z",
+      "sourceCapturedAt": "2026-12-16T03:14:13.412859Z",
+      "startsAt": "2026-12-16T02:00:00Z",
+      "awayPoints": 27,
+      "homePoints": 27,
+      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard?dates=20261215&groups=50&limit=1000",
+      "participants": {
+        "away": {
+          "espnId": "228",
+          "modelId": "clemson-tigers",
+          "name": "Clemson Tigers"
+        },
+        "home": {
+          "espnId": "2579",
+          "modelId": "south-carolina-gamecocks",
+          "name": "South Carolina Gamecocks"
+        }
+      },
+      "context": {
+        "neutralSite": false,
+        "conferenceGame": false,
+        "matchupType": "nonconference_regular",
+        "eventLabel": null,
+        "venueId": "1962",
+        "venueKey": "id:1962",
+        "venueName": "Colonial Life Arena",
+        "city": "Columbia",
+        "state": "SC"
+      }
+    },
+    {
+      "id": "2026-27:401921744_result1",
+      "season": "2026-27",
+      "gameId": "401921744",
+      "observedAt": "2026-12-16T03:14:32.911Z",
+      "sourceCapturedAt": "2026-12-16T03:14:13.412859Z",
+      "startsAt": "2026-12-16T02:00:00Z",
+      "awayPoints": 25,
+      "homePoints": 56,
+      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard?dates=20261215&groups=50&limit=1000",
+      "participants": {
+        "away": {
+          "espnId": "2692",
+          "modelId": "weber-st-wildcats",
+          "name": "Weber State Wildcats"
+        },
+        "home": {
+          "espnId": "252",
+          "modelId": "brigham-young-cougars",
+          "name": "BYU Cougars"
+        }
+      },
+      "context": {
+        "neutralSite": false,
+        "conferenceGame": false,
+        "matchupType": "nonconference_regular",
+        "eventLabel": null,
+        "venueId": "2108",
+        "venueKey": "id:2108",
+        "venueName": "Marriott Center",
+        "city": "Provo",
+        "state": "UT"
+      }
+    },
+    {
+      "id": "2026-27:401924900_result1",
+      "season": "2026-27",
+      "gameId": "401924900",
+      "observedAt": "2026-12-16T03:14:32.911Z",
+      "sourceCapturedAt": "2026-12-16T03:14:13.412859Z",
+      "startsAt": "2026-12-16T02:00:00Z",
+      "awayPoints": 41,
+      "homePoints": 43,
+      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard?dates=20261215&groups=50&limit=1000",
+      "participants": {
+        "away": {
+          "espnId": "2382",
+          "modelId": "mercer-bears",
+          "name": "Mercer Bears"
+        },
+        "home": {
+          "espnId": "167",
+          "modelId": "new-mexico-lobos",
+          "name": "New Mexico Lobos"
+        }
+      },
+      "context": {
+        "neutralSite": false,
+        "conferenceGame": false,
+        "matchupType": "nonconference_regular",
+        "eventLabel": null,
+        "venueId": "2024",
+        "venueKey": "id:2024",
+        "venueName": "The Pit",
+        "city": "Albuquerque",
+        "state": "NM"
+      }
+    }
+  ]
 }
