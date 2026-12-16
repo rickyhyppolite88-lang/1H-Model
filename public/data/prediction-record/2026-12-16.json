@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-16T14:24:32.842Z",
+  "updatedAt": "2026-12-16T20:22:28.301Z",
   "entryPolicy": {
     "method": "last-pretip-v1",
     "startedAt": "2026-11-10T21:33:29.039Z",
@@ -6627,7 +6627,195 @@
           "name": "Oregon Ducks"
         }
       }
+    },
+    {
+      "id": "2026-27_401922256_v2",
+      "season": "2026-27",
+      "gameId": "401922256",
+      "gameDate": "2026-12-16",
+      "version": 2,
+      "recordedAt": "2026-12-16T20:22:28.301Z",
+      "signalCalculatedAt": "2026-12-16T20:22:28.301Z",
+      "origin": "batch_capture",
+      "evidence": null,
+      "inputSnapshots": {
+        "prior": "data/input-snapshots/5d7d1cdd590b01d65ca838308bd098bc8be58fdb5d96faf922f4c44677d6d7de.json",
+        "current": "data/input-snapshots/8d90a6a35643b90501312ad67eac6f34a29da54d286a0afcf1590aa6b1f7005a.json",
+        "currentMatchesFrozenInputs": false
+      },
+      "modelVersion": "season-bridge-v1",
+      "source": {
+        "repository": "https://github.com/rickyhyppolite88-lang/1H-Model",
+        "projectionCode": "https://github.com/rickyhyppolite88-lang/1H-Model/blob/c1d1afe7ff4770e557fe9f648695dd57b9ddbd70/src/model/predictor.ts",
+        "batchCode": "https://github.com/rickyhyppolite88-lang/1H-Model/blob/c1d1afe7ff4770e557fe9f648695dd57b9ddbd70/src/model/predictions.ts",
+        "revision": "c1d1afe7ff4770e557fe9f648695dd57b9ddbd70"
+      },
+      "state": "unavailable",
+      "sportsbook": "draftkings",
+      "basis": "latest",
+      "comparison": {
+        "line": null,
+        "signedEdge": null,
+        "lean": null
+      },
+      "signal": {
+        "method": "model-signal-v1",
+        "score": null,
+        "label": "Unavailable",
+        "reason": "A pregame projection, both components, and the selected line are required.",
+        "fill": null
+      },
+      "prediction": {
+        "gameId": "401922256",
+        "startsAt": "2026-12-17T00:00:00Z",
+        "awayTeam": "Alabama State Hornets",
+        "homeTeam": "West Florida Argonauts",
+        "awayConference": "SWAC",
+        "homeConference": "Atlantic Sun",
+        "awayRank": null,
+        "homeRank": null,
+        "rankingsKnown": true,
+        "status": "Scheduled",
+        "projectedFirstHalfTotal": null,
+        "actualFirstHalfTotal": null,
+        "simpleTotal": null,
+        "paceAdjustedTotal": null,
+        "featureKind": null,
+        "featureCapturedAt": null,
+        "unavailableReason": "One or both teams are outside the model's team-stat coverage.",
+        "marketCoverage": {
+          "checkedAt": "2026-12-16T20:22:17.642381Z",
+          "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-16",
+          "status": "not_matched",
+          "books": []
+        },
+        "markets": [],
+        "signal": {
+          "method": "model-signal-v1",
+          "score": null,
+          "label": "Unavailable",
+          "reason": "A pregame projection, both components, and the selected line are required.",
+          "fill": null
+        }
+      },
+      "features": null,
+      "quotes": [],
+      "participants": {
+        "away": {
+          "espnId": "2011",
+          "modelId": "alabama-st-hornets",
+          "name": "Alabama State Hornets"
+        },
+        "home": {
+          "espnId": "2697",
+          "modelId": null,
+          "name": "West Florida Argonauts"
+        }
+      }
     }
   ],
-  "results": []
+  "results": [
+    {
+      "id": "2026-27:401921101_result1",
+      "season": "2026-27",
+      "gameId": "401921101",
+      "observedAt": "2026-12-16T20:22:28.301Z",
+      "sourceCapturedAt": "2026-12-16T20:22:15.696084Z",
+      "startsAt": "2026-12-16T17:00:00Z",
+      "awayPoints": 23,
+      "homePoints": 32,
+      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard?dates=20261216&groups=50&limit=1000",
+      "participants": {
+        "away": {
+          "espnId": "128256",
+          "modelId": null,
+          "name": "College of Biblical Studies Ambassadors"
+        },
+        "home": {
+          "espnId": "242",
+          "modelId": "rice-owls",
+          "name": "Rice Owls"
+        }
+      },
+      "context": {
+        "neutralSite": false,
+        "conferenceGame": false,
+        "matchupType": "nonconference_regular",
+        "eventLabel": null,
+        "venueId": "1902",
+        "venueKey": "id:1902",
+        "venueName": "Tudor Fieldhouse",
+        "city": "Houston",
+        "state": "TX"
+      }
+    },
+    {
+      "id": "2026-27:401926786_result1",
+      "season": "2026-27",
+      "gameId": "401926786",
+      "observedAt": "2026-12-16T20:22:28.301Z",
+      "sourceCapturedAt": "2026-12-16T20:22:15.696084Z",
+      "startsAt": "2026-12-16T17:00:00Z",
+      "awayPoints": 18,
+      "homePoints": 39,
+      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard?dates=20261216&groups=50&limit=1000",
+      "participants": {
+        "away": {
+          "espnId": "2890",
+          "modelId": null,
+          "name": "Reinhardt Eagles"
+        },
+        "home": {
+          "espnId": "55",
+          "modelId": "jacksonville-st-gamecocks",
+          "name": "Jacksonville State Gamecocks"
+        }
+      },
+      "context": {
+        "neutralSite": false,
+        "conferenceGame": false,
+        "matchupType": "nonconference_regular",
+        "eventLabel": null,
+        "venueId": "2130",
+        "venueKey": "id:2130",
+        "venueName": "Pete Mathews Coliseum",
+        "city": "Jacksonville",
+        "state": "AL"
+      }
+    },
+    {
+      "id": "2026-27:401928400_result1",
+      "season": "2026-27",
+      "gameId": "401928400",
+      "observedAt": "2026-12-16T20:22:28.301Z",
+      "sourceCapturedAt": "2026-12-16T20:22:15.696084Z",
+      "startsAt": "2026-12-16T17:00:00Z",
+      "awayPoints": 37,
+      "homePoints": 67,
+      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard?dates=20261216&groups=50&limit=1000",
+      "participants": {
+        "away": {
+          "espnId": "3120",
+          "modelId": null,
+          "name": "Ecclesia Royals"
+        },
+        "home": {
+          "espnId": "2029",
+          "modelId": "arkansas-pine-bluff-golden-lions",
+          "name": "Arkansas-Pine Bluff Golden Lions"
+        }
+      },
+      "context": {
+        "neutralSite": false,
+        "conferenceGame": false,
+        "matchupType": "nonconference_regular",
+        "eventLabel": null,
+        "venueId": "2105",
+        "venueKey": "id:2105",
+        "venueName": "H.O. Clemmons Arena",
+        "city": "Pine Bluff",
+        "state": "AR"
+      }
+    }
+  ]
 }
