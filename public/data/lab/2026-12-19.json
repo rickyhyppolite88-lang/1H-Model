@@ -531,7 +531,7 @@
     ]
   },
   "startedAt": "2026-11-05T16:08:14.757Z",
-  "updatedAt": "2026-12-20T02:01:09.600Z",
+  "updatedAt": "2026-12-20T02:07:39.580Z",
   "forecasts": [
     {
       "id": "2026-27_shooting-paper-v6_401909540_v1",
@@ -49378,6 +49378,224 @@
         "entryQuoteCapturedAt": null,
         "quoteCapturedAt": null,
         "marketCheckedAt": "2026-12-20T02:00:49.228752Z",
+        "sourceBoard": null,
+        "historyAsOf": "2026-12-19T07:34:36.823Z",
+        "opponentPriorHalves": 4,
+        "shootingPriorAttempts": 50,
+        "scoringWeight": 0.6,
+        "pointCap": 3,
+        "interpretation": "Regress observed three-point conversion toward the earlier league rate while retaining attempt volume; pace/efficiency branch unchanged."
+      },
+      "feature": {
+        "policy": "isolated-half-features-v1",
+        "selectionPolicy": "component-paper-v1",
+        "modelPath": "data/lab-feature-models/53b796c39c236dd78fd4ef5fe6edb33755b22ac1a8c14e0685c1864b6ecbdcea.json",
+        "fittedAt": "2026-12-19T07:34:36.823Z",
+        "trainingGames": 1940,
+        "expectedPossessions": 36.49269893455099,
+        "unboundedAdjustment": -0.3105974080257573,
+        "adjustment": -0.3105974080257573,
+        "paperUnits": 0,
+        "away": {
+          "espnId": "252",
+          "games": 11,
+          "currentWeight": 0.6,
+          "deltaRate": -0.0203265457947968,
+          "weightedPoints": -0.26703738578479785
+        },
+        "home": {
+          "espnId": "21",
+          "games": 9,
+          "currentWeight": 0.5555555555555556,
+          "deltaRate": -0.0035809921035780535,
+          "weightedPoints": -0.043560022240959444
+        }
+      },
+      "participants": {
+        "away": {
+          "espnId": "252",
+          "modelId": "brigham-young-cougars",
+          "name": "BYU Cougars"
+        },
+        "home": {
+          "espnId": "21",
+          "modelId": "san-diego-st-aztecs",
+          "name": "San Diego State Aztecs"
+        }
+      }
+    },
+    {
+      "id": "2026-27_shooting-paper-v6_401909756_v9",
+      "season": "2026-27",
+      "methodId": "shooting-paper-v6",
+      "gameId": "401909756",
+      "gameDate": "2026-12-19",
+      "startsAt": "2026-12-20T03:00:00Z",
+      "recordedAt": "2026-12-20T02:07:39.580Z",
+      "version": 9,
+      "revision": "d7a144f50b407b9a35145b8b585465ffb4a652cc",
+      "awayTeam": "Baylor Bears",
+      "homeTeam": "Washington Huskies",
+      "sportsbook": "draftkings",
+      "line": null,
+      "overPrice": null,
+      "underPrice": null,
+      "total": 76.02927383295373,
+      "baselineTotal": 76.23685696548083,
+      "simpleTotal": 76.37121471823872,
+      "paceTotal": 75.51636250502628,
+      "side": null,
+      "signalStrength": null,
+      "status": "data_gap",
+      "reason": "A fresh verified DraftKings line and both valid side prices are required.",
+      "bonusMinutes": null,
+      "bonusBaselineMinutes": null,
+      "inputs": {
+        "modelPolicy": "isolated-half-features-v1",
+        "selectionPolicy": "component-paper-v1",
+        "modelPath": "data/lab-feature-models/53b796c39c236dd78fd4ef5fe6edb33755b22ac1a8c14e0685c1864b6ecbdcea.json",
+        "baselineFeatureCapturedAt": "2026-12-19T07:34:28.642Z",
+        "statsRetrievedAt": "2026-12-19T07:34:12.801327Z",
+        "entryQuoteCapturedAt": null,
+        "quoteCapturedAt": null,
+        "marketCheckedAt": "2026-12-20T02:07:24.639551Z",
+        "sourceBoard": null,
+        "historyAsOf": "2026-12-19T07:34:36.823Z",
+        "opponentPriorHalves": 4,
+        "shootingPriorAttempts": 50,
+        "scoringWeight": 0.6,
+        "pointCap": 3,
+        "interpretation": "Regress observed three-point conversion toward the earlier league rate while retaining attempt volume; pace/efficiency branch unchanged."
+      },
+      "feature": {
+        "policy": "isolated-half-features-v1",
+        "selectionPolicy": "component-paper-v1",
+        "modelPath": "data/lab-feature-models/53b796c39c236dd78fd4ef5fe6edb33755b22ac1a8c14e0685c1864b6ecbdcea.json",
+        "fittedAt": "2026-12-19T07:34:36.823Z",
+        "trainingGames": 1940,
+        "expectedPossessions": 35.5793100456621,
+        "unboundedAdjustment": -0.20758313252709,
+        "adjustment": -0.20758313252709,
+        "paperUnits": 0,
+        "away": {
+          "espnId": "239",
+          "games": 10,
+          "currentWeight": 0.5555555555555556,
+          "deltaRate": -0.005640301851625339,
+          "weightedPoints": -0.06689268277669998
+        },
+        "home": {
+          "espnId": "264",
+          "games": 10,
+          "currentWeight": 0.6,
+          "deltaRate": -0.010984102962104584,
+          "weightedPoints": -0.14069044975039
+        }
+      },
+      "participants": {
+        "away": {
+          "espnId": "239",
+          "modelId": "baylor-bears",
+          "name": "Baylor Bears"
+        },
+        "home": {
+          "espnId": "264",
+          "modelId": "washington-huskies",
+          "name": "Washington Huskies"
+        }
+      }
+    },
+    {
+      "id": "2026-27_shooting-paper-v6_401920302_v9",
+      "season": "2026-27",
+      "methodId": "shooting-paper-v6",
+      "gameId": "401920302",
+      "gameDate": "2026-12-19",
+      "startsAt": "2026-12-20T03:00:00Z",
+      "recordedAt": "2026-12-20T02:07:39.580Z",
+      "version": 9,
+      "revision": "d7a144f50b407b9a35145b8b585465ffb4a652cc",
+      "awayTeam": "La Sierra Golden Eagles",
+      "homeTeam": "Cal State Northridge Matadors",
+      "sportsbook": "draftkings",
+      "line": null,
+      "overPrice": null,
+      "underPrice": null,
+      "total": null,
+      "baselineTotal": null,
+      "simpleTotal": null,
+      "paceTotal": null,
+      "side": null,
+      "signalStrength": null,
+      "status": "data_gap",
+      "reason": "A frozen pregame core projection is required.",
+      "bonusMinutes": null,
+      "bonusBaselineMinutes": null,
+      "inputs": {
+        "modelPolicy": "isolated-half-features-v1",
+        "selectionPolicy": "component-paper-v1",
+        "modelPath": "data/lab-feature-models/53b796c39c236dd78fd4ef5fe6edb33755b22ac1a8c14e0685c1864b6ecbdcea.json",
+        "baselineFeatureCapturedAt": null,
+        "statsRetrievedAt": null,
+        "entryQuoteCapturedAt": null,
+        "quoteCapturedAt": null,
+        "marketCheckedAt": "2026-12-20T02:07:24.639551Z",
+        "sourceBoard": null,
+        "historyAsOf": "2026-12-19T07:34:36.823Z",
+        "opponentPriorHalves": 4,
+        "shootingPriorAttempts": 50,
+        "scoringWeight": 0.6,
+        "pointCap": 3,
+        "interpretation": "Regress observed three-point conversion toward the earlier league rate while retaining attempt volume; pace/efficiency branch unchanged."
+      },
+      "participants": {
+        "away": {
+          "espnId": "3167",
+          "modelId": null,
+          "name": "La Sierra Golden Eagles"
+        },
+        "home": {
+          "espnId": "2463",
+          "modelId": "csu-northridge-matadors",
+          "name": "Cal State Northridge Matadors"
+        }
+      }
+    },
+    {
+      "id": "2026-27_shooting-paper-v6_401921677_v9",
+      "season": "2026-27",
+      "methodId": "shooting-paper-v6",
+      "gameId": "401921677",
+      "gameDate": "2026-12-19",
+      "startsAt": "2026-12-20T03:00:00Z",
+      "recordedAt": "2026-12-20T02:07:39.580Z",
+      "version": 9,
+      "revision": "d7a144f50b407b9a35145b8b585465ffb4a652cc",
+      "awayTeam": "BYU Cougars",
+      "homeTeam": "San Diego State Aztecs",
+      "sportsbook": "draftkings",
+      "line": null,
+      "overPrice": null,
+      "underPrice": null,
+      "total": 78.99037426548242,
+      "baselineTotal": 79.30097167350817,
+      "simpleTotal": 80.1108575924076,
+      "paceTotal": 77.30964927509461,
+      "side": null,
+      "signalStrength": null,
+      "status": "data_gap",
+      "reason": "A fresh verified DraftKings line and both valid side prices are required.",
+      "bonusMinutes": null,
+      "bonusBaselineMinutes": null,
+      "inputs": {
+        "modelPolicy": "isolated-half-features-v1",
+        "selectionPolicy": "component-paper-v1",
+        "modelPath": "data/lab-feature-models/53b796c39c236dd78fd4ef5fe6edb33755b22ac1a8c14e0685c1864b6ecbdcea.json",
+        "baselineFeatureCapturedAt": "2026-12-19T07:34:28.642Z",
+        "statsRetrievedAt": "2026-12-19T07:34:12.801327Z",
+        "entryQuoteCapturedAt": null,
+        "quoteCapturedAt": null,
+        "marketCheckedAt": "2026-12-20T02:07:24.639551Z",
         "sourceBoard": null,
         "historyAsOf": "2026-12-19T07:34:36.823Z",
         "opponentPriorHalves": 4,
