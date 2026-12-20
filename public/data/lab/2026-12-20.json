@@ -531,7 +531,7 @@
     ]
   },
   "startedAt": "2026-11-05T16:08:14.757Z",
-  "updatedAt": "2026-12-20T20:37:58.213Z",
+  "updatedAt": "2026-12-20T21:39:13.292Z",
   "forecasts": [
     {
       "id": "2026-27_shooting-paper-v6_401909560_v1",
@@ -17217,6 +17217,710 @@
           "name": "Hawai'i Rainbow Warriors"
         }
       }
+    },
+    {
+      "id": "2026-27_shooting-paper-v6_401920163_v6",
+      "season": "2026-27",
+      "methodId": "shooting-paper-v6",
+      "gameId": "401920163",
+      "gameDate": "2026-12-20",
+      "startsAt": "2026-12-20T22:00:00Z",
+      "recordedAt": "2026-12-20T21:39:13.292Z",
+      "version": 6,
+      "revision": "5a0709ad3f2109f99c594a97e54dd2bb02298b69",
+      "awayTeam": "Utah Tech Trailblazers",
+      "homeTeam": "Cal State Fullerton Titans",
+      "sportsbook": "draftkings",
+      "line": null,
+      "overPrice": null,
+      "underPrice": null,
+      "total": null,
+      "baselineTotal": null,
+      "simpleTotal": null,
+      "paceTotal": null,
+      "side": null,
+      "signalStrength": null,
+      "status": "data_gap",
+      "reason": "A frozen pregame core projection is required.",
+      "bonusMinutes": null,
+      "bonusBaselineMinutes": null,
+      "inputs": {
+        "modelPolicy": "isolated-half-features-v1",
+        "selectionPolicy": "component-paper-v1",
+        "modelPath": "data/lab-feature-models/6c263c024e5d26c17ab71dcb434cd17c9f1aa0eb0fea7db35d3d409ab275e168.json",
+        "baselineFeatureCapturedAt": null,
+        "statsRetrievedAt": null,
+        "entryQuoteCapturedAt": null,
+        "quoteCapturedAt": null,
+        "marketCheckedAt": "2026-12-20T21:38:49.469109Z",
+        "sourceBoard": null,
+        "historyAsOf": "2026-12-20T07:58:51.514Z",
+        "opponentPriorHalves": 4,
+        "shootingPriorAttempts": 50,
+        "scoringWeight": 0.6,
+        "pointCap": 3,
+        "interpretation": "Regress observed three-point conversion toward the earlier league rate while retaining attempt volume; pace/efficiency branch unchanged."
+      },
+      "participants": {
+        "away": {
+          "espnId": "3101",
+          "modelId": "utah-tech-trailblazers",
+          "name": "Utah Tech Trailblazers"
+        },
+        "home": {
+          "espnId": "2239",
+          "modelId": null,
+          "name": "Cal State Fullerton Titans"
+        }
+      }
+    },
+    {
+      "id": "2026-27_shooting-paper-v6_401923266_v6",
+      "season": "2026-27",
+      "methodId": "shooting-paper-v6",
+      "gameId": "401923266",
+      "gameDate": "2026-12-20",
+      "startsAt": "2026-12-20T23:00:00Z",
+      "recordedAt": "2026-12-20T21:39:13.292Z",
+      "version": 6,
+      "revision": "5a0709ad3f2109f99c594a97e54dd2bb02298b69",
+      "awayTeam": "Colorado State Rams",
+      "homeTeam": "Florida Atlantic Owls",
+      "sportsbook": "draftkings",
+      "line": null,
+      "overPrice": null,
+      "underPrice": null,
+      "total": 74.75591303131512,
+      "baselineTotal": 74.67542033282814,
+      "simpleTotal": 73.02785338854157,
+      "paceTotal": 77.34800249547547,
+      "side": null,
+      "signalStrength": null,
+      "status": "data_gap",
+      "reason": "A fresh verified DraftKings line and both valid side prices are required.",
+      "bonusMinutes": null,
+      "bonusBaselineMinutes": null,
+      "inputs": {
+        "modelPolicy": "isolated-half-features-v1",
+        "selectionPolicy": "component-paper-v1",
+        "modelPath": "data/lab-feature-models/6c263c024e5d26c17ab71dcb434cd17c9f1aa0eb0fea7db35d3d409ab275e168.json",
+        "baselineFeatureCapturedAt": "2026-12-20T07:58:38.391Z",
+        "statsRetrievedAt": "2026-12-20T07:58:13.161619Z",
+        "entryQuoteCapturedAt": null,
+        "quoteCapturedAt": null,
+        "marketCheckedAt": "2026-12-20T21:38:49.469109Z",
+        "sourceBoard": null,
+        "historyAsOf": "2026-12-20T07:58:51.514Z",
+        "opponentPriorHalves": 4,
+        "shootingPriorAttempts": 50,
+        "scoringWeight": 0.6,
+        "pointCap": 3,
+        "interpretation": "Regress observed three-point conversion toward the earlier league rate while retaining attempt volume; pace/efficiency branch unchanged."
+      },
+      "feature": {
+        "policy": "isolated-half-features-v1",
+        "selectionPolicy": "component-paper-v1",
+        "modelPath": "data/lab-feature-models/6c263c024e5d26c17ab71dcb434cd17c9f1aa0eb0fea7db35d3d409ab275e168.json",
+        "fittedAt": "2026-12-20T07:58:51.514Z",
+        "trainingGames": 2020,
+        "expectedPossessions": 35.768854403131115,
+        "unboundedAdjustment": 0.08049269848698284,
+        "adjustment": 0.08049269848698284,
+        "paperUnits": 0,
+        "away": {
+          "espnId": "36",
+          "games": 13,
+          "currentWeight": 0.6190476190476191,
+          "deltaRate": -0.010736354888222607,
+          "weightedPoints": -0.14263864264638093
+        },
+        "home": {
+          "espnId": "2226",
+          "games": 10,
+          "currentWeight": 0.6,
+          "deltaRate": 0.01732818373047346,
+          "weightedPoints": 0.22313134113336378
+        }
+      },
+      "participants": {
+        "away": {
+          "espnId": "36",
+          "modelId": "colorado-st-rams",
+          "name": "Colorado State Rams"
+        },
+        "home": {
+          "espnId": "2226",
+          "modelId": "florida-atlantic-owls",
+          "name": "Florida Atlantic Owls"
+        }
+      }
+    },
+    {
+      "id": "2026-27_shooting-paper-v6_401925884_v6",
+      "season": "2026-27",
+      "methodId": "shooting-paper-v6",
+      "gameId": "401925884",
+      "gameDate": "2026-12-20",
+      "startsAt": "2026-12-20T23:00:00Z",
+      "recordedAt": "2026-12-20T21:39:13.292Z",
+      "version": 6,
+      "revision": "5a0709ad3f2109f99c594a97e54dd2bb02298b69",
+      "awayTeam": "North Dakota Fighting Hawks",
+      "homeTeam": "Montana State Bobcats",
+      "sportsbook": "draftkings",
+      "line": null,
+      "overPrice": null,
+      "underPrice": null,
+      "total": 72.21722775129024,
+      "baselineTotal": 72.35175931452729,
+      "simpleTotal": 70.12332506824109,
+      "paceTotal": 75.35808177586398,
+      "side": null,
+      "signalStrength": null,
+      "status": "data_gap",
+      "reason": "A fresh verified DraftKings line and both valid side prices are required.",
+      "bonusMinutes": null,
+      "bonusBaselineMinutes": null,
+      "inputs": {
+        "modelPolicy": "isolated-half-features-v1",
+        "selectionPolicy": "component-paper-v1",
+        "modelPath": "data/lab-feature-models/6c263c024e5d26c17ab71dcb434cd17c9f1aa0eb0fea7db35d3d409ab275e168.json",
+        "baselineFeatureCapturedAt": "2026-12-20T07:58:38.391Z",
+        "statsRetrievedAt": "2026-12-20T07:58:13.161619Z",
+        "entryQuoteCapturedAt": null,
+        "quoteCapturedAt": null,
+        "marketCheckedAt": "2026-12-20T21:38:49.469109Z",
+        "sourceBoard": null,
+        "historyAsOf": "2026-12-20T07:58:51.514Z",
+        "opponentPriorHalves": 4,
+        "shootingPriorAttempts": 50,
+        "scoringWeight": 0.6,
+        "pointCap": 3,
+        "interpretation": "Regress observed three-point conversion toward the earlier league rate while retaining attempt volume; pace/efficiency branch unchanged."
+      },
+      "feature": {
+        "policy": "isolated-half-features-v1",
+        "selectionPolicy": "component-paper-v1",
+        "modelPath": "data/lab-feature-models/6c263c024e5d26c17ab71dcb434cd17c9f1aa0eb0fea7db35d3d409ab275e168.json",
+        "fittedAt": "2026-12-20T07:58:51.514Z",
+        "trainingGames": 2020,
+        "expectedPossessions": 35.347389591662846,
+        "unboundedAdjustment": -0.13453156323704174,
+        "adjustment": -0.13453156323704174,
+        "paperUnits": 0,
+        "away": {
+          "espnId": "155",
+          "games": 12,
+          "currentWeight": 0.6363636363636364,
+          "deltaRate": -0.0053169705332702325,
+          "weightedPoints": -0.07175930193863235
+        },
+        "home": {
+          "espnId": "147",
+          "games": 9,
+          "currentWeight": 0.5789473684210527,
+          "deltaRate": -0.005112344278814547,
+          "weightedPoints": -0.06277226129840939
+        }
+      },
+      "participants": {
+        "away": {
+          "espnId": "155",
+          "modelId": "north-dakota-fighting-hawks",
+          "name": "North Dakota Fighting Hawks"
+        },
+        "home": {
+          "espnId": "147",
+          "modelId": "montana-st-bobcats",
+          "name": "Montana State Bobcats"
+        }
+      }
+    },
+    {
+      "id": "2026-27_shooting-paper-v6_401917582_v6",
+      "season": "2026-27",
+      "methodId": "shooting-paper-v6",
+      "gameId": "401917582",
+      "gameDate": "2026-12-20",
+      "startsAt": "2026-12-21T00:00:00Z",
+      "recordedAt": "2026-12-20T21:39:13.292Z",
+      "version": 6,
+      "revision": "5a0709ad3f2109f99c594a97e54dd2bb02298b69",
+      "awayTeam": "San Diego Toreros",
+      "homeTeam": "Arizona State Sun Devils",
+      "sportsbook": "draftkings",
+      "line": null,
+      "overPrice": null,
+      "underPrice": null,
+      "total": 72.79847198616949,
+      "baselineTotal": 72.73186529185944,
+      "simpleTotal": 71.90754439438602,
+      "paceTotal": 74.13486337384471,
+      "side": null,
+      "signalStrength": null,
+      "status": "data_gap",
+      "reason": "A fresh verified DraftKings line and both valid side prices are required.",
+      "bonusMinutes": null,
+      "bonusBaselineMinutes": null,
+      "inputs": {
+        "modelPolicy": "isolated-half-features-v1",
+        "selectionPolicy": "component-paper-v1",
+        "modelPath": "data/lab-feature-models/6c263c024e5d26c17ab71dcb434cd17c9f1aa0eb0fea7db35d3d409ab275e168.json",
+        "baselineFeatureCapturedAt": "2026-12-20T07:58:38.391Z",
+        "statsRetrievedAt": "2026-12-20T07:58:13.161619Z",
+        "entryQuoteCapturedAt": null,
+        "quoteCapturedAt": null,
+        "marketCheckedAt": "2026-12-20T21:38:49.469109Z",
+        "sourceBoard": null,
+        "historyAsOf": "2026-12-20T07:58:51.514Z",
+        "opponentPriorHalves": 4,
+        "shootingPriorAttempts": 50,
+        "scoringWeight": 0.6,
+        "pointCap": 3,
+        "interpretation": "Regress observed three-point conversion toward the earlier league rate while retaining attempt volume; pace/efficiency branch unchanged."
+      },
+      "feature": {
+        "policy": "isolated-half-features-v1",
+        "selectionPolicy": "component-paper-v1",
+        "modelPath": "data/lab-feature-models/6c263c024e5d26c17ab71dcb434cd17c9f1aa0eb0fea7db35d3d409ab275e168.json",
+        "fittedAt": "2026-12-20T07:58:51.514Z",
+        "trainingGames": 2020,
+        "expectedPossessions": 35.21564217736121,
+        "unboundedAdjustment": 0.0666066943100592,
+        "adjustment": 0.0666066943100592,
+        "paperUnits": 0,
+        "away": {
+          "espnId": "301",
+          "games": 11,
+          "currentWeight": 0.6,
+          "deltaRate": -0.0067742366269969165,
+          "weightedPoints": -0.0858812735091952
+        },
+        "home": {
+          "espnId": "9",
+          "games": 11,
+          "currentWeight": 0.5789473684210527,
+          "deltaRate": 0.012465497894605184,
+          "weightedPoints": 0.1524879678192544
+        }
+      },
+      "participants": {
+        "away": {
+          "espnId": "301",
+          "modelId": "san-diego-toreros",
+          "name": "San Diego Toreros"
+        },
+        "home": {
+          "espnId": "9",
+          "modelId": "arizona-state-sun-devils",
+          "name": "Arizona State Sun Devils"
+        }
+      }
+    },
+    {
+      "id": "2026-27_shooting-paper-v6_401929397_v6",
+      "season": "2026-27",
+      "methodId": "shooting-paper-v6",
+      "gameId": "401929397",
+      "gameDate": "2026-12-20",
+      "startsAt": "2026-12-21T00:00:00Z",
+      "recordedAt": "2026-12-20T21:39:13.292Z",
+      "version": 6,
+      "revision": "5a0709ad3f2109f99c594a97e54dd2bb02298b69",
+      "awayTeam": "Omaha Mavericks",
+      "homeTeam": "Kent State Golden Flashes",
+      "sportsbook": "draftkings",
+      "line": null,
+      "overPrice": null,
+      "underPrice": null,
+      "total": 70.70606491884811,
+      "baselineTotal": 70.18182331138875,
+      "simpleTotal": 67.98766604298811,
+      "paceTotal": 74.78366323263812,
+      "side": null,
+      "signalStrength": null,
+      "status": "data_gap",
+      "reason": "A fresh verified DraftKings line and both valid side prices are required.",
+      "bonusMinutes": null,
+      "bonusBaselineMinutes": null,
+      "inputs": {
+        "modelPolicy": "isolated-half-features-v1",
+        "selectionPolicy": "component-paper-v1",
+        "modelPath": "data/lab-feature-models/6c263c024e5d26c17ab71dcb434cd17c9f1aa0eb0fea7db35d3d409ab275e168.json",
+        "baselineFeatureCapturedAt": "2026-12-20T07:58:38.391Z",
+        "statsRetrievedAt": "2026-12-20T07:58:13.161619Z",
+        "entryQuoteCapturedAt": null,
+        "quoteCapturedAt": null,
+        "marketCheckedAt": "2026-12-20T21:38:49.469109Z",
+        "sourceBoard": null,
+        "historyAsOf": "2026-12-20T07:58:51.514Z",
+        "opponentPriorHalves": 4,
+        "shootingPriorAttempts": 50,
+        "scoringWeight": 0.6,
+        "pointCap": 3,
+        "interpretation": "Regress observed three-point conversion toward the earlier league rate while retaining attempt volume; pace/efficiency branch unchanged."
+      },
+      "feature": {
+        "policy": "isolated-half-features-v1",
+        "selectionPolicy": "component-paper-v1",
+        "modelPath": "data/lab-feature-models/6c263c024e5d26c17ab71dcb434cd17c9f1aa0eb0fea7db35d3d409ab275e168.json",
+        "fittedAt": "2026-12-20T07:58:51.514Z",
+        "trainingGames": 2020,
+        "expectedPossessions": 35.91970285302297,
+        "unboundedAdjustment": 0.5242416074593652,
+        "adjustment": 0.5242416074593652,
+        "paperUnits": 0,
+        "away": {
+          "espnId": "2437",
+          "games": 10,
+          "currentWeight": 0.6190476190476191,
+          "deltaRate": 0.018697781766288654,
+          "weightedPoints": 0.24945839844928208
+        },
+        "home": {
+          "espnId": "2309",
+          "games": 9,
+          "currentWeight": 0.5789473684210527,
+          "deltaRate": 0.022022525482169746,
+          "weightedPoints": 0.2747832090100832
+        }
+      },
+      "participants": {
+        "away": {
+          "espnId": "2437",
+          "modelId": "nebraska-omaha-mavericks",
+          "name": "Omaha Mavericks"
+        },
+        "home": {
+          "espnId": "2309",
+          "modelId": "kent-st-golden-flashes",
+          "name": "Kent State Golden Flashes"
+        }
+      }
+    },
+    {
+      "id": "2026-27_shooting-paper-v6_401913533_v6",
+      "season": "2026-27",
+      "methodId": "shooting-paper-v6",
+      "gameId": "401913533",
+      "gameDate": "2026-12-20",
+      "startsAt": "2026-12-21T00:30:00Z",
+      "recordedAt": "2026-12-20T21:39:13.292Z",
+      "version": 6,
+      "revision": "5a0709ad3f2109f99c594a97e54dd2bb02298b69",
+      "awayTeam": "Illinois Fighting Illini",
+      "homeTeam": "Missouri Tigers",
+      "sportsbook": "draftkings",
+      "line": null,
+      "overPrice": null,
+      "underPrice": null,
+      "total": 82.57050074962508,
+      "baselineTotal": 82.9368182402299,
+      "simpleTotal": 84.47631987566824,
+      "paceTotal": 79.71177206056034,
+      "side": null,
+      "signalStrength": null,
+      "status": "data_gap",
+      "reason": "A fresh verified DraftKings line and both valid side prices are required.",
+      "bonusMinutes": null,
+      "bonusBaselineMinutes": null,
+      "inputs": {
+        "modelPolicy": "isolated-half-features-v1",
+        "selectionPolicy": "component-paper-v1",
+        "modelPath": "data/lab-feature-models/6c263c024e5d26c17ab71dcb434cd17c9f1aa0eb0fea7db35d3d409ab275e168.json",
+        "baselineFeatureCapturedAt": "2026-12-20T07:58:38.391Z",
+        "statsRetrievedAt": "2026-12-20T07:58:13.161619Z",
+        "entryQuoteCapturedAt": null,
+        "quoteCapturedAt": null,
+        "marketCheckedAt": "2026-12-20T21:38:49.469109Z",
+        "sourceBoard": null,
+        "historyAsOf": "2026-12-20T07:58:51.514Z",
+        "opponentPriorHalves": 4,
+        "shootingPriorAttempts": 50,
+        "scoringWeight": 0.6,
+        "pointCap": 3,
+        "interpretation": "Regress observed three-point conversion toward the earlier league rate while retaining attempt volume; pace/efficiency branch unchanged."
+      },
+      "feature": {
+        "policy": "isolated-half-features-v1",
+        "selectionPolicy": "component-paper-v1",
+        "modelPath": "data/lab-feature-models/6c263c024e5d26c17ab71dcb434cd17c9f1aa0eb0fea7db35d3d409ab275e168.json",
+        "fittedAt": "2026-12-20T07:58:51.514Z",
+        "trainingGames": 2020,
+        "expectedPossessions": 36.433879019466474,
+        "unboundedAdjustment": -0.3663174906048195,
+        "adjustment": -0.3663174906048195,
+        "paperUnits": 0,
+        "away": {
+          "espnId": "356",
+          "games": 11,
+          "currentWeight": 0.5789473684210527,
+          "deltaRate": -0.01754046857083607,
+          "weightedPoints": -0.22199180237054364
+        },
+        "home": {
+          "espnId": "142",
+          "games": 11,
+          "currentWeight": 0.6,
+          "deltaRate": -0.011003623559419886,
+          "weightedPoints": -0.14432568823427586
+        }
+      },
+      "participants": {
+        "away": {
+          "espnId": "356",
+          "modelId": "illinois-fighting-illini",
+          "name": "Illinois Fighting Illini"
+        },
+        "home": {
+          "espnId": "142",
+          "modelId": "missouri-tigers",
+          "name": "Missouri Tigers"
+        }
+      }
+    },
+    {
+      "id": "2026-27_shooting-paper-v6_401911236_v6",
+      "season": "2026-27",
+      "methodId": "shooting-paper-v6",
+      "gameId": "401911236",
+      "gameDate": "2026-12-20",
+      "startsAt": "2026-12-21T01:30:00Z",
+      "recordedAt": "2026-12-20T21:39:13.292Z",
+      "version": 6,
+      "revision": "5a0709ad3f2109f99c594a97e54dd2bb02298b69",
+      "awayTeam": "Nevada Wolf Pack",
+      "homeTeam": "Loyola Chicago Ramblers",
+      "sportsbook": "draftkings",
+      "line": null,
+      "overPrice": null,
+      "underPrice": null,
+      "total": 71.71525842734943,
+      "baselineTotal": 71.6096053675264,
+      "simpleTotal": 70.85163363851785,
+      "paceTotal": 73.01069561059681,
+      "side": null,
+      "signalStrength": null,
+      "status": "data_gap",
+      "reason": "A fresh verified DraftKings line and both valid side prices are required.",
+      "bonusMinutes": null,
+      "bonusBaselineMinutes": null,
+      "inputs": {
+        "modelPolicy": "isolated-half-features-v1",
+        "selectionPolicy": "component-paper-v1",
+        "modelPath": "data/lab-feature-models/6c263c024e5d26c17ab71dcb434cd17c9f1aa0eb0fea7db35d3d409ab275e168.json",
+        "baselineFeatureCapturedAt": "2026-12-20T07:58:38.391Z",
+        "statsRetrievedAt": "2026-12-20T07:58:13.161619Z",
+        "entryQuoteCapturedAt": null,
+        "quoteCapturedAt": null,
+        "marketCheckedAt": "2026-12-20T21:38:49.469109Z",
+        "sourceBoard": null,
+        "historyAsOf": "2026-12-20T07:58:51.514Z",
+        "opponentPriorHalves": 4,
+        "shootingPriorAttempts": 50,
+        "scoringWeight": 0.6,
+        "pointCap": 3,
+        "interpretation": "Regress observed three-point conversion toward the earlier league rate while retaining attempt volume; pace/efficiency branch unchanged."
+      },
+      "feature": {
+        "policy": "isolated-half-features-v1",
+        "selectionPolicy": "component-paper-v1",
+        "modelPath": "data/lab-feature-models/6c263c024e5d26c17ab71dcb434cd17c9f1aa0eb0fea7db35d3d409ab275e168.json",
+        "fittedAt": "2026-12-20T07:58:51.514Z",
+        "trainingGames": 2020,
+        "expectedPossessions": 35.60824109589041,
+        "unboundedAdjustment": 0.10565305982303319,
+        "adjustment": 0.10565305982303319,
+        "paperUnits": 0,
+        "away": {
+          "espnId": "2440",
+          "games": 11,
+          "currentWeight": 0.6,
+          "deltaRate": 0.012024606686761011,
+          "weightedPoints": 0.15414303383475916
+        },
+        "home": {
+          "espnId": "2350",
+          "games": 11,
+          "currentWeight": 0.6,
+          "deltaRate": -0.0037826741256910775,
+          "weightedPoints": -0.04848997401172597
+        }
+      },
+      "participants": {
+        "away": {
+          "espnId": "2440",
+          "modelId": "nevada-wolf-pack",
+          "name": "Nevada Wolf Pack"
+        },
+        "home": {
+          "espnId": "2350",
+          "modelId": "loyola-chicago-ramblers",
+          "name": "Loyola Chicago Ramblers"
+        }
+      }
+    },
+    {
+      "id": "2026-27_shooting-paper-v6_401930158_v6",
+      "season": "2026-27",
+      "methodId": "shooting-paper-v6",
+      "gameId": "401930158",
+      "gameDate": "2026-12-20",
+      "startsAt": "2026-12-21T02:00:00Z",
+      "recordedAt": "2026-12-20T21:39:13.292Z",
+      "version": 6,
+      "revision": "5a0709ad3f2109f99c594a97e54dd2bb02298b69",
+      "awayTeam": "Howard Bison",
+      "homeTeam": "UTEP Miners",
+      "sportsbook": "draftkings",
+      "line": null,
+      "overPrice": null,
+      "underPrice": null,
+      "total": 69.47234672891666,
+      "baselineTotal": 69.75802194487403,
+      "simpleTotal": 68.31975461397843,
+      "paceTotal": 71.20123490132403,
+      "side": null,
+      "signalStrength": null,
+      "status": "data_gap",
+      "reason": "A fresh verified DraftKings line and both valid side prices are required.",
+      "bonusMinutes": null,
+      "bonusBaselineMinutes": null,
+      "inputs": {
+        "modelPolicy": "isolated-half-features-v1",
+        "selectionPolicy": "component-paper-v1",
+        "modelPath": "data/lab-feature-models/6c263c024e5d26c17ab71dcb434cd17c9f1aa0eb0fea7db35d3d409ab275e168.json",
+        "baselineFeatureCapturedAt": "2026-12-20T07:58:38.391Z",
+        "statsRetrievedAt": "2026-12-20T07:58:13.161619Z",
+        "entryQuoteCapturedAt": null,
+        "quoteCapturedAt": null,
+        "marketCheckedAt": "2026-12-20T21:38:49.469109Z",
+        "sourceBoard": null,
+        "historyAsOf": "2026-12-20T07:58:51.514Z",
+        "opponentPriorHalves": 4,
+        "shootingPriorAttempts": 50,
+        "scoringWeight": 0.6,
+        "pointCap": 3,
+        "interpretation": "Regress observed three-point conversion toward the earlier league rate while retaining attempt volume; pace/efficiency branch unchanged."
+      },
+      "feature": {
+        "policy": "isolated-half-features-v1",
+        "selectionPolicy": "component-paper-v1",
+        "modelPath": "data/lab-feature-models/6c263c024e5d26c17ab71dcb434cd17c9f1aa0eb0fea7db35d3d409ab275e168.json",
+        "fittedAt": "2026-12-20T07:58:51.514Z",
+        "trainingGames": 2020,
+        "expectedPossessions": 35.183899543379,
+        "unboundedAdjustment": -0.285675215957368,
+        "adjustment": -0.285675215957368,
+        "paperUnits": 0,
+        "away": {
+          "espnId": "47",
+          "games": 12,
+          "currentWeight": 0.6190476190476191,
+          "deltaRate": 0.005595843540348869,
+          "weightedPoints": 0.07312819316552319
+        },
+        "home": {
+          "espnId": "2638",
+          "games": 9,
+          "currentWeight": 0.5555555555555556,
+          "deltaRate": -0.030593829602132187,
+          "weightedPoints": -0.3588034091228912
+        }
+      },
+      "participants": {
+        "away": {
+          "espnId": "47",
+          "modelId": "howard-bison",
+          "name": "Howard Bison"
+        },
+        "home": {
+          "espnId": "2638",
+          "modelId": "texas-el-paso-miners",
+          "name": "UTEP Miners"
+        }
+      }
+    },
+    {
+      "id": "2026-27_shooting-paper-v6_401929008_v6",
+      "season": "2026-27",
+      "methodId": "shooting-paper-v6",
+      "gameId": "401929008",
+      "gameDate": "2026-12-20",
+      "startsAt": "2026-12-21T03:00:00Z",
+      "recordedAt": "2026-12-20T21:39:13.292Z",
+      "version": 6,
+      "revision": "5a0709ad3f2109f99c594a97e54dd2bb02298b69",
+      "awayTeam": "UC Irvine Anteaters",
+      "homeTeam": "Hawai'i Rainbow Warriors",
+      "sportsbook": "draftkings",
+      "line": null,
+      "overPrice": null,
+      "underPrice": null,
+      "total": 71.89642953039342,
+      "baselineTotal": 72.04912119372725,
+      "simpleTotal": 70.9841446723015,
+      "paceTotal": 73.26485681753128,
+      "side": null,
+      "signalStrength": null,
+      "status": "data_gap",
+      "reason": "A fresh verified DraftKings line and both valid side prices are required.",
+      "bonusMinutes": null,
+      "bonusBaselineMinutes": null,
+      "inputs": {
+        "modelPolicy": "isolated-half-features-v1",
+        "selectionPolicy": "component-paper-v1",
+        "modelPath": "data/lab-feature-models/6c263c024e5d26c17ab71dcb434cd17c9f1aa0eb0fea7db35d3d409ab275e168.json",
+        "baselineFeatureCapturedAt": "2026-12-20T07:58:38.391Z",
+        "statsRetrievedAt": "2026-12-20T07:58:13.161619Z",
+        "entryQuoteCapturedAt": null,
+        "quoteCapturedAt": null,
+        "marketCheckedAt": "2026-12-20T21:38:49.469109Z",
+        "sourceBoard": null,
+        "historyAsOf": "2026-12-20T07:58:51.514Z",
+        "opponentPriorHalves": 4,
+        "shootingPriorAttempts": 50,
+        "scoringWeight": 0.6,
+        "pointCap": 3,
+        "interpretation": "Regress observed three-point conversion toward the earlier league rate while retaining attempt volume; pace/efficiency branch unchanged."
+      },
+      "feature": {
+        "policy": "isolated-half-features-v1",
+        "selectionPolicy": "component-paper-v1",
+        "modelPath": "data/lab-feature-models/6c263c024e5d26c17ab71dcb434cd17c9f1aa0eb0fea7db35d3d409ab275e168.json",
+        "fittedAt": "2026-12-20T07:58:51.514Z",
+        "trainingGames": 2020,
+        "expectedPossessions": 36.465290074501326,
+        "unboundedAdjustment": -0.15269166333382672,
+        "adjustment": -0.15269166333382672,
+        "paperUnits": 0,
+        "away": {
+          "espnId": "300",
+          "games": 9,
+          "currentWeight": 0.5789473684210527,
+          "deltaRate": -0.026916526485513074,
+          "weightedPoints": -0.34094868653730165
+        },
+        "home": {
+          "espnId": "62",
+          "games": 8,
+          "currentWeight": 0.5555555555555556,
+          "deltaRate": 0.015487908322038713,
+          "weightedPoints": 0.18825702320347493
+        }
+      },
+      "participants": {
+        "away": {
+          "espnId": "300",
+          "modelId": "uc-irvine-anteaters",
+          "name": "UC Irvine Anteaters"
+        },
+        "home": {
+          "espnId": "62",
+          "modelId": "hawaii-rainbow-warriors",
+          "name": "Hawai'i Rainbow Warriors"
+        }
+      }
     }
   ],
   "results": [
@@ -17830,6 +18534,142 @@
         "venueName": "Ocean Bank Convocation Center",
         "city": "Miami",
         "state": "FL"
+      }
+    },
+    {
+      "id": "2026-27:401911259_result1",
+      "season": "2026-27",
+      "gameId": "401911259",
+      "observedAt": "2026-12-20T21:39:04.818Z",
+      "sourceCapturedAt": "2026-12-20T21:38:48.559989Z",
+      "startsAt": "2026-12-20T20:00:00Z",
+      "awayPoints": 17,
+      "homePoints": 36,
+      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard?dates=20261220&groups=50&limit=1000",
+      "participants": {
+        "away": {
+          "espnId": "2296",
+          "modelId": "jackson-state-tigers",
+          "name": "Jackson State Tigers"
+        },
+        "home": {
+          "espnId": "139",
+          "modelId": "saint-louis-billikens",
+          "name": "Saint Louis Billikens"
+        }
+      },
+      "context": {
+        "neutralSite": false,
+        "conferenceGame": false,
+        "matchupType": "nonconference_regular",
+        "eventLabel": null,
+        "venueId": "1947",
+        "venueKey": "id:1947",
+        "venueName": "Chaifetz Arena",
+        "city": "St. Louis",
+        "state": "MO"
+      }
+    },
+    {
+      "id": "2026-27:401918062_result1",
+      "season": "2026-27",
+      "gameId": "401918062",
+      "observedAt": "2026-12-20T21:39:04.818Z",
+      "sourceCapturedAt": "2026-12-20T21:38:48.559989Z",
+      "startsAt": "2026-12-20T20:00:00Z",
+      "awayPoints": 21,
+      "homePoints": 53,
+      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard?dates=20261220&groups=50&limit=1000",
+      "participants": {
+        "away": {
+          "espnId": "2582",
+          "modelId": "southern-jaguars",
+          "name": "Southern Jaguars"
+        },
+        "home": {
+          "espnId": "25",
+          "modelId": "california-golden-bears",
+          "name": "California Golden Bears"
+        }
+      },
+      "context": {
+        "neutralSite": false,
+        "conferenceGame": false,
+        "matchupType": "nonconference_regular",
+        "eventLabel": null,
+        "venueId": "496",
+        "venueKey": "id:496",
+        "venueName": "Haas Pavilion",
+        "city": "Berkeley",
+        "state": "CA"
+      }
+    },
+    {
+      "id": "2026-27:401920433_result1",
+      "season": "2026-27",
+      "gameId": "401920433",
+      "observedAt": "2026-12-20T21:39:04.818Z",
+      "sourceCapturedAt": "2026-12-20T21:38:48.559989Z",
+      "startsAt": "2026-12-20T20:00:00Z",
+      "awayPoints": 27,
+      "homePoints": 32,
+      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard?dates=20261220&groups=50&limit=1000",
+      "participants": {
+        "away": {
+          "espnId": "41",
+          "modelId": "connecticut-huskies",
+          "name": "UConn Huskies"
+        },
+        "home": {
+          "espnId": "258",
+          "modelId": "virginia-cavaliers",
+          "name": "Virginia Cavaliers"
+        }
+      },
+      "context": {
+        "neutralSite": true,
+        "conferenceGame": false,
+        "matchupType": "nonconference_regular",
+        "eventLabel": null,
+        "venueId": "1830",
+        "venueKey": "id:1830",
+        "venueName": "Madison Square Garden",
+        "city": "New York",
+        "state": "NY"
+      }
+    },
+    {
+      "id": "2026-27:401926014_result1",
+      "season": "2026-27",
+      "gameId": "401926014",
+      "observedAt": "2026-12-20T21:39:04.818Z",
+      "sourceCapturedAt": "2026-12-20T21:38:48.559989Z",
+      "startsAt": "2026-12-20T20:00:00Z",
+      "awayPoints": 20,
+      "homePoints": 47,
+      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard?dates=20261220&groups=50&limit=1000",
+      "participants": {
+        "away": {
+          "espnId": "2370",
+          "modelId": null,
+          "name": "UT Southern Firehawks"
+        },
+        "home": {
+          "espnId": "2393",
+          "modelId": "middle-tennessee-st-blue-raiders",
+          "name": "Middle Tennessee Blue Raiders"
+        }
+      },
+      "context": {
+        "neutralSite": false,
+        "conferenceGame": false,
+        "matchupType": "nonconference_regular",
+        "eventLabel": null,
+        "venueId": "1897",
+        "venueKey": "id:1897",
+        "venueName": "Murphy Center",
+        "city": "Murfreesboro",
+        "state": "TN"
       }
     }
   ],
@@ -18515,6 +19355,158 @@
           "threeAttempted": 17,
           "turnovers": 6,
           "offensiveRebounds": 3
+        }
+      ]
+    },
+    {
+      "id": "401911259_b76e00ede2e0fe5a258bbb745dbe9369be3ff615d3fe53b04462e07c5c801aa6",
+      "gameId": "401911259",
+      "season": "2026-27",
+      "startsAt": "2026-12-20T20:00:00Z",
+      "observedAt": "2026-12-20T21:38:52.224316Z",
+      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401911259",
+      "sourceSha256": "8bbb9c3617eed5ebcb05ef2d9edfcd1264f4c16d6c25422929608fab8cd9390f",
+      "bothD1": true,
+      "teams": [
+        {
+          "espnId": "139",
+          "points": 36,
+          "fouls": 5,
+          "bonusMinutes": 2.8,
+          "fga": 24,
+          "fta": 9,
+          "freeThrowsMade": 7,
+          "threeMade": 5,
+          "threeAttempted": 13,
+          "turnovers": 10,
+          "offensiveRebounds": 5
+        },
+        {
+          "espnId": "2296",
+          "points": 17,
+          "fouls": 7,
+          "bonusMinutes": 0,
+          "fga": 27,
+          "fta": 4,
+          "freeThrowsMade": 2,
+          "threeMade": 3,
+          "threeAttempted": 11,
+          "turnovers": 10,
+          "offensiveRebounds": 5
+        }
+      ]
+    },
+    {
+      "id": "401918062_f3b05d05bcddde76a1e9603325dd0c4fe1ab6f1583ceb3791774c80281ccdaf9",
+      "gameId": "401918062",
+      "season": "2026-27",
+      "startsAt": "2026-12-20T20:00:00Z",
+      "observedAt": "2026-12-20T21:38:52.224316Z",
+      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401918062",
+      "sourceSha256": "4c796d7d90ba8ef7e18b58da1d3fc77766772c502c07cba508d648546faa5843",
+      "bothD1": true,
+      "teams": [
+        {
+          "espnId": "25",
+          "points": 53,
+          "fouls": 10,
+          "bonusMinutes": 13.116666666666667,
+          "fga": 37,
+          "fta": 15,
+          "freeThrowsMade": 10,
+          "threeMade": 7,
+          "threeAttempted": 17,
+          "turnovers": 3,
+          "offensiveRebounds": 9
+        },
+        {
+          "espnId": "2582",
+          "points": 21,
+          "fouls": 13,
+          "bonusMinutes": 8.566666666666666,
+          "fga": 31,
+          "fta": 10,
+          "freeThrowsMade": 6,
+          "threeMade": 1,
+          "threeAttempted": 12,
+          "turnovers": 8,
+          "offensiveRebounds": 7
+        }
+      ]
+    },
+    {
+      "id": "401920433_2bdc79d9a427695982f767f05890884fe89edd1ae6035d42c9cea349aba957ec",
+      "gameId": "401920433",
+      "season": "2026-27",
+      "startsAt": "2026-12-20T20:00:00Z",
+      "observedAt": "2026-12-20T21:38:52.224316Z",
+      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401920433",
+      "sourceSha256": "448f949be0092e4efe3978ebaf1f705d46341e9594c31bbb2d88fa3ed5a790cf",
+      "bothD1": true,
+      "teams": [
+        {
+          "espnId": "258",
+          "points": 32,
+          "fouls": 6,
+          "bonusMinutes": 0,
+          "fga": 21,
+          "fta": 6,
+          "freeThrowsMade": 5,
+          "threeMade": 5,
+          "threeAttempted": 10,
+          "turnovers": 9,
+          "offensiveRebounds": 3
+        },
+        {
+          "espnId": "41",
+          "points": 27,
+          "fouls": 5,
+          "bonusMinutes": 0,
+          "fga": 33,
+          "fta": 3,
+          "freeThrowsMade": 1,
+          "threeMade": 4,
+          "threeAttempted": 12,
+          "turnovers": 5,
+          "offensiveRebounds": 8
+        }
+      ]
+    },
+    {
+      "id": "401926014_3eb3537bd0b8a55fb3a6a97ea2e3a4f4fc420581668f73b55215f1d3c0e68438",
+      "gameId": "401926014",
+      "season": "2026-27",
+      "startsAt": "2026-12-20T20:00:00Z",
+      "observedAt": "2026-12-20T21:38:52.224316Z",
+      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401926014",
+      "sourceSha256": "8eff6dbcbeadbc58b02dba64cf90ddcc57b26c7cd81831ce11480c1b4eca0ab5",
+      "bothD1": false,
+      "teams": [
+        {
+          "espnId": "2370",
+          "points": 20,
+          "fouls": 5,
+          "bonusMinutes": 0,
+          "fga": 31,
+          "fta": 1,
+          "freeThrowsMade": 1,
+          "threeMade": 3,
+          "threeAttempted": 13,
+          "turnovers": 9,
+          "offensiveRebounds": 7
+        },
+        {
+          "espnId": "2393",
+          "points": 47,
+          "fouls": 4,
+          "bonusMinutes": 0,
+          "fga": 41,
+          "fta": 6,
+          "freeThrowsMade": 3,
+          "threeMade": 10,
+          "threeAttempted": 28,
+          "turnovers": 1,
+          "offensiveRebounds": 13
         }
       ]
     }
