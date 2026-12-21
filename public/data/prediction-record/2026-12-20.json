@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-21T00:43:42.082Z",
+  "updatedAt": "2026-12-21T02:22:13.435Z",
   "entryPolicy": {
     "method": "last-pretip-v1",
     "startedAt": "2026-11-10T21:33:29.039Z",
@@ -5590,6 +5590,128 @@
           "name": "Omaha Mavericks"
         }
       }
+    },
+    {
+      "id": "2026-27_401930158_v2",
+      "season": "2026-27",
+      "gameId": "401930158",
+      "gameDate": "2026-12-20",
+      "version": 2,
+      "recordedAt": "2026-12-21T02:22:13.435Z",
+      "signalCalculatedAt": "2026-12-21T02:22:13.435Z",
+      "origin": "batch_capture",
+      "evidence": null,
+      "inputSnapshots": {
+        "prior": "data/input-snapshots/5d7d1cdd590b01d65ca838308bd098bc8be58fdb5d96faf922f4c44677d6d7de.json",
+        "current": "data/input-snapshots/f86c49725d33652b4eb21b0e6779409cc2e3b7696ffb973f602b799bc4aa95f1.json",
+        "currentMatchesFrozenInputs": false
+      },
+      "modelVersion": "season-bridge-v1",
+      "source": {
+        "repository": "https://github.com/rickyhyppolite88-lang/1H-Model",
+        "projectionCode": "https://github.com/rickyhyppolite88-lang/1H-Model/blob/9a825cfcac7a99ea6aed90e98005c1f0e0e9ca7e/src/model/predictor.ts",
+        "batchCode": "https://github.com/rickyhyppolite88-lang/1H-Model/blob/9a825cfcac7a99ea6aed90e98005c1f0e0e9ca7e/src/model/predictions.ts",
+        "revision": "9a825cfcac7a99ea6aed90e98005c1f0e0e9ca7e"
+      },
+      "state": "pregame",
+      "sportsbook": "draftkings",
+      "basis": "latest",
+      "comparison": {
+        "line": null,
+        "signedEdge": null,
+        "lean": null
+      },
+      "signal": {
+        "method": "model-signal-v1",
+        "score": null,
+        "label": "Unavailable",
+        "reason": "A pregame projection, both components, and the selected line are required.",
+        "fill": null
+      },
+      "prediction": {
+        "gameId": "401930158",
+        "startsAt": "2026-12-21T02:30:00Z",
+        "awayTeam": "Howard Bison",
+        "homeTeam": "UTEP Miners",
+        "awayConference": "MEAC",
+        "homeConference": "Mountain West",
+        "awayRank": null,
+        "homeRank": null,
+        "rankingsKnown": true,
+        "status": "Scheduled",
+        "projectedFirstHalfTotal": 69.75802194487403,
+        "actualFirstHalfTotal": null,
+        "simpleTotal": 68.79587997390738,
+        "paceAdjustedTotal": 71.20123490132403,
+        "featureKind": "captured_pregame",
+        "featureCapturedAt": "2026-12-20T07:58:38.391Z",
+        "unavailableReason": null,
+        "marketCoverage": {
+          "checkedAt": "2026-12-21T02:21:58.650549Z",
+          "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-20",
+          "status": "not_matched",
+          "books": []
+        },
+        "markets": [],
+        "signal": {
+          "method": "model-signal-v1",
+          "score": null,
+          "label": "Unavailable",
+          "reason": "A pregame projection, both components, and the selected line are required.",
+          "fill": null
+        }
+      },
+      "features": {
+        "kind": "captured_pregame",
+        "capturedAt": "2026-12-20T07:58:38.391Z",
+        "priorAsOf": "2026-04-07",
+        "currentAsOf": "2026-12-20",
+        "modelVersion": "season-bridge-v1",
+        "statsRetrievedAt": "2026-12-20T07:58:13.161619Z",
+        "away": {
+          "id": "howard-bison",
+          "name": "Howard",
+          "firstHalfPoints": 33.99502152641878,
+          "pace": 71.97950684931507,
+          "offensiveEfficiency": 1.0019781343770384,
+          "defensiveEfficiency": 0.9856671885192432,
+          "currentWeight": 0.6190476190476191,
+          "currentGames": 13,
+          "priorAvailable": true,
+          "strengthOfSchedule": -3.8,
+          "notes": [
+            "Roster continuity is not measured; league regression reduces reliance on last year's roster."
+          ]
+        },
+        "home": {
+          "id": "texas-el-paso-miners",
+          "name": "UTEP",
+          "firstHalfPoints": 34.80085844748859,
+          "pace": 68.75609132420092,
+          "offensiveEfficiency": 1.0406411567732117,
+          "defensiveEfficiency": 1.019089497716895,
+          "currentWeight": 0.5555555555555556,
+          "currentGames": 10,
+          "priorAvailable": true,
+          "strengthOfSchedule": -4.6,
+          "notes": [
+            "Roster continuity is not measured; league regression reduces reliance on last year's roster."
+          ]
+        }
+      },
+      "quotes": [],
+      "participants": {
+        "away": {
+          "espnId": "47",
+          "modelId": "howard-bison",
+          "name": "Howard Bison"
+        },
+        "home": {
+          "espnId": "2638",
+          "modelId": "texas-el-paso-miners",
+          "name": "UTEP Miners"
+        }
+      }
     }
   ],
   "results": [
@@ -6645,6 +6767,108 @@
         "venueName": "Worthington Arena",
         "city": "Bozeman",
         "state": "MT"
+      }
+    },
+    {
+      "id": "2026-27:401917582_result1",
+      "season": "2026-27",
+      "gameId": "401917582",
+      "observedAt": "2026-12-21T02:22:13.435Z",
+      "sourceCapturedAt": "2026-12-21T02:21:56.703200Z",
+      "startsAt": "2026-12-21T00:00:00Z",
+      "awayPoints": 31,
+      "homePoints": 38,
+      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard?dates=20261220&groups=50&limit=1000",
+      "participants": {
+        "away": {
+          "espnId": "301",
+          "modelId": "san-diego-toreros",
+          "name": "San Diego Toreros"
+        },
+        "home": {
+          "espnId": "9",
+          "modelId": "arizona-state-sun-devils",
+          "name": "Arizona State Sun Devils"
+        }
+      },
+      "context": {
+        "neutralSite": false,
+        "conferenceGame": false,
+        "matchupType": "nonconference_regular",
+        "eventLabel": null,
+        "venueId": "833",
+        "venueKey": "id:833",
+        "venueName": "Desert Financial Arena",
+        "city": "Tempe",
+        "state": "AZ"
+      }
+    },
+    {
+      "id": "2026-27:401929397_result1",
+      "season": "2026-27",
+      "gameId": "401929397",
+      "observedAt": "2026-12-21T02:22:13.435Z",
+      "sourceCapturedAt": "2026-12-21T02:21:56.703200Z",
+      "startsAt": "2026-12-21T00:00:00Z",
+      "awayPoints": 29,
+      "homePoints": 22,
+      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard?dates=20261220&groups=50&limit=1000",
+      "participants": {
+        "away": {
+          "espnId": "2309",
+          "modelId": "kent-st-golden-flashes",
+          "name": "Kent State Golden Flashes"
+        },
+        "home": {
+          "espnId": "2437",
+          "modelId": "nebraska-omaha-mavericks",
+          "name": "Omaha Mavericks"
+        }
+      },
+      "context": {
+        "neutralSite": true,
+        "conferenceGame": false,
+        "matchupType": "other_tournament",
+        "eventLabel": "Sun Bowl Invitational",
+        "venueId": "2117",
+        "venueKey": "id:2117",
+        "venueName": "Don Haskins Center",
+        "city": "El Paso",
+        "state": "TX"
+      }
+    },
+    {
+      "id": "2026-27:401913533_result1",
+      "season": "2026-27",
+      "gameId": "401913533",
+      "observedAt": "2026-12-21T02:22:13.435Z",
+      "sourceCapturedAt": "2026-12-21T02:21:56.703200Z",
+      "startsAt": "2026-12-21T00:30:00Z",
+      "awayPoints": 55,
+      "homePoints": 45,
+      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard?dates=20261220&groups=50&limit=1000",
+      "participants": {
+        "away": {
+          "espnId": "356",
+          "modelId": "illinois-fighting-illini",
+          "name": "Illinois Fighting Illini"
+        },
+        "home": {
+          "espnId": "142",
+          "modelId": "missouri-tigers",
+          "name": "Missouri Tigers"
+        }
+      },
+      "context": {
+        "neutralSite": true,
+        "conferenceGame": false,
+        "matchupType": "nonconference_regular",
+        "eventLabel": null,
+        "venueId": "1839",
+        "venueKey": "id:1839",
+        "venueName": "Enterprise Center",
+        "city": "St. Louis",
+        "state": "MO"
       }
     }
   ]
