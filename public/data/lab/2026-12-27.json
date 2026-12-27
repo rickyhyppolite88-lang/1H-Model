@@ -531,7 +531,7 @@
     ]
   },
   "startedAt": "2026-11-05T16:08:14.757Z",
-  "updatedAt": "2026-12-27T17:27:27.806Z",
+  "updatedAt": "2026-12-27T20:57:52.292Z",
   "forecasts": [
     {
       "id": "2026-27_shooting-paper-v6_401925784_v1",
@@ -1492,8 +1492,210 @@
           "name": "George Mason Patriots"
         }
       }
+    },
+    {
+      "id": "2026-27_shooting-paper-v6_401920083_v3",
+      "season": "2026-27",
+      "methodId": "shooting-paper-v6",
+      "gameId": "401920083",
+      "gameDate": "2026-12-27",
+      "startsAt": "2026-12-27T21:00:00Z",
+      "recordedAt": "2026-12-27T20:57:52.292Z",
+      "version": 3,
+      "revision": "437d4421e71a703feeb5ffd7bc8d3b94911a237c",
+      "awayTeam": "McDaniel Green Terror",
+      "homeTeam": "George Mason Patriots",
+      "sportsbook": "draftkings",
+      "line": null,
+      "overPrice": null,
+      "underPrice": null,
+      "total": null,
+      "baselineTotal": null,
+      "simpleTotal": null,
+      "paceTotal": null,
+      "side": null,
+      "signalStrength": null,
+      "status": "data_gap",
+      "reason": "A frozen pregame core projection is required.",
+      "bonusMinutes": null,
+      "bonusBaselineMinutes": null,
+      "inputs": {
+        "modelPolicy": "isolated-half-features-v1",
+        "selectionPolicy": "component-paper-v1",
+        "modelPath": "data/lab-feature-models/36972a8e3d4344a1db64e457f00811baed42964bb64a8c194447ca0a31303df1.json",
+        "baselineFeatureCapturedAt": null,
+        "statsRetrievedAt": null,
+        "entryQuoteCapturedAt": null,
+        "quoteCapturedAt": null,
+        "marketCheckedAt": "2026-12-27T20:57:35.187271Z",
+        "sourceBoard": null,
+        "historyAsOf": "2026-12-27T16:35:02.943Z",
+        "opponentPriorHalves": 4,
+        "shootingPriorAttempts": 50,
+        "scoringWeight": 0.6,
+        "pointCap": 3,
+        "interpretation": "Regress observed three-point conversion toward the earlier league rate while retaining attempt volume; pace/efficiency branch unchanged."
+      },
+      "participants": {
+        "away": {
+          "espnId": "14632",
+          "modelId": null,
+          "name": "McDaniel Green Terror"
+        },
+        "home": {
+          "espnId": "2244",
+          "modelId": "george-mason-patriots",
+          "name": "George Mason Patriots"
+        }
+      }
     }
   ],
-  "results": [],
-  "halves": []
+  "results": [
+    {
+      "id": "2026-27:401925784_result1",
+      "season": "2026-27",
+      "gameId": "401925784",
+      "observedAt": "2026-12-27T20:57:45.606Z",
+      "sourceCapturedAt": "2026-12-27T20:57:34.773159Z",
+      "startsAt": "2026-12-27T19:00:00Z",
+      "awayPoints": 43,
+      "homePoints": 47,
+      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard?dates=20261227&groups=50&limit=1000",
+      "participants": {
+        "away": {
+          "espnId": "128438",
+          "modelId": null,
+          "name": "Cleary University Cougars"
+        },
+        "home": {
+          "espnId": "2184",
+          "modelId": "duquesne-dukes",
+          "name": "Duquesne Dukes"
+        }
+      },
+      "context": {
+        "neutralSite": false,
+        "conferenceGame": false,
+        "matchupType": "nonconference_regular",
+        "eventLabel": null,
+        "venueId": "1958",
+        "venueKey": "id:1958",
+        "venueName": "UPMC Cooper Fieldhouse",
+        "city": "Pittsburgh",
+        "state": "PA"
+      }
+    },
+    {
+      "id": "2026-27:401911260_result1",
+      "season": "2026-27",
+      "gameId": "401911260",
+      "observedAt": "2026-12-27T20:57:45.606Z",
+      "sourceCapturedAt": "2026-12-27T20:57:34.773159Z",
+      "startsAt": "2026-12-27T20:00:00Z",
+      "awayPoints": 31,
+      "homePoints": 46,
+      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard?dates=20261227&groups=50&limit=1000",
+      "participants": {
+        "away": {
+          "espnId": "2880",
+          "modelId": null,
+          "name": "Missouri Baptist Spartans"
+        },
+        "home": {
+          "espnId": "139",
+          "modelId": "saint-louis-billikens",
+          "name": "Saint Louis Billikens"
+        }
+      },
+      "context": {
+        "neutralSite": false,
+        "conferenceGame": false,
+        "matchupType": "nonconference_regular",
+        "eventLabel": null,
+        "venueId": "1947",
+        "venueKey": "id:1947",
+        "venueName": "Chaifetz Arena",
+        "city": "St. Louis",
+        "state": "MO"
+      }
+    }
+  ],
+  "halves": [
+    {
+      "id": "401911260_ec43b01a1a2519cbfeadfd140704f77420c149c0aafd0a9f3aa43c17b39e5cdb",
+      "gameId": "401911260",
+      "season": "2026-27",
+      "startsAt": "2026-12-27T20:00:00Z",
+      "observedAt": "2026-12-27T20:57:37.520050Z",
+      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401911260",
+      "sourceSha256": "c9be6e4f462ea57e98b9537c44add6150dbdb3d37e77bf6c6f9e6f847cd6fe7d",
+      "bothD1": false,
+      "teams": [
+        {
+          "espnId": "139",
+          "points": 46,
+          "fouls": 7,
+          "bonusMinutes": 2.4,
+          "fga": 38,
+          "fta": 13,
+          "freeThrowsMade": 10,
+          "threeMade": 4,
+          "threeAttempted": 19,
+          "turnovers": 6,
+          "offensiveRebounds": 10
+        },
+        {
+          "espnId": "2880",
+          "points": 31,
+          "fouls": 8,
+          "bonusMinutes": 5.5,
+          "fga": 27,
+          "fta": 7,
+          "freeThrowsMade": 5,
+          "threeMade": 4,
+          "threeAttempted": 13,
+          "turnovers": 12,
+          "offensiveRebounds": 1
+        }
+      ]
+    },
+    {
+      "id": "401925784_2c7d79f01a70203e7b4a953ea4e5626eae32eaa2b13ee06b5dcce45d80b2cd9b",
+      "gameId": "401925784",
+      "season": "2026-27",
+      "startsAt": "2026-12-27T19:00:00Z",
+      "observedAt": "2026-12-27T20:57:37.520050Z",
+      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401925784",
+      "sourceSha256": "96c0b8119940b8431219361cd1b5d673198b251ebd8df0c74498e5286b0124f6",
+      "bothD1": false,
+      "teams": [
+        {
+          "espnId": "128438",
+          "points": 43,
+          "fouls": 13,
+          "bonusMinutes": 2.783333333333333,
+          "fga": 37,
+          "fta": 4,
+          "freeThrowsMade": 4,
+          "threeMade": 5,
+          "threeAttempted": 10,
+          "turnovers": 2,
+          "offensiveRebounds": 5
+        },
+        {
+          "espnId": "2184",
+          "points": 47,
+          "fouls": 7,
+          "bonusMinutes": 9.733333333333333,
+          "fga": 33,
+          "fta": 17,
+          "freeThrowsMade": 7,
+          "threeMade": 6,
+          "threeAttempted": 17,
+          "turnovers": 4,
+          "offensiveRebounds": 10
+        }
+      ]
+    }
+  ]
 }
