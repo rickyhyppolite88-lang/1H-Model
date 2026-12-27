@@ -531,7 +531,7 @@
     ]
   },
   "startedAt": "2026-11-05T16:08:14.757Z",
-  "updatedAt": "2026-12-24T01:41:39.169Z",
+  "updatedAt": "2026-12-27T16:35:02.943Z",
   "forecasts": [
     {
       "id": "2026-27_shooting-paper-v6_401920874_v1",
@@ -4902,6 +4902,74 @@
         "city": "Huntington",
         "state": "WV"
       }
+    },
+    {
+      "id": "2026-27:401920577_result1",
+      "season": "2026-27",
+      "gameId": "401920577",
+      "observedAt": "2026-12-27T16:34:46.612Z",
+      "sourceCapturedAt": "2026-12-27T16:34:28.635597Z",
+      "startsAt": "2026-12-24T01:00:00Z",
+      "awayPoints": 47,
+      "homePoints": 32,
+      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard?dates=20261223&groups=50&limit=1000",
+      "participants": {
+        "away": {
+          "espnId": "2599",
+          "modelId": "st-johns-red-storm",
+          "name": "St. John's Red Storm"
+        },
+        "home": {
+          "espnId": "2550",
+          "modelId": "seton-hall-pirates",
+          "name": "Seton Hall Pirates"
+        }
+      },
+      "context": {
+        "neutralSite": false,
+        "conferenceGame": true,
+        "matchupType": "conference_regular",
+        "eventLabel": null,
+        "venueId": "1826",
+        "venueKey": "id:1826",
+        "venueName": "Prudential Center",
+        "city": "Newark",
+        "state": "NJ"
+      }
+    },
+    {
+      "id": "2026-27:401921738_result1",
+      "season": "2026-27",
+      "gameId": "401921738",
+      "observedAt": "2026-12-27T16:34:46.612Z",
+      "sourceCapturedAt": "2026-12-27T16:34:28.635597Z",
+      "startsAt": "2026-12-24T01:00:00Z",
+      "awayPoints": 28,
+      "homePoints": 26,
+      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard?dates=20261223&groups=50&limit=1000",
+      "participants": {
+        "away": {
+          "espnId": "70",
+          "modelId": "idaho-vandals",
+          "name": "Idaho Vandals"
+        },
+        "home": {
+          "espnId": "9",
+          "modelId": "arizona-state-sun-devils",
+          "name": "Arizona State Sun Devils"
+        }
+      },
+      "context": {
+        "neutralSite": false,
+        "conferenceGame": false,
+        "matchupType": "nonconference_regular",
+        "eventLabel": null,
+        "venueId": "833",
+        "venueKey": "id:833",
+        "venueName": "Desert Financial Arena",
+        "city": "Tempe",
+        "state": "AZ"
+      }
     }
   ],
   "halves": [
@@ -5206,6 +5274,82 @@
           "threeAttempted": 14,
           "turnovers": 7,
           "offensiveRebounds": 5
+        }
+      ]
+    },
+    {
+      "id": "401920577_7e0f919bff5f33f5db4911a9640c021e41ce10ab060ddfaec99dda2e63fa4b0e",
+      "gameId": "401920577",
+      "season": "2026-27",
+      "startsAt": "2026-12-24T01:00:00Z",
+      "observedAt": "2026-12-27T16:34:35.753740Z",
+      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401920577",
+      "sourceSha256": "ab723d35fdb72ff3858aa6aed12fed00bb9e2bb15b5ad0b5ce8010bc3b748a70",
+      "bothD1": true,
+      "teams": [
+        {
+          "espnId": "2550",
+          "points": 32,
+          "fouls": 9,
+          "bonusMinutes": 3.433333333333333,
+          "fga": 31,
+          "fta": 8,
+          "freeThrowsMade": 6,
+          "threeMade": 2,
+          "threeAttempted": 11,
+          "turnovers": 6,
+          "offensiveRebounds": 9
+        },
+        {
+          "espnId": "2599",
+          "points": 47,
+          "fouls": 9,
+          "bonusMinutes": 3.2666666666666666,
+          "fga": 21,
+          "fta": 17,
+          "freeThrowsMade": 15,
+          "threeMade": 6,
+          "threeAttempted": 11,
+          "turnovers": 5,
+          "offensiveRebounds": 2
+        }
+      ]
+    },
+    {
+      "id": "401921738_16ec9f2ddb6c4e4ab83f93bfcdef93b75280599256dcf6cb0402a9a5ecf55b21",
+      "gameId": "401921738",
+      "season": "2026-27",
+      "startsAt": "2026-12-24T01:00:00Z",
+      "observedAt": "2026-12-27T16:34:35.753740Z",
+      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401921738",
+      "sourceSha256": "89202a1be72fa3046de6f9c0ef2664639ec0a1db734cb52b1d11c436d77ba6d9",
+      "bothD1": true,
+      "teams": [
+        {
+          "espnId": "70",
+          "points": 28,
+          "fouls": 10,
+          "bonusMinutes": 0,
+          "fga": 29,
+          "fta": 3,
+          "freeThrowsMade": 3,
+          "threeMade": 3,
+          "threeAttempted": 8,
+          "turnovers": 6,
+          "offensiveRebounds": 5
+        },
+        {
+          "espnId": "9",
+          "points": 26,
+          "fouls": 5,
+          "bonusMinutes": 9.666666666666666,
+          "fga": 30,
+          "fta": 8,
+          "freeThrowsMade": 4,
+          "threeMade": 2,
+          "threeAttempted": 14,
+          "turnovers": 4,
+          "offensiveRebounds": 6
         }
       ]
     }
