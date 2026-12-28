@@ -531,7 +531,7 @@
     ]
   },
   "startedAt": "2026-11-05T16:08:14.757Z",
-  "updatedAt": "2026-12-27T20:57:52.292Z",
+  "updatedAt": "2026-12-28T00:33:06.730Z",
   "forecasts": [
     {
       "id": "2026-27_shooting-paper-v6_401925784_v1",
@@ -1618,6 +1618,74 @@
         "city": "St. Louis",
         "state": "MO"
       }
+    },
+    {
+      "id": "2026-27:401928799_result1",
+      "season": "2026-27",
+      "gameId": "401928799",
+      "observedAt": "2026-12-28T00:32:58.932Z",
+      "sourceCapturedAt": "2026-12-28T00:32:47.233456Z",
+      "startsAt": "2026-12-27T20:30:00Z",
+      "awayPoints": 37,
+      "homePoints": 51,
+      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard?dates=20261227&groups=50&limit=1000",
+      "participants": {
+        "away": {
+          "espnId": "3158",
+          "modelId": null,
+          "name": "Our Lady of the Lake Saints"
+        },
+        "home": {
+          "espnId": "2534",
+          "modelId": "sam-houston-st-bearkats",
+          "name": "Sam Houston Bearkats"
+        }
+      },
+      "context": {
+        "neutralSite": false,
+        "conferenceGame": false,
+        "matchupType": "nonconference_regular",
+        "eventLabel": null,
+        "venueId": "4585",
+        "venueKey": "id:4585",
+        "venueName": "Bernard G. Johnson Coliseum",
+        "city": "Huntsville",
+        "state": "TX"
+      }
+    },
+    {
+      "id": "2026-27:401920083_result1",
+      "season": "2026-27",
+      "gameId": "401920083",
+      "observedAt": "2026-12-28T00:32:58.932Z",
+      "sourceCapturedAt": "2026-12-28T00:32:47.233456Z",
+      "startsAt": "2026-12-27T21:00:00Z",
+      "awayPoints": 18,
+      "homePoints": 45,
+      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard?dates=20261227&groups=50&limit=1000",
+      "participants": {
+        "away": {
+          "espnId": "14632",
+          "modelId": null,
+          "name": "McDaniel Green Terror"
+        },
+        "home": {
+          "espnId": "2244",
+          "modelId": "george-mason-patriots",
+          "name": "George Mason Patriots"
+        }
+      },
+      "context": {
+        "neutralSite": false,
+        "conferenceGame": false,
+        "matchupType": "nonconference_regular",
+        "eventLabel": null,
+        "venueId": "2167",
+        "venueKey": "id:2167",
+        "venueName": "EagleBank Arena",
+        "city": "Fairfax",
+        "state": "VA"
+      }
     }
   ],
   "halves": [
@@ -1694,6 +1762,82 @@
           "threeAttempted": 17,
           "turnovers": 4,
           "offensiveRebounds": 10
+        }
+      ]
+    },
+    {
+      "id": "401920083_714208a6682f50a275680f100857abd76f3db3727db3762d4e954fa2d40997a2",
+      "gameId": "401920083",
+      "season": "2026-27",
+      "startsAt": "2026-12-27T21:00:00Z",
+      "observedAt": "2026-12-28T00:32:50.799967Z",
+      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401920083",
+      "sourceSha256": "74aeeafdf35c651ce996278f99ceca8d35463e24be0603c17dc798c7bb456b72",
+      "bothD1": false,
+      "teams": [
+        {
+          "espnId": "14632",
+          "points": 18,
+          "fouls": 6,
+          "bonusMinutes": 0,
+          "fga": 25,
+          "fta": 4,
+          "freeThrowsMade": 4,
+          "threeMade": 4,
+          "threeAttempted": 14,
+          "turnovers": 10,
+          "offensiveRebounds": 2
+        },
+        {
+          "espnId": "2244",
+          "points": 45,
+          "fouls": 5,
+          "bonusMinutes": 0,
+          "fga": 32,
+          "fta": 7,
+          "freeThrowsMade": 5,
+          "threeMade": 4,
+          "threeAttempted": 13,
+          "turnovers": 7,
+          "offensiveRebounds": 8
+        }
+      ]
+    },
+    {
+      "id": "401928799_7502539d32f7b7f7a0bd16c3306000efcf5dd48d77b7245633e6192449ee194f",
+      "gameId": "401928799",
+      "season": "2026-27",
+      "startsAt": "2026-12-27T20:30:00Z",
+      "observedAt": "2026-12-28T00:32:50.799967Z",
+      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401928799",
+      "sourceSha256": "ee5e202c12cd98937d5fe456a7a88af4c7c4106b2aca7b48200f186053bcbc02",
+      "bothD1": false,
+      "teams": [
+        {
+          "espnId": "2534",
+          "points": 51,
+          "fouls": 5,
+          "bonusMinutes": 6.85,
+          "fga": 36,
+          "fta": 17,
+          "freeThrowsMade": 11,
+          "threeMade": 2,
+          "threeAttempted": 8,
+          "turnovers": 6,
+          "offensiveRebounds": 10
+        },
+        {
+          "espnId": "3158",
+          "points": 37,
+          "fouls": 11,
+          "bonusMinutes": 0,
+          "fga": 31,
+          "fta": 8,
+          "freeThrowsMade": 6,
+          "threeMade": 7,
+          "threeAttempted": 16,
+          "turnovers": 10,
+          "offensiveRebounds": 5
         }
       ]
     }
