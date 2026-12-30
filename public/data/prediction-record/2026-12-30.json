@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-30T17:31:38.599Z",
+  "updatedAt": "2026-12-30T18:35:05.670Z",
   "entryPolicy": {
     "method": "last-pretip-v1",
     "startedAt": "2026-11-10T21:33:29.039Z",
@@ -7163,7 +7163,377 @@
           "name": "Youngstown State Penguins"
         }
       }
+    },
+    {
+      "id": "2026-27_401911067_v3",
+      "season": "2026-27",
+      "gameId": "401911067",
+      "gameDate": "2026-12-30",
+      "version": 3,
+      "recordedAt": "2026-12-30T18:35:05.670Z",
+      "signalCalculatedAt": "2026-12-30T18:35:05.670Z",
+      "origin": "batch_capture",
+      "evidence": null,
+      "inputSnapshots": {
+        "prior": "data/input-snapshots/5d7d1cdd590b01d65ca838308bd098bc8be58fdb5d96faf922f4c44677d6d7de.json",
+        "current": "data/input-snapshots/c9d78de55b2b84ac924bddcbcd418a88bd901f6f082661f36339d1c18f490b35.json",
+        "currentMatchesFrozenInputs": false
+      },
+      "modelVersion": "season-bridge-v1",
+      "source": {
+        "repository": "https://github.com/rickyhyppolite88-lang/1H-Model",
+        "projectionCode": "https://github.com/rickyhyppolite88-lang/1H-Model/blob/90f6de927bfa0ef9c7e7e5e17a48af75d6fa0344/src/model/predictor.ts",
+        "batchCode": "https://github.com/rickyhyppolite88-lang/1H-Model/blob/90f6de927bfa0ef9c7e7e5e17a48af75d6fa0344/src/model/predictions.ts",
+        "revision": "90f6de927bfa0ef9c7e7e5e17a48af75d6fa0344"
+      },
+      "state": "pregame",
+      "sportsbook": "draftkings",
+      "basis": "latest",
+      "comparison": {
+        "line": 71.5,
+        "signedEdge": -0.6012203780407361,
+        "lean": "UNDER"
+      },
+      "signal": {
+        "method": "model-signal-v1",
+        "score": 4,
+        "label": "Mixed",
+        "reason": "0.60-point gap; components do not both agree. Research score, not a hit percentage.",
+        "fill": "#f2f8ec"
+      },
+      "prediction": {
+        "gameId": "401911067",
+        "startsAt": "2026-12-30T23:00:00Z",
+        "awayTeam": "Akron Zips",
+        "homeTeam": "Massachusetts Minutemen",
+        "awayConference": "Mid-American",
+        "homeConference": "Mid-American",
+        "awayRank": null,
+        "homeRank": null,
+        "rankingsKnown": true,
+        "status": "Scheduled",
+        "projectedFirstHalfTotal": 70.89877962195926,
+        "actualFirstHalfTotal": null,
+        "simpleTotal": 69.89154520547945,
+        "paceAdjustedTotal": 72.40963124667898,
+        "featureKind": "captured_pregame",
+        "featureCapturedAt": "2026-12-30T10:00:52.953Z",
+        "unavailableReason": null,
+        "marketCoverage": {
+          "checkedAt": "2026-12-30T18:34:47.246374Z",
+          "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-30",
+          "status": "matched",
+          "books": [
+            {
+              "sportsbook": "bet365",
+              "status": "available"
+            },
+            {
+              "sportsbook": "bet_rivers_co",
+              "status": "available"
+            },
+            {
+              "sportsbook": "betmgm",
+              "status": "available"
+            },
+            {
+              "sportsbook": "caesars",
+              "status": "available"
+            },
+            {
+              "sportsbook": "draftkings",
+              "status": "available"
+            },
+            {
+              "sportsbook": "fanatics",
+              "status": "available"
+            },
+            {
+              "sportsbook": "hardrock",
+              "status": "available"
+            }
+          ]
+        },
+        "markets": [
+          {
+            "sportsbook": "bet365",
+            "openingLine": 71.5,
+            "latestLine": 71.5,
+            "capturedAt": "2026-12-30T18:34:47.246374Z",
+            "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-30",
+            "closingVerified": false
+          },
+          {
+            "sportsbook": "bet_rivers_co",
+            "openingLine": 71.5,
+            "latestLine": 72.5,
+            "capturedAt": "2026-12-30T18:34:47.246374Z",
+            "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-30",
+            "closingVerified": false
+          },
+          {
+            "sportsbook": "betmgm",
+            "openingLine": 72.5,
+            "latestLine": 71.5,
+            "capturedAt": "2026-12-30T18:34:47.246374Z",
+            "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-30",
+            "closingVerified": false
+          },
+          {
+            "sportsbook": "caesars",
+            "openingLine": 72.5,
+            "latestLine": 71.5,
+            "capturedAt": "2026-12-30T18:34:47.246374Z",
+            "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-30",
+            "closingVerified": false
+          },
+          {
+            "sportsbook": "draftkings",
+            "openingLine": 70.5,
+            "latestLine": 71.5,
+            "capturedAt": "2026-12-30T18:34:47.246374Z",
+            "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-30",
+            "closingVerified": false
+          },
+          {
+            "sportsbook": "fanatics",
+            "openingLine": 69.5,
+            "latestLine": 71.5,
+            "capturedAt": "2026-12-30T18:34:47.246374Z",
+            "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-30",
+            "closingVerified": false
+          },
+          {
+            "sportsbook": "hardrock",
+            "openingLine": 71.5,
+            "latestLine": 72.5,
+            "capturedAt": "2026-12-30T18:34:47.246374Z",
+            "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-30",
+            "closingVerified": false
+          }
+        ],
+        "signal": {
+          "method": "model-signal-v1",
+          "score": 4,
+          "label": "Mixed",
+          "reason": "0.60-point gap; components do not both agree. Research score, not a hit percentage.",
+          "fill": "#f2f8ec"
+        }
+      },
+      "features": {
+        "kind": "captured_pregame",
+        "capturedAt": "2026-12-30T10:00:52.953Z",
+        "priorAsOf": "2026-04-07",
+        "currentAsOf": "2026-12-30",
+        "modelVersion": "season-bridge-v1",
+        "statsRetrievedAt": "2026-12-30T10:00:27.915887Z",
+        "away": {
+          "id": "akron-zips",
+          "name": "Akron",
+          "firstHalfPoints": 37.01877260273972,
+          "pace": 69.81848219178082,
+          "offensiveEfficiency": 1.0932770410958903,
+          "defensiveEfficiency": 0.9877405479452053,
+          "currentWeight": 0.6,
+          "currentGames": 12,
+          "priorAvailable": true,
+          "strengthOfSchedule": -3.8,
+          "notes": [
+            "Roster continuity is not measured; league regression reduces reliance on last year's roster."
+          ]
+        },
+        "home": {
+          "id": "massachusetts-minutemen",
+          "name": "UMass",
+          "firstHalfPoints": 32.87277260273972,
+          "pace": 73.10648219178083,
+          "offensiveEfficiency": 0.9931770410958904,
+          "defensiveEfficiency": 0.9788205479452055,
+          "currentWeight": 0.6,
+          "currentGames": 12,
+          "priorAvailable": true,
+          "strengthOfSchedule": -2.9,
+          "notes": [
+            "Roster continuity is not measured; league regression reduces reliance on last year's roster."
+          ]
+        }
+      },
+      "quotes": [
+        {
+          "sportsbook": "bet365",
+          "opening": {
+            "total": 71.5,
+            "overPrice": -110,
+            "underPrice": -120
+          },
+          "latest": {
+            "total": 71.5,
+            "overPrice": -115,
+            "underPrice": -115
+          },
+          "openingCapturedAt": "2026-12-30T17:31:11.616298Z",
+          "latestCapturedAt": "2026-12-30T18:34:47.246374Z",
+          "closingVerified": false,
+          "quoteTimestamp": null,
+          "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-30"
+        },
+        {
+          "sportsbook": "bet_rivers_co",
+          "opening": {
+            "total": 71.5,
+            "overPrice": -112,
+            "underPrice": -125
+          },
+          "latest": {
+            "total": 72.5,
+            "overPrice": -114,
+            "underPrice": -121
+          },
+          "openingCapturedAt": "2026-12-30T17:31:11.616298Z",
+          "latestCapturedAt": "2026-12-30T18:34:47.246374Z",
+          "closingVerified": false,
+          "quoteTimestamp": null,
+          "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-30"
+        },
+        {
+          "sportsbook": "betmgm",
+          "opening": {
+            "total": 72.5,
+            "overPrice": -105,
+            "underPrice": -125
+          },
+          "latest": {
+            "total": 71.5,
+            "overPrice": -120,
+            "underPrice": -110
+          },
+          "openingCapturedAt": "2026-12-30T17:31:11.616298Z",
+          "latestCapturedAt": "2026-12-30T18:34:47.246374Z",
+          "closingVerified": false,
+          "quoteTimestamp": null,
+          "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-30"
+        },
+        {
+          "sportsbook": "caesars",
+          "opening": {
+            "total": 72.5,
+            "overPrice": -110,
+            "underPrice": -120
+          },
+          "latest": {
+            "total": 71.5,
+            "overPrice": -120,
+            "underPrice": -110
+          },
+          "openingCapturedAt": "2026-12-30T17:31:11.616298Z",
+          "latestCapturedAt": "2026-12-30T18:34:47.246374Z",
+          "closingVerified": false,
+          "quoteTimestamp": null,
+          "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-30"
+        },
+        {
+          "sportsbook": "draftkings",
+          "opening": {
+            "total": 70.5,
+            "overPrice": -125,
+            "underPrice": -105
+          },
+          "latest": {
+            "total": 71.5,
+            "overPrice": -115,
+            "underPrice": -115
+          },
+          "openingCapturedAt": "2026-12-30T17:31:11.616298Z",
+          "latestCapturedAt": "2026-12-30T18:34:47.246374Z",
+          "closingVerified": false,
+          "quoteTimestamp": null,
+          "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-30"
+        },
+        {
+          "sportsbook": "fanatics",
+          "opening": {
+            "total": 69.5,
+            "overPrice": -105,
+            "underPrice": -115
+          },
+          "latest": {
+            "total": 71.5,
+            "overPrice": -115,
+            "underPrice": -105
+          },
+          "openingCapturedAt": "2026-12-30T10:00:30.051785Z",
+          "latestCapturedAt": "2026-12-30T18:34:47.246374Z",
+          "closingVerified": false,
+          "quoteTimestamp": null,
+          "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-30"
+        },
+        {
+          "sportsbook": "hardrock",
+          "opening": {
+            "total": 71.5,
+            "overPrice": -110,
+            "underPrice": -125
+          },
+          "latest": {
+            "total": 72.5,
+            "overPrice": -115,
+            "underPrice": -120
+          },
+          "openingCapturedAt": "2026-12-30T17:31:11.616298Z",
+          "latestCapturedAt": "2026-12-30T18:34:47.246374Z",
+          "closingVerified": false,
+          "quoteTimestamp": null,
+          "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2026-12-30"
+        }
+      ],
+      "participants": {
+        "away": {
+          "espnId": "2006",
+          "modelId": "akron-zips",
+          "name": "Akron Zips"
+        },
+        "home": {
+          "espnId": "113",
+          "modelId": "massachusetts-minutemen",
+          "name": "Massachusetts Minutemen"
+        }
+      }
     }
   ],
-  "results": []
+  "results": [
+    {
+      "id": "2026-27:401925736_result1",
+      "season": "2026-27",
+      "gameId": "401925736",
+      "observedAt": "2026-12-30T18:35:05.670Z",
+      "sourceCapturedAt": "2026-12-30T18:34:45.172914Z",
+      "startsAt": "2026-12-30T17:00:00Z",
+      "awayPoints": 26,
+      "homePoints": 42,
+      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard?dates=20261230&groups=50&limit=1000",
+      "participants": {
+        "away": {
+          "espnId": "2649",
+          "modelId": "toledo-rockets",
+          "name": "Toledo Rockets"
+        },
+        "home": {
+          "espnId": "130",
+          "modelId": "michigan-wolverines",
+          "name": "Michigan Wolverines"
+        }
+      },
+      "context": {
+        "neutralSite": false,
+        "conferenceGame": false,
+        "matchupType": "nonconference_regular",
+        "eventLabel": null,
+        "venueId": "1986",
+        "venueKey": "id:1986",
+        "venueName": "Crisler Center",
+        "city": "Ann Arbor",
+        "state": "MI"
+      }
+    }
+  ]
 }
