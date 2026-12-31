@@ -531,7 +531,7 @@
     ]
   },
   "startedAt": "2026-11-05T16:08:14.757Z",
-  "updatedAt": "2026-12-31T03:12:34.283Z",
+  "updatedAt": "2026-12-31T10:47:43.054Z",
   "forecasts": [
     {
       "id": "2026-27_shooting-paper-v6_401925736_v1",
@@ -23968,6 +23968,74 @@
         "city": "Grand Forks",
         "state": "ND"
       }
+    },
+    {
+      "id": "2026-27:401927749_result1",
+      "season": "2026-27",
+      "gameId": "401927749",
+      "observedAt": "2026-12-31T10:47:32.890Z",
+      "sourceCapturedAt": "2026-12-31T10:47:01.816876Z",
+      "startsAt": "2026-12-31T02:30:00Z",
+      "awayPoints": 34,
+      "homePoints": 43,
+      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard?dates=20261230&groups=50&limit=1000",
+      "participants": {
+        "away": {
+          "espnId": "151",
+          "modelId": "east-carolina-pirates",
+          "name": "East Carolina Pirates"
+        },
+        "home": {
+          "espnId": "235",
+          "modelId": "memphis-tigers",
+          "name": "Memphis Tigers"
+        }
+      },
+      "context": {
+        "neutralSite": false,
+        "conferenceGame": true,
+        "matchupType": "conference_regular",
+        "eventLabel": null,
+        "venueId": "1392",
+        "venueKey": "id:1392",
+        "venueName": "FedExForum",
+        "city": "Memphis",
+        "state": "TN"
+      }
+    },
+    {
+      "id": "2026-27:401929195_result1",
+      "season": "2026-27",
+      "gameId": "401929195",
+      "observedAt": "2026-12-31T10:47:32.890Z",
+      "sourceCapturedAt": "2026-12-31T10:47:01.816876Z",
+      "startsAt": "2026-12-31T03:00:00Z",
+      "awayPoints": 26,
+      "homePoints": 62,
+      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard?dates=20261230&groups=50&limit=1000",
+      "participants": {
+        "away": {
+          "espnId": "2848",
+          "modelId": null,
+          "name": "Western Oregon Wolves"
+        },
+        "home": {
+          "espnId": "204",
+          "modelId": "oregon-st-beavers",
+          "name": "Oregon State Beavers"
+        }
+      },
+      "context": {
+        "neutralSite": false,
+        "conferenceGame": false,
+        "matchupType": "nonconference_regular",
+        "eventLabel": null,
+        "venueId": "506",
+        "venueKey": "id:506",
+        "venueName": "Gill Coliseum",
+        "city": "Corvallis",
+        "state": "OR"
+      }
     }
   ],
   "halves": [
@@ -25830,6 +25898,82 @@
           "threeAttempted": 15,
           "turnovers": 3,
           "offensiveRebounds": 6
+        }
+      ]
+    },
+    {
+      "id": "401927749_df083746ff6f43115963173922d96b09802c1a2869c4b324689372d6d8bb3103",
+      "gameId": "401927749",
+      "season": "2026-27",
+      "startsAt": "2026-12-31T02:30:00Z",
+      "observedAt": "2026-12-31T10:47:07.319822Z",
+      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401927749",
+      "sourceSha256": "75a9e23cbcaa85e94426961b8b7e897ed0124e15658dc51360f4a5a32feb8cd3",
+      "bothD1": true,
+      "teams": [
+        {
+          "espnId": "151",
+          "points": 34,
+          "fouls": 13,
+          "bonusMinutes": 4.816666666666666,
+          "fga": 24,
+          "fta": 17,
+          "freeThrowsMade": 10,
+          "threeMade": 4,
+          "threeAttempted": 12,
+          "turnovers": 12,
+          "offensiveRebounds": 4
+        },
+        {
+          "espnId": "235",
+          "points": 43,
+          "fouls": 11,
+          "bonusMinutes": 9.083333333333334,
+          "fga": 38,
+          "fta": 22,
+          "freeThrowsMade": 17,
+          "threeMade": 2,
+          "threeAttempted": 10,
+          "turnovers": 5,
+          "offensiveRebounds": 10
+        }
+      ]
+    },
+    {
+      "id": "401929195_e7c9e3088f616636df18164dc5cd5b42dc3d949278f9bd6a1240691f0b25ceb2",
+      "gameId": "401929195",
+      "season": "2026-27",
+      "startsAt": "2026-12-31T03:00:00Z",
+      "observedAt": "2026-12-31T10:47:07.319822Z",
+      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401929195",
+      "sourceSha256": "3df794b0d463e9f95036203aed33b5ac2f50021b2e49ea9b374212c3ce8ce4a2",
+      "bothD1": false,
+      "teams": [
+        {
+          "espnId": "204",
+          "points": 62,
+          "fouls": 6,
+          "bonusMinutes": 0,
+          "fga": 39,
+          "fta": 6,
+          "freeThrowsMade": 6,
+          "threeMade": 8,
+          "threeAttempted": 17,
+          "turnovers": 2,
+          "offensiveRebounds": 5
+        },
+        {
+          "espnId": "2848",
+          "points": 26,
+          "fouls": 6,
+          "bonusMinutes": 0,
+          "fga": 29,
+          "fta": 1,
+          "freeThrowsMade": 0,
+          "threeMade": 2,
+          "threeAttempted": 11,
+          "turnovers": 9,
+          "offensiveRebounds": 1
         }
       ]
     }
