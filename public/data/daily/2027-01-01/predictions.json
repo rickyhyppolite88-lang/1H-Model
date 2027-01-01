@@ -4,8 +4,8 @@
   "gameDate": "2027-01-01",
   "season": "2026-27",
   "through": "2027-01-01",
-  "generatedAt": "2027-01-01T18:57:11.319Z",
-  "marketCapturedAt": "2027-01-01T18:56:47.149479Z",
+  "generatedAt": "2027-01-01T20:12:31.288Z",
+  "marketCapturedAt": "2027-01-01T20:12:21.628642Z",
   "modelVersion": "season-bridge-v1",
   "mode": "regular_season_research",
   "defaultSportsbook": "draftkings",
@@ -542,9 +542,9 @@
   "defaultLineBasis": "latest",
   "source": {
     "repository": "https://github.com/rickyhyppolite88-lang/1H-Model",
-    "projectionCode": "https://github.com/rickyhyppolite88-lang/1H-Model/blob/5a83efc8876d22a9350ab3eb16d6575a1200de9d/src/model/predictor.ts",
-    "batchCode": "https://github.com/rickyhyppolite88-lang/1H-Model/blob/5a83efc8876d22a9350ab3eb16d6575a1200de9d/src/model/predictions.ts",
-    "revision": "5a83efc8876d22a9350ab3eb16d6575a1200de9d"
+    "projectionCode": "https://github.com/rickyhyppolite88-lang/1H-Model/blob/c45755d60d09d96f7a1b80ad354df8a2b7cf005d/src/model/predictor.ts",
+    "batchCode": "https://github.com/rickyhyppolite88-lang/1H-Model/blob/c45755d60d09d96f7a1b80ad354df8a2b7cf005d/src/model/predictions.ts",
+    "revision": "c45755d60d09d96f7a1b80ad354df8a2b7cf005d"
   },
   "counts": {
     "matchups": 13,
@@ -562,26 +562,112 @@
       "awayRank": null,
       "homeRank": null,
       "rankingsKnown": true,
-      "status": "Scheduled",
+      "status": "In Progress",
       "projectedFirstHalfTotal": 62.28345173588572,
-      "actualFirstHalfTotal": null,
+      "actualFirstHalfTotal": 61,
       "simpleTotal": 58.673299650121564,
       "paceAdjustedTotal": 67.69867986453195,
       "featureKind": "captured_pregame",
       "featureCapturedAt": "2027-01-01T12:25:34.608Z",
       "unavailableReason": null,
       "marketCoverage": {
-        "checkedAt": "2027-01-01T18:56:43.439539Z",
+        "checkedAt": "2027-01-01T20:12:18.157701Z",
         "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2027-01-01",
-        "status": "not_matched",
-        "books": []
+        "status": "matched",
+        "books": [
+          {
+            "sportsbook": "bet365",
+            "status": "available"
+          },
+          {
+            "sportsbook": "bet_rivers_co",
+            "status": "available"
+          },
+          {
+            "sportsbook": "betmgm",
+            "status": "available"
+          },
+          {
+            "sportsbook": "caesars",
+            "status": "available"
+          },
+          {
+            "sportsbook": "draftkings",
+            "status": "available"
+          },
+          {
+            "sportsbook": "fanatics",
+            "status": "available"
+          },
+          {
+            "sportsbook": "hardrock",
+            "status": "available"
+          }
+        ]
       },
-      "markets": [],
+      "markets": [
+        {
+          "sportsbook": "bet365",
+          "openingLine": 61.5,
+          "latestLine": 62.5,
+          "capturedAt": "2027-01-01T20:12:18.157701Z",
+          "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2027-01-01",
+          "closingVerified": false
+        },
+        {
+          "sportsbook": "bet_rivers_co",
+          "openingLine": 61.5,
+          "latestLine": 62.5,
+          "capturedAt": "2027-01-01T20:12:18.157701Z",
+          "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2027-01-01",
+          "closingVerified": false
+        },
+        {
+          "sportsbook": "betmgm",
+          "openingLine": 61.5,
+          "latestLine": 62.5,
+          "capturedAt": "2027-01-01T20:12:18.157701Z",
+          "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2027-01-01",
+          "closingVerified": false
+        },
+        {
+          "sportsbook": "caesars",
+          "openingLine": 61.5,
+          "latestLine": 62,
+          "capturedAt": "2027-01-01T20:12:18.157701Z",
+          "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2027-01-01",
+          "closingVerified": false
+        },
+        {
+          "sportsbook": "draftkings",
+          "openingLine": 61.5,
+          "latestLine": 62.5,
+          "capturedAt": "2027-01-01T20:12:18.157701Z",
+          "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2027-01-01",
+          "closingVerified": false
+        },
+        {
+          "sportsbook": "fanatics",
+          "openingLine": 63.5,
+          "latestLine": 62.5,
+          "capturedAt": "2027-01-01T20:12:18.157701Z",
+          "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2027-01-01",
+          "closingVerified": false
+        },
+        {
+          "sportsbook": "hardrock",
+          "openingLine": 61.5,
+          "latestLine": 62.5,
+          "capturedAt": "2027-01-01T20:12:18.157701Z",
+          "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2027-01-01",
+          "closingVerified": false
+        }
+      ],
       "signal": {
         "method": "model-signal-v1",
         "score": null,
-        "label": "Unavailable",
-        "reason": "A pregame projection, both components, and the selected line are required.",
+        "label": "Closed",
+        "reason": "Tipoff has passed; current games are not ranked as upcoming picks.",
         "fill": null
       }
     },
@@ -595,26 +681,124 @@
       "awayRank": null,
       "homeRank": null,
       "rankingsKnown": true,
-      "status": "Scheduled",
+      "status": "In Progress",
       "projectedFirstHalfTotal": 72.44541530294211,
-      "actualFirstHalfTotal": null,
+      "actualFirstHalfTotal": 86,
       "simpleTotal": 68.24979392495533,
       "paceAdjustedTotal": 78.7388473699223,
       "featureKind": "captured_pregame",
       "featureCapturedAt": "2027-01-01T12:25:34.608Z",
       "unavailableReason": null,
       "marketCoverage": {
-        "checkedAt": "2027-01-01T18:56:43.439539Z",
+        "checkedAt": "2027-01-01T20:12:18.157701Z",
         "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2027-01-01",
-        "status": "not_matched",
-        "books": []
+        "status": "matched",
+        "books": [
+          {
+            "sportsbook": "bet365",
+            "status": "available"
+          },
+          {
+            "sportsbook": "bet_rivers_co",
+            "status": "available"
+          },
+          {
+            "sportsbook": "betmgm",
+            "status": "available"
+          },
+          {
+            "sportsbook": "caesars",
+            "status": "available"
+          },
+          {
+            "sportsbook": "draftkings",
+            "status": "available"
+          },
+          {
+            "sportsbook": "fanatics",
+            "status": "available"
+          },
+          {
+            "sportsbook": "fanduel",
+            "status": "available"
+          },
+          {
+            "sportsbook": "hardrock",
+            "status": "available"
+          }
+        ]
       },
-      "markets": [],
+      "markets": [
+        {
+          "sportsbook": "bet365",
+          "openingLine": 74.5,
+          "latestLine": 73.5,
+          "capturedAt": "2027-01-01T20:12:18.157701Z",
+          "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2027-01-01",
+          "closingVerified": false
+        },
+        {
+          "sportsbook": "bet_rivers_co",
+          "openingLine": 74.5,
+          "latestLine": 74.5,
+          "capturedAt": "2027-01-01T20:12:18.157701Z",
+          "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2027-01-01",
+          "closingVerified": false
+        },
+        {
+          "sportsbook": "betmgm",
+          "openingLine": 74.5,
+          "latestLine": 73.5,
+          "capturedAt": "2027-01-01T20:12:18.157701Z",
+          "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2027-01-01",
+          "closingVerified": false
+        },
+        {
+          "sportsbook": "caesars",
+          "openingLine": 74.5,
+          "latestLine": 73.5,
+          "capturedAt": "2027-01-01T20:12:18.157701Z",
+          "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2027-01-01",
+          "closingVerified": false
+        },
+        {
+          "sportsbook": "draftkings",
+          "openingLine": 74.5,
+          "latestLine": 73.5,
+          "capturedAt": "2027-01-01T20:12:18.157701Z",
+          "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2027-01-01",
+          "closingVerified": false
+        },
+        {
+          "sportsbook": "fanatics",
+          "openingLine": 75.5,
+          "latestLine": 73.5,
+          "capturedAt": "2027-01-01T20:12:18.157701Z",
+          "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2027-01-01",
+          "closingVerified": false
+        },
+        {
+          "sportsbook": "fanduel",
+          "openingLine": 73.5,
+          "latestLine": 73.5,
+          "capturedAt": "2027-01-01T20:12:18.157701Z",
+          "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2027-01-01",
+          "closingVerified": false
+        },
+        {
+          "sportsbook": "hardrock",
+          "openingLine": 74.5,
+          "latestLine": 74.5,
+          "capturedAt": "2027-01-01T20:12:18.157701Z",
+          "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2027-01-01",
+          "closingVerified": false
+        }
+      ],
       "signal": {
         "method": "model-signal-v1",
         "score": null,
-        "label": "Unavailable",
-        "reason": "A pregame projection, both components, and the selected line are required.",
+        "label": "Closed",
+        "reason": "Tipoff has passed; current games are not ranked as upcoming picks.",
         "fill": null
       }
     },
@@ -628,26 +812,124 @@
       "awayRank": null,
       "homeRank": null,
       "rankingsKnown": true,
-      "status": "Scheduled",
+      "status": "In Progress",
       "projectedFirstHalfTotal": 68.37130033260627,
-      "actualFirstHalfTotal": null,
+      "actualFirstHalfTotal": 70,
       "simpleTotal": 64.5182721858249,
       "paceAdjustedTotal": 74.15084255277834,
       "featureKind": "captured_pregame",
       "featureCapturedAt": "2027-01-01T12:25:34.608Z",
       "unavailableReason": null,
       "marketCoverage": {
-        "checkedAt": "2027-01-01T18:56:43.439539Z",
+        "checkedAt": "2027-01-01T20:12:18.157701Z",
         "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2027-01-01",
-        "status": "not_matched",
-        "books": []
+        "status": "matched",
+        "books": [
+          {
+            "sportsbook": "bet365",
+            "status": "available"
+          },
+          {
+            "sportsbook": "bet_rivers_co",
+            "status": "available"
+          },
+          {
+            "sportsbook": "betmgm",
+            "status": "available"
+          },
+          {
+            "sportsbook": "caesars",
+            "status": "available"
+          },
+          {
+            "sportsbook": "draftkings",
+            "status": "available"
+          },
+          {
+            "sportsbook": "fanatics",
+            "status": "available"
+          },
+          {
+            "sportsbook": "fanduel",
+            "status": "available"
+          },
+          {
+            "sportsbook": "hardrock",
+            "status": "available"
+          }
+        ]
       },
-      "markets": [],
+      "markets": [
+        {
+          "sportsbook": "bet365",
+          "openingLine": 68.5,
+          "latestLine": 66.5,
+          "capturedAt": "2027-01-01T20:12:18.157701Z",
+          "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2027-01-01",
+          "closingVerified": false
+        },
+        {
+          "sportsbook": "bet_rivers_co",
+          "openingLine": 68.5,
+          "latestLine": 67.5,
+          "capturedAt": "2027-01-01T20:12:18.157701Z",
+          "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2027-01-01",
+          "closingVerified": false
+        },
+        {
+          "sportsbook": "betmgm",
+          "openingLine": 67.5,
+          "latestLine": 67.5,
+          "capturedAt": "2027-01-01T20:12:18.157701Z",
+          "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2027-01-01",
+          "closingVerified": false
+        },
+        {
+          "sportsbook": "caesars",
+          "openingLine": 67.5,
+          "latestLine": 67.5,
+          "capturedAt": "2027-01-01T20:12:18.157701Z",
+          "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2027-01-01",
+          "closingVerified": false
+        },
+        {
+          "sportsbook": "draftkings",
+          "openingLine": 67.5,
+          "latestLine": 67.5,
+          "capturedAt": "2027-01-01T20:12:18.157701Z",
+          "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2027-01-01",
+          "closingVerified": false
+        },
+        {
+          "sportsbook": "fanatics",
+          "openingLine": 69.5,
+          "latestLine": 67.5,
+          "capturedAt": "2027-01-01T20:12:18.157701Z",
+          "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2027-01-01",
+          "closingVerified": false
+        },
+        {
+          "sportsbook": "fanduel",
+          "openingLine": 66.5,
+          "latestLine": 66.5,
+          "capturedAt": "2027-01-01T20:12:18.157701Z",
+          "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2027-01-01",
+          "closingVerified": false
+        },
+        {
+          "sportsbook": "hardrock",
+          "openingLine": 68.5,
+          "latestLine": 67.5,
+          "capturedAt": "2027-01-01T20:12:18.157701Z",
+          "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2027-01-01",
+          "closingVerified": false
+        }
+      ],
       "signal": {
         "method": "model-signal-v1",
         "score": null,
-        "label": "Unavailable",
-        "reason": "A pregame projection, both components, and the selected line are required.",
+        "label": "Closed",
+        "reason": "Tipoff has passed; current games are not ranked as upcoming picks.",
         "fill": null
       }
     },
@@ -661,26 +943,124 @@
       "awayRank": null,
       "homeRank": null,
       "rankingsKnown": true,
-      "status": "Scheduled",
+      "status": "In Progress",
       "projectedFirstHalfTotal": 65.948573791883,
-      "actualFirstHalfTotal": null,
+      "actualFirstHalfTotal": 65,
       "simpleTotal": 63.21231382316313,
       "paceAdjustedTotal": 70.05296374496282,
       "featureKind": "captured_pregame",
       "featureCapturedAt": "2027-01-01T12:25:34.608Z",
       "unavailableReason": null,
       "marketCoverage": {
-        "checkedAt": "2027-01-01T18:56:43.439539Z",
+        "checkedAt": "2027-01-01T20:12:18.157701Z",
         "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2027-01-01",
-        "status": "not_matched",
-        "books": []
+        "status": "matched",
+        "books": [
+          {
+            "sportsbook": "bet365",
+            "status": "available"
+          },
+          {
+            "sportsbook": "bet_rivers_co",
+            "status": "available"
+          },
+          {
+            "sportsbook": "betmgm",
+            "status": "available"
+          },
+          {
+            "sportsbook": "caesars",
+            "status": "available"
+          },
+          {
+            "sportsbook": "draftkings",
+            "status": "available"
+          },
+          {
+            "sportsbook": "fanatics",
+            "status": "available"
+          },
+          {
+            "sportsbook": "fanduel",
+            "status": "available"
+          },
+          {
+            "sportsbook": "hardrock",
+            "status": "available"
+          }
+        ]
       },
-      "markets": [],
+      "markets": [
+        {
+          "sportsbook": "bet365",
+          "openingLine": 62.5,
+          "latestLine": 62.5,
+          "capturedAt": "2027-01-01T20:12:18.157701Z",
+          "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2027-01-01",
+          "closingVerified": false
+        },
+        {
+          "sportsbook": "bet_rivers_co",
+          "openingLine": 62.5,
+          "latestLine": 62.5,
+          "capturedAt": "2027-01-01T20:12:18.157701Z",
+          "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2027-01-01",
+          "closingVerified": false
+        },
+        {
+          "sportsbook": "betmgm",
+          "openingLine": 62.5,
+          "latestLine": 61.5,
+          "capturedAt": "2027-01-01T20:12:18.157701Z",
+          "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2027-01-01",
+          "closingVerified": false
+        },
+        {
+          "sportsbook": "caesars",
+          "openingLine": 62.5,
+          "latestLine": 62,
+          "capturedAt": "2027-01-01T20:12:18.157701Z",
+          "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2027-01-01",
+          "closingVerified": false
+        },
+        {
+          "sportsbook": "draftkings",
+          "openingLine": 62.5,
+          "latestLine": 61.5,
+          "capturedAt": "2027-01-01T20:12:18.157701Z",
+          "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2027-01-01",
+          "closingVerified": false
+        },
+        {
+          "sportsbook": "fanatics",
+          "openingLine": 63.5,
+          "latestLine": 62.5,
+          "capturedAt": "2027-01-01T20:12:18.157701Z",
+          "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2027-01-01",
+          "closingVerified": false
+        },
+        {
+          "sportsbook": "fanduel",
+          "openingLine": 65.5,
+          "latestLine": 61.5,
+          "capturedAt": "2027-01-01T20:12:18.157701Z",
+          "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2027-01-01",
+          "closingVerified": false
+        },
+        {
+          "sportsbook": "hardrock",
+          "openingLine": 62.5,
+          "latestLine": 62.5,
+          "capturedAt": "2027-01-01T20:12:18.157701Z",
+          "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2027-01-01",
+          "closingVerified": false
+        }
+      ],
       "signal": {
         "method": "model-signal-v1",
         "score": null,
-        "label": "Unavailable",
-        "reason": "A pregame projection, both components, and the selected line are required.",
+        "label": "Closed",
+        "reason": "Tipoff has passed; current games are not ranked as upcoming picks.",
         "fill": null
       }
     },
@@ -694,26 +1074,124 @@
       "awayRank": null,
       "homeRank": null,
       "rankingsKnown": true,
-      "status": "Scheduled",
+      "status": "In Progress",
       "projectedFirstHalfTotal": 71.5150681082025,
-      "actualFirstHalfTotal": null,
+      "actualFirstHalfTotal": 69,
       "simpleTotal": 68.70239055921246,
       "paceAdjustedTotal": 75.73408443168755,
       "featureKind": "captured_pregame",
       "featureCapturedAt": "2027-01-01T12:25:34.608Z",
       "unavailableReason": null,
       "marketCoverage": {
-        "checkedAt": "2027-01-01T18:56:43.439539Z",
+        "checkedAt": "2027-01-01T20:12:18.157701Z",
         "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2027-01-01",
-        "status": "not_matched",
-        "books": []
+        "status": "matched",
+        "books": [
+          {
+            "sportsbook": "bet365",
+            "status": "available"
+          },
+          {
+            "sportsbook": "bet_rivers_co",
+            "status": "available"
+          },
+          {
+            "sportsbook": "betmgm",
+            "status": "available"
+          },
+          {
+            "sportsbook": "caesars",
+            "status": "available"
+          },
+          {
+            "sportsbook": "draftkings",
+            "status": "available"
+          },
+          {
+            "sportsbook": "fanatics",
+            "status": "available"
+          },
+          {
+            "sportsbook": "fanduel",
+            "status": "available"
+          },
+          {
+            "sportsbook": "hardrock",
+            "status": "available"
+          }
+        ]
       },
-      "markets": [],
+      "markets": [
+        {
+          "sportsbook": "bet365",
+          "openingLine": 71.5,
+          "latestLine": 73.5,
+          "capturedAt": "2027-01-01T20:12:18.157701Z",
+          "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2027-01-01",
+          "closingVerified": false
+        },
+        {
+          "sportsbook": "bet_rivers_co",
+          "openingLine": 72.5,
+          "latestLine": 71.5,
+          "capturedAt": "2027-01-01T20:12:18.157701Z",
+          "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2027-01-01",
+          "closingVerified": false
+        },
+        {
+          "sportsbook": "betmgm",
+          "openingLine": 71.5,
+          "latestLine": 73.5,
+          "capturedAt": "2027-01-01T20:12:18.157701Z",
+          "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2027-01-01",
+          "closingVerified": false
+        },
+        {
+          "sportsbook": "caesars",
+          "openingLine": 71.5,
+          "latestLine": 73,
+          "capturedAt": "2027-01-01T20:12:18.157701Z",
+          "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2027-01-01",
+          "closingVerified": false
+        },
+        {
+          "sportsbook": "draftkings",
+          "openingLine": 71.5,
+          "latestLine": 73.5,
+          "capturedAt": "2027-01-01T20:12:18.157701Z",
+          "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2027-01-01",
+          "closingVerified": false
+        },
+        {
+          "sportsbook": "fanatics",
+          "openingLine": 72.5,
+          "latestLine": 72.5,
+          "capturedAt": "2027-01-01T20:12:18.157701Z",
+          "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2027-01-01",
+          "closingVerified": false
+        },
+        {
+          "sportsbook": "fanduel",
+          "openingLine": 72.5,
+          "latestLine": 71.5,
+          "capturedAt": "2027-01-01T20:12:18.157701Z",
+          "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2027-01-01",
+          "closingVerified": false
+        },
+        {
+          "sportsbook": "hardrock",
+          "openingLine": 71.5,
+          "latestLine": 71.5,
+          "capturedAt": "2027-01-01T20:12:18.157701Z",
+          "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2027-01-01",
+          "closingVerified": false
+        }
+      ],
       "signal": {
         "method": "model-signal-v1",
         "score": null,
-        "label": "Unavailable",
-        "reason": "A pregame projection, both components, and the selected line are required.",
+        "label": "Closed",
+        "reason": "Tipoff has passed; current games are not ranked as upcoming picks.",
         "fill": null
       }
     },
@@ -727,26 +1205,112 @@
       "awayRank": null,
       "homeRank": null,
       "rankingsKnown": true,
-      "status": "Scheduled",
+      "status": "In Progress",
       "projectedFirstHalfTotal": 63.557102446045675,
-      "actualFirstHalfTotal": null,
+      "actualFirstHalfTotal": 62,
       "simpleTotal": 59.6160204234122,
       "paceAdjustedTotal": 69.46872547999588,
       "featureKind": "captured_pregame",
       "featureCapturedAt": "2027-01-01T12:25:34.608Z",
       "unavailableReason": null,
       "marketCoverage": {
-        "checkedAt": "2027-01-01T18:56:43.439539Z",
+        "checkedAt": "2027-01-01T20:12:18.157701Z",
         "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2027-01-01",
-        "status": "not_matched",
-        "books": []
+        "status": "matched",
+        "books": [
+          {
+            "sportsbook": "bet_rivers_co",
+            "status": "available"
+          },
+          {
+            "sportsbook": "betmgm",
+            "status": "available"
+          },
+          {
+            "sportsbook": "caesars",
+            "status": "available"
+          },
+          {
+            "sportsbook": "draftkings",
+            "status": "available"
+          },
+          {
+            "sportsbook": "fanatics",
+            "status": "available"
+          },
+          {
+            "sportsbook": "fanduel",
+            "status": "available"
+          },
+          {
+            "sportsbook": "hardrock",
+            "status": "available"
+          }
+        ]
       },
-      "markets": [],
+      "markets": [
+        {
+          "sportsbook": "bet_rivers_co",
+          "openingLine": 61.5,
+          "latestLine": 61.5,
+          "capturedAt": "2027-01-01T20:12:18.157701Z",
+          "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2027-01-01",
+          "closingVerified": false
+        },
+        {
+          "sportsbook": "betmgm",
+          "openingLine": 61.5,
+          "latestLine": 61.5,
+          "capturedAt": "2027-01-01T20:12:18.157701Z",
+          "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2027-01-01",
+          "closingVerified": false
+        },
+        {
+          "sportsbook": "caesars",
+          "openingLine": 61.5,
+          "latestLine": 62,
+          "capturedAt": "2027-01-01T20:12:18.157701Z",
+          "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2027-01-01",
+          "closingVerified": false
+        },
+        {
+          "sportsbook": "draftkings",
+          "openingLine": 61.5,
+          "latestLine": 62.5,
+          "capturedAt": "2027-01-01T20:12:18.157701Z",
+          "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2027-01-01",
+          "closingVerified": false
+        },
+        {
+          "sportsbook": "fanatics",
+          "openingLine": 62.5,
+          "latestLine": 61.5,
+          "capturedAt": "2027-01-01T20:12:18.157701Z",
+          "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2027-01-01",
+          "closingVerified": false
+        },
+        {
+          "sportsbook": "fanduel",
+          "openingLine": 60.5,
+          "latestLine": 60.5,
+          "capturedAt": "2027-01-01T20:12:18.157701Z",
+          "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2027-01-01",
+          "closingVerified": false
+        },
+        {
+          "sportsbook": "hardrock",
+          "openingLine": 61.5,
+          "latestLine": 61.5,
+          "capturedAt": "2027-01-01T20:12:18.157701Z",
+          "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2027-01-01",
+          "closingVerified": false
+        }
+      ],
       "signal": {
         "method": "model-signal-v1",
         "score": null,
-        "label": "Unavailable",
-        "reason": "A pregame projection, both components, and the selected line are required.",
+        "label": "Closed",
+        "reason": "Tipoff has passed; current games are not ranked as upcoming picks.",
         "fill": null
       }
     },
@@ -760,7 +1324,7 @@
       "awayRank": null,
       "homeRank": null,
       "rankingsKnown": true,
-      "status": "Scheduled",
+      "status": "In Progress",
       "projectedFirstHalfTotal": 72.98270770645598,
       "actualFirstHalfTotal": null,
       "simpleTotal": 71.79438713519951,
@@ -769,7 +1333,7 @@
       "featureCapturedAt": "2027-01-01T12:25:34.608Z",
       "unavailableReason": null,
       "marketCoverage": {
-        "checkedAt": "2027-01-01T18:56:43.439539Z",
+        "checkedAt": "2027-01-01T20:12:18.157701Z",
         "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2027-01-01",
         "status": "not_matched",
         "books": []
@@ -778,8 +1342,8 @@
       "signal": {
         "method": "model-signal-v1",
         "score": null,
-        "label": "Unavailable",
-        "reason": "A pregame projection, both components, and the selected line are required.",
+        "label": "Closed",
+        "reason": "Tipoff has passed; current games are not ranked as upcoming picks.",
         "fill": null
       }
     },
@@ -802,7 +1366,7 @@
       "featureCapturedAt": "2027-01-01T12:25:34.608Z",
       "unavailableReason": null,
       "marketCoverage": {
-        "checkedAt": "2027-01-01T18:56:43.439539Z",
+        "checkedAt": "2027-01-01T20:12:18.157701Z",
         "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2027-01-01",
         "status": "matched",
         "books": [
@@ -845,7 +1409,7 @@
           "sportsbook": "bet365",
           "openingLine": 73.5,
           "latestLine": 73.5,
-          "capturedAt": "2027-01-01T18:56:43.439539Z",
+          "capturedAt": "2027-01-01T20:12:18.157701Z",
           "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2027-01-01",
           "closingVerified": false
         },
@@ -853,7 +1417,7 @@
           "sportsbook": "bet_rivers_co",
           "openingLine": 73.5,
           "latestLine": 73.5,
-          "capturedAt": "2027-01-01T18:56:43.439539Z",
+          "capturedAt": "2027-01-01T20:12:18.157701Z",
           "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2027-01-01",
           "closingVerified": false
         },
@@ -861,15 +1425,15 @@
           "sportsbook": "betmgm",
           "openingLine": 73.5,
           "latestLine": 73.5,
-          "capturedAt": "2027-01-01T18:56:43.439539Z",
+          "capturedAt": "2027-01-01T20:12:18.157701Z",
           "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2027-01-01",
           "closingVerified": false
         },
         {
           "sportsbook": "caesars",
           "openingLine": 73.5,
-          "latestLine": 73.5,
-          "capturedAt": "2027-01-01T18:56:43.439539Z",
+          "latestLine": 74,
+          "capturedAt": "2027-01-01T20:12:18.157701Z",
           "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2027-01-01",
           "closingVerified": false
         },
@@ -877,7 +1441,7 @@
           "sportsbook": "draftkings",
           "openingLine": 73.5,
           "latestLine": 73.5,
-          "capturedAt": "2027-01-01T18:56:43.439539Z",
+          "capturedAt": "2027-01-01T20:12:18.157701Z",
           "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2027-01-01",
           "closingVerified": false
         },
@@ -885,7 +1449,7 @@
           "sportsbook": "fanatics",
           "openingLine": 73.5,
           "latestLine": 73.5,
-          "capturedAt": "2027-01-01T18:56:43.439539Z",
+          "capturedAt": "2027-01-01T20:12:18.157701Z",
           "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2027-01-01",
           "closingVerified": false
         },
@@ -893,7 +1457,7 @@
           "sportsbook": "fanduel",
           "openingLine": 73.5,
           "latestLine": 73.5,
-          "capturedAt": "2027-01-01T18:56:43.439539Z",
+          "capturedAt": "2027-01-01T20:12:18.157701Z",
           "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2027-01-01",
           "closingVerified": false
         },
@@ -901,7 +1465,7 @@
           "sportsbook": "hardrock",
           "openingLine": 73.5,
           "latestLine": 73.5,
-          "capturedAt": "2027-01-01T18:56:43.439539Z",
+          "capturedAt": "2027-01-01T20:12:18.157701Z",
           "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2027-01-01",
           "closingVerified": false
         }
@@ -933,7 +1497,7 @@
       "featureCapturedAt": "2027-01-01T12:25:34.608Z",
       "unavailableReason": null,
       "marketCoverage": {
-        "checkedAt": "2027-01-01T18:56:43.439539Z",
+        "checkedAt": "2027-01-01T20:12:18.157701Z",
         "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2027-01-01",
         "status": "not_matched",
         "books": []
@@ -966,7 +1530,7 @@
       "featureCapturedAt": null,
       "unavailableReason": "One or both teams are outside the model's team-stat coverage.",
       "marketCoverage": {
-        "checkedAt": "2027-01-01T18:56:43.439539Z",
+        "checkedAt": "2027-01-01T20:12:18.157701Z",
         "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2027-01-01",
         "status": "not_matched",
         "books": []
@@ -999,7 +1563,7 @@
       "featureCapturedAt": "2027-01-01T12:25:34.608Z",
       "unavailableReason": null,
       "marketCoverage": {
-        "checkedAt": "2027-01-01T18:56:43.439539Z",
+        "checkedAt": "2027-01-01T20:12:18.157701Z",
         "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2027-01-01",
         "status": "not_matched",
         "books": []
@@ -1032,7 +1596,7 @@
       "featureCapturedAt": "2027-01-01T12:25:34.608Z",
       "unavailableReason": null,
       "marketCoverage": {
-        "checkedAt": "2027-01-01T18:56:43.439539Z",
+        "checkedAt": "2027-01-01T20:12:18.157701Z",
         "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2027-01-01",
         "status": "not_matched",
         "books": []
@@ -1065,7 +1629,7 @@
       "featureCapturedAt": "2027-01-01T12:25:34.608Z",
       "unavailableReason": null,
       "marketCoverage": {
-        "checkedAt": "2027-01-01T18:56:43.439539Z",
+        "checkedAt": "2027-01-01T20:12:18.157701Z",
         "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2027-01-01",
         "status": "not_matched",
         "books": []
@@ -4129,58 +4693,58 @@
     },
     {
       "date": "2027-01-01",
-      "checkedAt": "2027-01-01T18:56:43.439539Z",
+      "checkedAt": "2027-01-01T20:12:18.157701Z",
       "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2027-01-01",
-      "boardGames": 1,
-      "matchedGames": 1,
+      "boardGames": 7,
+      "matchedGames": 7,
       "unmatchedGames": 0,
       "books": [
         {
           "sportsbook": "bet365",
-          "sourceLines": 1,
-          "importedLines": 1,
+          "sourceLines": 6,
+          "importedLines": 6,
           "unmatchedLines": 0
         },
         {
           "sportsbook": "bet_rivers_co",
-          "sourceLines": 1,
-          "importedLines": 1,
+          "sourceLines": 7,
+          "importedLines": 7,
           "unmatchedLines": 0
         },
         {
           "sportsbook": "betmgm",
-          "sourceLines": 1,
-          "importedLines": 1,
+          "sourceLines": 7,
+          "importedLines": 7,
           "unmatchedLines": 0
         },
         {
           "sportsbook": "caesars",
-          "sourceLines": 1,
-          "importedLines": 1,
+          "sourceLines": 7,
+          "importedLines": 7,
           "unmatchedLines": 0
         },
         {
           "sportsbook": "draftkings",
-          "sourceLines": 1,
-          "importedLines": 1,
+          "sourceLines": 7,
+          "importedLines": 7,
           "unmatchedLines": 0
         },
         {
           "sportsbook": "fanatics",
-          "sourceLines": 1,
-          "importedLines": 1,
+          "sourceLines": 7,
+          "importedLines": 7,
           "unmatchedLines": 0
         },
         {
           "sportsbook": "fanduel",
-          "sourceLines": 1,
-          "importedLines": 1,
+          "sourceLines": 6,
+          "importedLines": 6,
           "unmatchedLines": 0
         },
         {
           "sportsbook": "hardrock",
-          "sourceLines": 1,
-          "importedLines": 1,
+          "sourceLines": 7,
+          "importedLines": 7,
           "unmatchedLines": 0
         }
       ]

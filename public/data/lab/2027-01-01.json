@@ -531,7 +531,7 @@
     ]
   },
   "startedAt": "2026-11-05T16:08:14.757Z",
-  "updatedAt": "2027-01-01T18:57:24.651Z",
+  "updatedAt": "2027-01-01T20:12:44.763Z",
   "forecasts": [
     {
       "id": "2026-27_shooting-paper-v6_401920284_v1",
@@ -4380,8 +4380,1031 @@
           "name": "Rider Broncs"
         }
       }
+    },
+    {
+      "id": "2026-27_shooting-paper-v6_401922526_v3",
+      "season": "2026-27",
+      "methodId": "shooting-paper-v6",
+      "gameId": "401922526",
+      "gameDate": "2027-01-01",
+      "startsAt": "2027-01-01T21:00:00Z",
+      "recordedAt": "2027-01-01T20:12:44.763Z",
+      "version": 3,
+      "revision": "c45755d60d09d96f7a1b80ad354df8a2b7cf005d",
+      "awayTeam": "Drake Bulldogs",
+      "homeTeam": "Murray State Racers",
+      "sportsbook": "draftkings",
+      "line": 73.5,
+      "overPrice": -120,
+      "underPrice": -110,
+      "total": 74.94327907675871,
+      "baselineTotal": 75.01126428555534,
+      "simpleTotal": 74.2732523669153,
+      "paceTotal": 75.94831914152384,
+      "side": "OVER",
+      "signalStrength": 18,
+      "status": "paper_test",
+      "reason": "Isolated component test: 1u paper on the latest usable pre-tip forecast. Saved confidence is a model score, not a win probability. No numerical weights are promoted to Actual.",
+      "bonusMinutes": null,
+      "bonusBaselineMinutes": null,
+      "inputs": {
+        "modelPolicy": "isolated-half-features-v1",
+        "selectionPolicy": "component-paper-v1",
+        "modelPath": "data/lab-feature-models/f3639b6c10d5ecdc3a341f747faadd6590aa7269cd27c61704a6cd0330ecc3ba.json",
+        "baselineFeatureCapturedAt": "2027-01-01T12:25:34.608Z",
+        "statsRetrievedAt": "2027-01-01T12:25:07.830162Z",
+        "entryQuoteCapturedAt": "2027-01-01T20:12:18.157701Z",
+        "quoteCapturedAt": "2027-01-01T20:12:18.157701Z",
+        "marketCheckedAt": "2027-01-01T20:12:18.157701Z",
+        "sourceBoard": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2027-01-01",
+        "historyAsOf": "2027-01-01T12:25:49.854Z",
+        "opponentPriorHalves": 4,
+        "shootingPriorAttempts": 50,
+        "scoringWeight": 0.6,
+        "pointCap": 3,
+        "interpretation": "Regress observed three-point conversion toward the earlier league rate while retaining attempt volume; pace/efficiency branch unchanged."
+      },
+      "feature": {
+        "policy": "isolated-half-features-v1",
+        "selectionPolicy": "component-paper-v1",
+        "modelPath": "data/lab-feature-models/f3639b6c10d5ecdc3a341f747faadd6590aa7269cd27c61704a6cd0330ecc3ba.json",
+        "fittedAt": "2027-01-01T12:25:49.854Z",
+        "trainingGames": 2328,
+        "expectedPossessions": 35.95412269207861,
+        "unboundedAdjustment": -0.06798520879662358,
+        "adjustment": -0.06798520879662358,
+        "paperUnits": 1,
+        "away": {
+          "espnId": "2181",
+          "games": 14,
+          "currentWeight": 0.6521739130434783,
+          "deltaRate": -0.0005229218098263867,
+          "weightedPoints": -0.0073569893121632765
+        },
+        "home": {
+          "espnId": "93",
+          "games": 15,
+          "currentWeight": 0.6521739130434783,
+          "deltaRate": -0.004309346787679792,
+          "weightedPoints": -0.0606282194844603
+        }
+      },
+      "participants": {
+        "away": {
+          "espnId": "2181",
+          "modelId": "drake-bulldogs",
+          "name": "Drake Bulldogs"
+        },
+        "home": {
+          "espnId": "93",
+          "modelId": "murray-st-racers",
+          "name": "Murray State Racers"
+        }
+      }
+    },
+    {
+      "id": "2026-27_market-paper-v3_401922526_v3",
+      "season": "2026-27",
+      "methodId": "market-paper-v3",
+      "gameId": "401922526",
+      "gameDate": "2027-01-01",
+      "startsAt": "2027-01-01T21:00:00Z",
+      "recordedAt": "2027-01-01T20:12:44.763Z",
+      "version": 3,
+      "revision": "c45755d60d09d96f7a1b80ad354df8a2b7cf005d",
+      "awayTeam": "Drake Bulldogs",
+      "homeTeam": "Murray State Racers",
+      "sportsbook": "draftkings",
+      "line": 73.5,
+      "overPrice": -120,
+      "underPrice": -110,
+      "total": 75.01126428555534,
+      "baselineTotal": 75.01126428555534,
+      "simpleTotal": 74.38656104824301,
+      "paceTotal": 75.94831914152384,
+      "side": "OVER",
+      "signalStrength": 51.2,
+      "status": "paper_test",
+      "reason": "1u paper trial on every usable pregame forecast; latest usable pre-tip snapshot counts once. No estimated-return or final-15-minute selection gate. Research only, not a qualified bet.",
+      "bonusMinutes": null,
+      "bonusBaselineMinutes": null,
+      "inputs": {
+        "quoteCapturedAt": "2027-01-01T20:12:18.157701Z",
+        "entryQuoteCapturedAt": "2027-01-01T20:12:18.157701Z",
+        "modelPolicy": "market-offset-ridge20-v1",
+        "paperPolicy": "lab-flat-paper-v1",
+        "sourceBoard": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2027-01-01",
+        "minimumExpectedReturn": null,
+        "selectionPolicy": "all-usable-paper-v1",
+        "refereeAttribution": "Crew and games-worked associations; individual caller unavailable."
+      },
+      "research": {
+        "selectionPolicy": "all-usable-paper-v1",
+        "modelPath": "data/lab-research-models/f099ab7030456e1dd01f44b736e2144b8876819f1218d7407d96509ba1b71e32.json",
+        "fittedAt": "2027-01-01T12:25:49.854Z",
+        "trainingGames": 1427,
+        "probability": 0.5117089887392594,
+        "marketProbability": 0.5101214574898786,
+        "expectedReturn": -0.06186685397802438,
+        "paperUnits": 1,
+        "crewAssignmentId": null,
+        "crewObservedAt": null,
+        "crew": [],
+        "refereePointsEquivalent": null,
+        "refereeBaselineProbability": 0.5117089887392594
+      },
+      "participants": {
+        "away": {
+          "espnId": "2181",
+          "modelId": "drake-bulldogs",
+          "name": "Drake Bulldogs"
+        },
+        "home": {
+          "espnId": "93",
+          "modelId": "murray-st-racers",
+          "name": "Murray State Racers"
+        }
+      }
+    },
+    {
+      "id": "2026-27_referee-paper-v4_401922526_v3",
+      "season": "2026-27",
+      "methodId": "referee-paper-v4",
+      "gameId": "401922526",
+      "gameDate": "2027-01-01",
+      "startsAt": "2027-01-01T21:00:00Z",
+      "recordedAt": "2027-01-01T20:12:44.763Z",
+      "version": 3,
+      "revision": "c45755d60d09d96f7a1b80ad354df8a2b7cf005d",
+      "awayTeam": "Drake Bulldogs",
+      "homeTeam": "Murray State Racers",
+      "sportsbook": "draftkings",
+      "line": 73.5,
+      "overPrice": -120,
+      "underPrice": -110,
+      "total": 75.01126428555534,
+      "baselineTotal": 75.01126428555534,
+      "simpleTotal": 74.38656104824301,
+      "paceTotal": 75.94831914152384,
+      "side": "OVER",
+      "signalStrength": null,
+      "status": "data_gap",
+      "reason": "The referee crew has not been verified before tipoff in the latest successful source check.",
+      "bonusMinutes": null,
+      "bonusBaselineMinutes": null,
+      "inputs": {
+        "quoteCapturedAt": "2027-01-01T20:12:18.157701Z",
+        "entryQuoteCapturedAt": "2027-01-01T20:12:18.157701Z",
+        "modelPolicy": "market-offset-ridge20-v1",
+        "paperPolicy": "lab-flat-paper-v1",
+        "sourceBoard": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2027-01-01",
+        "minimumExpectedReturn": null,
+        "selectionPolicy": "all-usable-paper-v1",
+        "refereeAttribution": "Crew and games-worked associations; individual caller unavailable."
+      },
+      "research": {
+        "selectionPolicy": "all-usable-paper-v1",
+        "modelPath": "data/lab-research-models/f099ab7030456e1dd01f44b736e2144b8876819f1218d7407d96509ba1b71e32.json",
+        "fittedAt": "2027-01-01T12:25:49.854Z",
+        "trainingGames": 1427,
+        "probability": null,
+        "marketProbability": 0.5101214574898786,
+        "expectedReturn": null,
+        "paperUnits": 0,
+        "crewAssignmentId": null,
+        "crewObservedAt": null,
+        "crew": [],
+        "refereePointsEquivalent": null,
+        "refereeBaselineProbability": 0.5117089887392594
+      },
+      "participants": {
+        "away": {
+          "espnId": "2181",
+          "modelId": "drake-bulldogs",
+          "name": "Drake Bulldogs"
+        },
+        "home": {
+          "espnId": "93",
+          "modelId": "murray-st-racers",
+          "name": "Murray State Racers"
+        }
+      }
+    },
+    {
+      "id": "2026-27_shooting-paper-v6_401924033_v3",
+      "season": "2026-27",
+      "methodId": "shooting-paper-v6",
+      "gameId": "401924033",
+      "gameDate": "2027-01-01",
+      "startsAt": "2027-01-01T21:00:00Z",
+      "recordedAt": "2027-01-01T20:12:44.763Z",
+      "version": 3,
+      "revision": "c45755d60d09d96f7a1b80ad354df8a2b7cf005d",
+      "awayTeam": "Presbyterian Blue Hose",
+      "homeTeam": "Radford Highlanders",
+      "sportsbook": "draftkings",
+      "line": null,
+      "overPrice": null,
+      "underPrice": null,
+      "total": 69.75623399194474,
+      "baselineTotal": 70.0429619933117,
+      "simpleTotal": 66.85807334296689,
+      "paceTotal": 74.1034749654115,
+      "side": null,
+      "signalStrength": null,
+      "status": "data_gap",
+      "reason": "A fresh verified DraftKings line and both valid side prices are required.",
+      "bonusMinutes": null,
+      "bonusBaselineMinutes": null,
+      "inputs": {
+        "modelPolicy": "isolated-half-features-v1",
+        "selectionPolicy": "component-paper-v1",
+        "modelPath": "data/lab-feature-models/f3639b6c10d5ecdc3a341f747faadd6590aa7269cd27c61704a6cd0330ecc3ba.json",
+        "baselineFeatureCapturedAt": "2027-01-01T12:25:34.608Z",
+        "statsRetrievedAt": "2027-01-01T12:25:07.830162Z",
+        "entryQuoteCapturedAt": null,
+        "quoteCapturedAt": null,
+        "marketCheckedAt": "2027-01-01T20:12:18.157701Z",
+        "sourceBoard": null,
+        "historyAsOf": "2027-01-01T12:25:49.854Z",
+        "opponentPriorHalves": 4,
+        "shootingPriorAttempts": 50,
+        "scoringWeight": 0.6,
+        "pointCap": 3,
+        "interpretation": "Regress observed three-point conversion toward the earlier league rate while retaining attempt volume; pace/efficiency branch unchanged."
+      },
+      "feature": {
+        "policy": "isolated-half-features-v1",
+        "selectionPolicy": "component-paper-v1",
+        "modelPath": "data/lab-feature-models/f3639b6c10d5ecdc3a341f747faadd6590aa7269cd27c61704a6cd0330ecc3ba.json",
+        "fittedAt": "2027-01-01T12:25:49.854Z",
+        "trainingGames": 2328,
+        "expectedPossessions": 35.17361107802263,
+        "unboundedAdjustment": -0.28672800136697185,
+        "adjustment": -0.28672800136697185,
+        "paperUnits": 0,
+        "away": {
+          "espnId": "2506",
+          "games": 12,
+          "currentWeight": 0.6521739130434783,
+          "deltaRate": -0.01454665935294916,
+          "weightedPoints": -0.20021421074287074
+        },
+        "home": {
+          "espnId": "2515",
+          "games": 13,
+          "currentWeight": 0.6666666666666666,
+          "deltaRate": -0.006149055213025679,
+          "weightedPoints": -0.08651379062410113
+        }
+      },
+      "participants": {
+        "away": {
+          "espnId": "2506",
+          "modelId": "presbyterian-blue-hose",
+          "name": "Presbyterian Blue Hose"
+        },
+        "home": {
+          "espnId": "2515",
+          "modelId": "radford-highlanders",
+          "name": "Radford Highlanders"
+        }
+      }
+    },
+    {
+      "id": "2026-27_shooting-paper-v6_401929294_v3",
+      "season": "2026-27",
+      "methodId": "shooting-paper-v6",
+      "gameId": "401929294",
+      "gameDate": "2027-01-01",
+      "startsAt": "2027-01-01T21:00:00Z",
+      "recordedAt": "2027-01-01T20:12:44.763Z",
+      "version": 3,
+      "revision": "c45755d60d09d96f7a1b80ad354df8a2b7cf005d",
+      "awayTeam": "Westminster (UT) Griffins",
+      "homeTeam": "Utah State Aggies",
+      "sportsbook": "draftkings",
+      "line": null,
+      "overPrice": null,
+      "underPrice": null,
+      "total": null,
+      "baselineTotal": null,
+      "simpleTotal": null,
+      "paceTotal": null,
+      "side": null,
+      "signalStrength": null,
+      "status": "data_gap",
+      "reason": "A frozen pregame core projection is required.",
+      "bonusMinutes": null,
+      "bonusBaselineMinutes": null,
+      "inputs": {
+        "modelPolicy": "isolated-half-features-v1",
+        "selectionPolicy": "component-paper-v1",
+        "modelPath": "data/lab-feature-models/f3639b6c10d5ecdc3a341f747faadd6590aa7269cd27c61704a6cd0330ecc3ba.json",
+        "baselineFeatureCapturedAt": null,
+        "statsRetrievedAt": null,
+        "entryQuoteCapturedAt": null,
+        "quoteCapturedAt": null,
+        "marketCheckedAt": "2027-01-01T20:12:18.157701Z",
+        "sourceBoard": null,
+        "historyAsOf": "2027-01-01T12:25:49.854Z",
+        "opponentPriorHalves": 4,
+        "shootingPriorAttempts": 50,
+        "scoringWeight": 0.6,
+        "pointCap": 3,
+        "interpretation": "Regress observed three-point conversion toward the earlier league rate while retaining attempt volume; pace/efficiency branch unchanged."
+      },
+      "participants": {
+        "away": {
+          "espnId": "224",
+          "modelId": null,
+          "name": "Westminster (UT) Griffins"
+        },
+        "home": {
+          "espnId": "328",
+          "modelId": "utah-st-aggies",
+          "name": "Utah State Aggies"
+        }
+      }
+    },
+    {
+      "id": "2026-27_shooting-paper-v6_401922527_v3",
+      "season": "2026-27",
+      "methodId": "shooting-paper-v6",
+      "gameId": "401922527",
+      "gameDate": "2027-01-01",
+      "startsAt": "2027-01-01T22:00:00Z",
+      "recordedAt": "2027-01-01T20:12:44.763Z",
+      "version": 3,
+      "revision": "c45755d60d09d96f7a1b80ad354df8a2b7cf005d",
+      "awayTeam": "UIC Flames",
+      "homeTeam": "Belmont Bruins",
+      "sportsbook": "draftkings",
+      "line": null,
+      "overPrice": null,
+      "underPrice": null,
+      "total": 69.69268176670715,
+      "baselineTotal": 69.75198338173163,
+      "simpleTotal": 68.44076850146305,
+      "paceTotal": 71.5705516645733,
+      "side": null,
+      "signalStrength": null,
+      "status": "data_gap",
+      "reason": "A fresh verified DraftKings line and both valid side prices are required.",
+      "bonusMinutes": null,
+      "bonusBaselineMinutes": null,
+      "inputs": {
+        "modelPolicy": "isolated-half-features-v1",
+        "selectionPolicy": "component-paper-v1",
+        "modelPath": "data/lab-feature-models/f3639b6c10d5ecdc3a341f747faadd6590aa7269cd27c61704a6cd0330ecc3ba.json",
+        "baselineFeatureCapturedAt": "2027-01-01T12:25:34.608Z",
+        "statsRetrievedAt": "2027-01-01T12:25:07.830162Z",
+        "entryQuoteCapturedAt": null,
+        "quoteCapturedAt": null,
+        "marketCheckedAt": "2027-01-01T20:12:18.157701Z",
+        "sourceBoard": null,
+        "historyAsOf": "2027-01-01T12:25:49.854Z",
+        "opponentPriorHalves": 4,
+        "shootingPriorAttempts": 50,
+        "scoringWeight": 0.6,
+        "pointCap": 3,
+        "interpretation": "Regress observed three-point conversion toward the earlier league rate while retaining attempt volume; pace/efficiency branch unchanged."
+      },
+      "feature": {
+        "policy": "isolated-half-features-v1",
+        "selectionPolicy": "component-paper-v1",
+        "modelPath": "data/lab-feature-models/f3639b6c10d5ecdc3a341f747faadd6590aa7269cd27c61704a6cd0330ecc3ba.json",
+        "fittedAt": "2027-01-01T12:25:49.854Z",
+        "trainingGames": 2328,
+        "expectedPossessions": 34.48847051816558,
+        "unboundedAdjustment": -0.05930161502448276,
+        "adjustment": -0.05930161502448276,
+        "paperUnits": 0,
+        "away": {
+          "espnId": "82",
+          "games": 13,
+          "currentWeight": 0.6521739130434783,
+          "deltaRate": -0.003773462015284038,
+          "weightedPoints": -0.05092471309521178
+        },
+        "home": {
+          "espnId": "2057",
+          "games": 13,
+          "currentWeight": 0.6521739130434783,
+          "deltaRate": -0.0006207186906829279,
+          "weightedPoints": -0.008376901929270977
+        }
+      },
+      "participants": {
+        "away": {
+          "espnId": "82",
+          "modelId": "illinois-chicago-flames",
+          "name": "UIC Flames"
+        },
+        "home": {
+          "espnId": "2057",
+          "modelId": "belmont-bruins",
+          "name": "Belmont Bruins"
+        }
+      }
+    },
+    {
+      "id": "2026-27_shooting-paper-v6_401924031_v3",
+      "season": "2026-27",
+      "methodId": "shooting-paper-v6",
+      "gameId": "401924031",
+      "gameDate": "2027-01-01",
+      "startsAt": "2027-01-01T22:00:00Z",
+      "recordedAt": "2027-01-01T20:12:44.763Z",
+      "version": 3,
+      "revision": "c45755d60d09d96f7a1b80ad354df8a2b7cf005d",
+      "awayTeam": "Charleston Southern Buccaneers",
+      "homeTeam": "Longwood Lancers",
+      "sportsbook": "draftkings",
+      "line": null,
+      "overPrice": null,
+      "underPrice": null,
+      "total": 74.43974798572835,
+      "baselineTotal": 74.54015783002879,
+      "simpleTotal": 72.23727126406547,
+      "paceTotal": 77.74346306822265,
+      "side": null,
+      "signalStrength": null,
+      "status": "data_gap",
+      "reason": "A fresh verified DraftKings line and both valid side prices are required.",
+      "bonusMinutes": null,
+      "bonusBaselineMinutes": null,
+      "inputs": {
+        "modelPolicy": "isolated-half-features-v1",
+        "selectionPolicy": "component-paper-v1",
+        "modelPath": "data/lab-feature-models/f3639b6c10d5ecdc3a341f747faadd6590aa7269cd27c61704a6cd0330ecc3ba.json",
+        "baselineFeatureCapturedAt": "2027-01-01T12:25:34.608Z",
+        "statsRetrievedAt": "2027-01-01T12:25:07.830162Z",
+        "entryQuoteCapturedAt": null,
+        "quoteCapturedAt": null,
+        "marketCheckedAt": "2027-01-01T20:12:18.157701Z",
+        "sourceBoard": null,
+        "historyAsOf": "2027-01-01T12:25:49.854Z",
+        "opponentPriorHalves": 4,
+        "shootingPriorAttempts": 50,
+        "scoringWeight": 0.6,
+        "pointCap": 3,
+        "interpretation": "Regress observed three-point conversion toward the earlier league rate while retaining attempt volume; pace/efficiency branch unchanged."
+      },
+      "feature": {
+        "policy": "isolated-half-features-v1",
+        "selectionPolicy": "component-paper-v1",
+        "modelPath": "data/lab-feature-models/f3639b6c10d5ecdc3a341f747faadd6590aa7269cd27c61704a6cd0330ecc3ba.json",
+        "fittedAt": "2027-01-01T12:25:49.854Z",
+        "trainingGames": 2328,
+        "expectedPossessions": 36.83436757990867,
+        "unboundedAdjustment": -0.10040984430044693,
+        "adjustment": -0.10040984430044693,
+        "paperUnits": 0,
+        "away": {
+          "espnId": "2127",
+          "games": 13,
+          "currentWeight": 0.6666666666666666,
+          "deltaRate": -0.0008302705766054832,
+          "weightedPoints": -0.012232996643787636
+        },
+        "home": {
+          "espnId": "2344",
+          "games": 13,
+          "currentWeight": 0.6666666666666666,
+          "deltaRate": -0.005984685868799565,
+          "weightedPoints": -0.0881768476566593
+        }
+      },
+      "participants": {
+        "away": {
+          "espnId": "2127",
+          "modelId": "charleston-southern-buccaneers",
+          "name": "Charleston Southern Buccaneers"
+        },
+        "home": {
+          "espnId": "2344",
+          "modelId": "longwood-lancers",
+          "name": "Longwood Lancers"
+        }
+      }
+    },
+    {
+      "id": "2026-27_shooting-paper-v6_401924768_v3",
+      "season": "2026-27",
+      "methodId": "shooting-paper-v6",
+      "gameId": "401924768",
+      "gameDate": "2027-01-01",
+      "startsAt": "2027-01-02T00:00:00Z",
+      "recordedAt": "2027-01-01T20:12:44.763Z",
+      "version": 3,
+      "revision": "c45755d60d09d96f7a1b80ad354df8a2b7cf005d",
+      "awayTeam": "Fairfield Stags",
+      "homeTeam": "Rider Broncs",
+      "sportsbook": "draftkings",
+      "line": null,
+      "overPrice": null,
+      "underPrice": null,
+      "total": 65.46701531019039,
+      "baselineTotal": 65.29475855232681,
+      "simpleTotal": 61.77759023778424,
+      "paceTotal": 71.00115291879959,
+      "side": null,
+      "signalStrength": null,
+      "status": "data_gap",
+      "reason": "A fresh verified DraftKings line and both valid side prices are required.",
+      "bonusMinutes": null,
+      "bonusBaselineMinutes": null,
+      "inputs": {
+        "modelPolicy": "isolated-half-features-v1",
+        "selectionPolicy": "component-paper-v1",
+        "modelPath": "data/lab-feature-models/f3639b6c10d5ecdc3a341f747faadd6590aa7269cd27c61704a6cd0330ecc3ba.json",
+        "baselineFeatureCapturedAt": "2027-01-01T12:25:34.608Z",
+        "statsRetrievedAt": "2027-01-01T12:25:07.830162Z",
+        "entryQuoteCapturedAt": null,
+        "quoteCapturedAt": null,
+        "marketCheckedAt": "2027-01-01T20:12:18.157701Z",
+        "sourceBoard": null,
+        "historyAsOf": "2027-01-01T12:25:49.854Z",
+        "opponentPriorHalves": 4,
+        "shootingPriorAttempts": 50,
+        "scoringWeight": 0.6,
+        "pointCap": 3,
+        "interpretation": "Regress observed three-point conversion toward the earlier league rate while retaining attempt volume; pace/efficiency branch unchanged."
+      },
+      "feature": {
+        "policy": "isolated-half-features-v1",
+        "selectionPolicy": "component-paper-v1",
+        "modelPath": "data/lab-feature-models/f3639b6c10d5ecdc3a341f747faadd6590aa7269cd27c61704a6cd0330ecc3ba.json",
+        "fittedAt": "2027-01-01T12:25:49.854Z",
+        "trainingGames": 2328,
+        "expectedPossessions": 34.55567372353674,
+        "unboundedAdjustment": 0.17225675786357342,
+        "adjustment": 0.17225675786357342,
+        "paperUnits": 0,
+        "away": {
+          "espnId": "2217",
+          "games": 13,
+          "currentWeight": 0.6363636363636364,
+          "deltaRate": 0.01056524909544228,
+          "weightedPoints": 0.13939773293727084
+        },
+        "home": {
+          "espnId": "2520",
+          "games": 13,
+          "currentWeight": 0.6363636363636364,
+          "deltaRate": 0.0024904550171985776,
+          "weightedPoints": 0.03285902492630257
+        }
+      },
+      "participants": {
+        "away": {
+          "espnId": "2217",
+          "modelId": "fairfield-stags",
+          "name": "Fairfield Stags"
+        },
+        "home": {
+          "espnId": "2520",
+          "modelId": "rider-broncs",
+          "name": "Rider Broncs"
+        }
+      }
     }
   ],
-  "results": [],
-  "halves": []
+  "results": [
+    {
+      "id": "2026-27:401920284_result1",
+      "season": "2026-27",
+      "gameId": "401920284",
+      "observedAt": "2027-01-01T20:12:31.288Z",
+      "sourceCapturedAt": "2027-01-01T20:12:17.616768Z",
+      "startsAt": "2027-01-01T19:00:00Z",
+      "awayPoints": 28,
+      "homePoints": 33,
+      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard?dates=20270101&groups=50&limit=1000",
+      "participants": {
+        "away": {
+          "espnId": "2099",
+          "modelId": "canisius-golden-griffins",
+          "name": "Canisius Golden Griffins"
+        },
+        "home": {
+          "espnId": "2368",
+          "modelId": "marist-red-foxes",
+          "name": "Marist Red Foxes"
+        }
+      },
+      "context": {
+        "neutralSite": false,
+        "conferenceGame": true,
+        "matchupType": "conference_regular",
+        "eventLabel": null,
+        "venueId": "1934",
+        "venueKey": "id:1934",
+        "venueName": "McCann Arena",
+        "city": "Poughkeepsie",
+        "state": "NY"
+      }
+    },
+    {
+      "id": "2026-27:401924032_result1",
+      "season": "2026-27",
+      "gameId": "401924032",
+      "observedAt": "2027-01-01T20:12:31.288Z",
+      "sourceCapturedAt": "2027-01-01T20:12:17.616768Z",
+      "startsAt": "2027-01-01T19:00:00Z",
+      "awayPoints": 42,
+      "homePoints": 44,
+      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard?dates=20270101&groups=50&limit=1000",
+      "participants": {
+        "away": {
+          "espnId": "2241",
+          "modelId": "gardner-webb-runnin-bulldogs",
+          "name": "Gardner-Webb Runnin' Bulldogs"
+        },
+        "home": {
+          "espnId": "2737",
+          "modelId": "winthrop-eagles",
+          "name": "Winthrop Eagles"
+        }
+      },
+      "context": {
+        "neutralSite": false,
+        "conferenceGame": true,
+        "matchupType": "conference_regular",
+        "eventLabel": null,
+        "venueId": "1922",
+        "venueKey": "id:1922",
+        "venueName": "Winthrop Coliseum",
+        "city": "Rock Hill",
+        "state": "SC"
+      }
+    },
+    {
+      "id": "2026-27:401924034_result1",
+      "season": "2026-27",
+      "gameId": "401924034",
+      "observedAt": "2027-01-01T20:12:31.288Z",
+      "sourceCapturedAt": "2027-01-01T20:12:17.616768Z",
+      "startsAt": "2027-01-01T19:00:00Z",
+      "awayPoints": 31,
+      "homePoints": 39,
+      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard?dates=20270101&groups=50&limit=1000",
+      "participants": {
+        "away": {
+          "espnId": "2427",
+          "modelId": "unc-asheville-bulldogs",
+          "name": "UNC Asheville Bulldogs"
+        },
+        "home": {
+          "espnId": "2908",
+          "modelId": "south-carolina-upstate-spartans",
+          "name": "South Carolina Upstate Spartans"
+        }
+      },
+      "context": {
+        "neutralSite": false,
+        "conferenceGame": true,
+        "matchupType": "conference_regular",
+        "eventLabel": null,
+        "venueId": "2070",
+        "venueKey": "id:2070",
+        "venueName": "G.B. Hodge Center",
+        "city": "Spartanburg",
+        "state": "SC"
+      }
+    },
+    {
+      "id": "2026-27:401924783_result1",
+      "season": "2026-27",
+      "gameId": "401924783",
+      "observedAt": "2027-01-01T20:12:31.288Z",
+      "sourceCapturedAt": "2027-01-01T20:12:17.616768Z",
+      "startsAt": "2027-01-01T19:00:00Z",
+      "awayPoints": 37,
+      "homePoints": 28,
+      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard?dates=20270101&groups=50&limit=1000",
+      "participants": {
+        "away": {
+          "espnId": "2771",
+          "modelId": "merrimack-warriors",
+          "name": "Merrimack Warriors"
+        },
+        "home": {
+          "espnId": "2363",
+          "modelId": "manhattan-jaspers",
+          "name": "Manhattan Jaspers"
+        }
+      },
+      "context": {
+        "neutralSite": false,
+        "conferenceGame": true,
+        "matchupType": "conference_regular",
+        "eventLabel": null,
+        "venueId": "2062",
+        "venueKey": "id:2062",
+        "venueName": "Draddy Gymnasium",
+        "city": "Riverdale",
+        "state": "NY"
+      }
+    },
+    {
+      "id": "2026-27:401924849_result1",
+      "season": "2026-27",
+      "gameId": "401924849",
+      "observedAt": "2027-01-01T20:12:31.288Z",
+      "sourceCapturedAt": "2027-01-01T20:12:17.616768Z",
+      "startsAt": "2027-01-01T19:00:00Z",
+      "awayPoints": 28,
+      "homePoints": 41,
+      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard?dates=20270101&groups=50&limit=1000",
+      "participants": {
+        "away": {
+          "espnId": "315",
+          "modelId": "niagara-purple-eagles",
+          "name": "Niagara Purple Eagles"
+        },
+        "home": {
+          "espnId": "2529",
+          "modelId": "sacred-heart-pioneers",
+          "name": "Sacred Heart Pioneers"
+        }
+      },
+      "context": {
+        "neutralSite": false,
+        "conferenceGame": true,
+        "matchupType": "conference_regular",
+        "eventLabel": null,
+        "venueId": "1916",
+        "venueKey": "id:1916",
+        "venueName": "William H. Pitt Center",
+        "city": "Fairfield",
+        "state": "CT"
+      }
+    },
+    {
+      "id": "2026-27:401924865_result1",
+      "season": "2026-27",
+      "gameId": "401924865",
+      "observedAt": "2027-01-01T20:12:31.288Z",
+      "sourceCapturedAt": "2027-01-01T20:12:17.616768Z",
+      "startsAt": "2027-01-01T19:00:00Z",
+      "awayPoints": 29,
+      "homePoints": 33,
+      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard?dates=20270101&groups=50&limit=1000",
+      "participants": {
+        "away": {
+          "espnId": "2612",
+          "modelId": "saint-peters-peacocks",
+          "name": "Saint Peter's Peacocks"
+        },
+        "home": {
+          "espnId": "2514",
+          "modelId": "quinnipiac-bobcats",
+          "name": "Quinnipiac Bobcats"
+        }
+      },
+      "context": {
+        "neutralSite": false,
+        "conferenceGame": true,
+        "matchupType": "conference_regular",
+        "eventLabel": null,
+        "venueId": "1907",
+        "venueKey": "id:1907",
+        "venueName": "M&T Bank Arena",
+        "city": "Hamden",
+        "state": "CT"
+      }
+    }
+  ],
+  "halves": [
+    {
+      "id": "401920284_db4fb43db79d1ff018d41604850dac89bc17ed24dae7165195f250567bbb30fb",
+      "gameId": "401920284",
+      "season": "2026-27",
+      "startsAt": "2027-01-01T19:00:00Z",
+      "observedAt": "2027-01-01T20:12:22.154625Z",
+      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401920284",
+      "sourceSha256": "1687e8615aab8139bfeaf90a381d9d23a1a1150a99ace3a5d6330848a4312114",
+      "bothD1": true,
+      "teams": [
+        {
+          "espnId": "2099",
+          "points": 28,
+          "fouls": 6,
+          "bonusMinutes": 0,
+          "fga": 31,
+          "fta": 1,
+          "freeThrowsMade": 0,
+          "threeMade": 4,
+          "threeAttempted": 14,
+          "turnovers": 3,
+          "offensiveRebounds": 2
+        },
+        {
+          "espnId": "2368",
+          "points": 33,
+          "fouls": 4,
+          "bonusMinutes": 0,
+          "fga": 30,
+          "fta": 2,
+          "freeThrowsMade": 2,
+          "threeMade": 7,
+          "threeAttempted": 17,
+          "turnovers": 5,
+          "offensiveRebounds": 5
+        }
+      ]
+    },
+    {
+      "id": "401924032_8a8305f027a1fa55bdb64fc85d59a19a25a6f6aaa416659efb848a1ffe75ff41",
+      "gameId": "401924032",
+      "season": "2026-27",
+      "startsAt": "2027-01-01T19:00:00Z",
+      "observedAt": "2027-01-01T20:12:22.154625Z",
+      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401924032",
+      "sourceSha256": "f14b2f723836ec214141611494da491ebf8702dff2a4a6ea3479c209a7a1e714",
+      "bothD1": true,
+      "teams": [
+        {
+          "espnId": "2241",
+          "points": 42,
+          "fouls": 9,
+          "bonusMinutes": 9.35,
+          "fga": 33,
+          "fta": 12,
+          "freeThrowsMade": 9,
+          "threeMade": 5,
+          "threeAttempted": 17,
+          "turnovers": 4,
+          "offensiveRebounds": 7
+        },
+        {
+          "espnId": "2737",
+          "points": 44,
+          "fouls": 10,
+          "bonusMinutes": 4.883333333333334,
+          "fga": 30,
+          "fta": 15,
+          "freeThrowsMade": 13,
+          "threeMade": 3,
+          "threeAttempted": 10,
+          "turnovers": 7,
+          "offensiveRebounds": 7
+        }
+      ]
+    },
+    {
+      "id": "401924034_964aa0045fd29af2c561880d1b6b4764e15c77d4664d2fee3a77a7e2f4aa9be7",
+      "gameId": "401924034",
+      "season": "2026-27",
+      "startsAt": "2027-01-01T19:00:00Z",
+      "observedAt": "2027-01-01T20:12:22.154625Z",
+      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401924034",
+      "sourceSha256": "6d03480e7f9d8e7bbee50fa03a75b31064615b503e8a63642a393264576a12e8",
+      "bothD1": true,
+      "teams": [
+        {
+          "espnId": "2427",
+          "points": 31,
+          "fouls": 3,
+          "bonusMinutes": 0,
+          "fga": 29,
+          "fta": 7,
+          "freeThrowsMade": 6,
+          "threeMade": 5,
+          "threeAttempted": 15,
+          "turnovers": 5,
+          "offensiveRebounds": 6
+        },
+        {
+          "espnId": "2908",
+          "points": 39,
+          "fouls": 5,
+          "bonusMinutes": 0,
+          "fga": 29,
+          "fta": 4,
+          "freeThrowsMade": 2,
+          "threeMade": 5,
+          "threeAttempted": 14,
+          "turnovers": 4,
+          "offensiveRebounds": 4
+        }
+      ]
+    },
+    {
+      "id": "401924783_fe4d697e5be4d271f0f59da91dfc79adc8a81ba521a88ae9c2663f4a2ff83782",
+      "gameId": "401924783",
+      "season": "2026-27",
+      "startsAt": "2027-01-01T19:00:00Z",
+      "observedAt": "2027-01-01T20:12:22.154625Z",
+      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401924783",
+      "sourceSha256": "1b59103e5cf0e2110ce81df1d56eb08b3219bd2404b3b068bc94df9b65469716",
+      "bothD1": true,
+      "teams": [
+        {
+          "espnId": "2363",
+          "points": 28,
+          "fouls": 1,
+          "bonusMinutes": 0,
+          "fga": 38,
+          "fta": 4,
+          "freeThrowsMade": 3,
+          "threeMade": 5,
+          "threeAttempted": 14,
+          "turnovers": 5,
+          "offensiveRebounds": 16
+        },
+        {
+          "espnId": "2771",
+          "points": 37,
+          "fouls": 6,
+          "bonusMinutes": 0,
+          "fga": 24,
+          "fta": 0,
+          "freeThrowsMade": 0,
+          "threeMade": 9,
+          "threeAttempted": 15,
+          "turnovers": 7,
+          "offensiveRebounds": 1
+        }
+      ]
+    },
+    {
+      "id": "401924849_da9ce1d1decbdf96b076d8b0d86146e9cbf11fa3a7956f8e0a25d4c95057d451",
+      "gameId": "401924849",
+      "season": "2026-27",
+      "startsAt": "2027-01-01T19:00:00Z",
+      "observedAt": "2027-01-01T20:12:22.154625Z",
+      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401924849",
+      "sourceSha256": "1b8821194f9b1f81125ee2d94f9d584521d7e0888c946c140fa34845e9b6bda1",
+      "bothD1": true,
+      "teams": [
+        {
+          "espnId": "2529",
+          "points": 41,
+          "fouls": 9,
+          "bonusMinutes": 3.55,
+          "fga": 37,
+          "fta": 6,
+          "freeThrowsMade": 5,
+          "threeMade": 6,
+          "threeAttempted": 16,
+          "turnovers": 5,
+          "offensiveRebounds": 9
+        },
+        {
+          "espnId": "315",
+          "points": 28,
+          "fouls": 9,
+          "bonusMinutes": 4.5,
+          "fga": 29,
+          "fta": 11,
+          "freeThrowsMade": 9,
+          "threeMade": 3,
+          "threeAttempted": 15,
+          "turnovers": 6,
+          "offensiveRebounds": 5
+        }
+      ]
+    },
+    {
+      "id": "401924865_6fe0859e481c2ed8f41c8035f9986f50a1ec9cc382e2a8d6b19f4b70310ea613",
+      "gameId": "401924865",
+      "season": "2026-27",
+      "startsAt": "2027-01-01T19:00:00Z",
+      "observedAt": "2027-01-01T20:12:22.154625Z",
+      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401924865",
+      "sourceSha256": "b409d9bcd3771c8eb59038f1575806282b4159800a3445423bae2d603ac11cec",
+      "bothD1": true,
+      "teams": [
+        {
+          "espnId": "2514",
+          "points": 33,
+          "fouls": 8,
+          "bonusMinutes": 0,
+          "fga": 26,
+          "fta": 6,
+          "freeThrowsMade": 2,
+          "threeMade": 5,
+          "threeAttempted": 8,
+          "turnovers": 3,
+          "offensiveRebounds": 3
+        },
+        {
+          "espnId": "2612",
+          "points": 29,
+          "fouls": 6,
+          "bonusMinutes": 1.2666666666666666,
+          "fga": 41,
+          "fta": 7,
+          "freeThrowsMade": 6,
+          "threeMade": 3,
+          "threeAttempted": 15,
+          "turnovers": 4,
+          "offensiveRebounds": 15
+        }
+      ]
+    }
+  ]
 }

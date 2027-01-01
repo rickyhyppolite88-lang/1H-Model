@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-01T18:57:11.319Z",
+  "updatedAt": "2027-01-01T20:12:31.288Z",
   "entryPolicy": {
     "method": "last-pretip-v1",
     "startedAt": "2026-11-10T21:33:29.039Z",
@@ -2568,7 +2568,577 @@
           "name": "Murray State Racers"
         }
       }
+    },
+    {
+      "id": "2026-27_401922526_v3",
+      "season": "2026-27",
+      "gameId": "401922526",
+      "gameDate": "2027-01-01",
+      "version": 3,
+      "recordedAt": "2027-01-01T20:12:31.288Z",
+      "signalCalculatedAt": "2027-01-01T20:12:31.288Z",
+      "origin": "batch_capture",
+      "evidence": null,
+      "inputSnapshots": {
+        "prior": "data/input-snapshots/5d7d1cdd590b01d65ca838308bd098bc8be58fdb5d96faf922f4c44677d6d7de.json",
+        "current": "data/input-snapshots/f621da333542026587209db533247ce0014e47beba26e77ca02da5270709c1dc.json",
+        "currentMatchesFrozenInputs": false
+      },
+      "modelVersion": "season-bridge-v1",
+      "source": {
+        "repository": "https://github.com/rickyhyppolite88-lang/1H-Model",
+        "projectionCode": "https://github.com/rickyhyppolite88-lang/1H-Model/blob/c45755d60d09d96f7a1b80ad354df8a2b7cf005d/src/model/predictor.ts",
+        "batchCode": "https://github.com/rickyhyppolite88-lang/1H-Model/blob/c45755d60d09d96f7a1b80ad354df8a2b7cf005d/src/model/predictions.ts",
+        "revision": "c45755d60d09d96f7a1b80ad354df8a2b7cf005d"
+      },
+      "state": "pregame",
+      "sportsbook": "draftkings",
+      "basis": "latest",
+      "comparison": {
+        "line": 73.5,
+        "signedEdge": 1.5112642855553418,
+        "lean": "OVER"
+      },
+      "signal": {
+        "method": "model-signal-v1",
+        "score": 19,
+        "label": "Aligned",
+        "reason": "1.51-point gap; scoring and pace components agree. Research score, not a hit percentage.",
+        "fill": "#e7f3df"
+      },
+      "prediction": {
+        "gameId": "401922526",
+        "startsAt": "2027-01-01T21:00:00Z",
+        "awayTeam": "Drake Bulldogs",
+        "homeTeam": "Murray State Racers",
+        "awayConference": "Missouri Valley",
+        "homeConference": "Missouri Valley",
+        "awayRank": null,
+        "homeRank": null,
+        "rankingsKnown": true,
+        "status": "Scheduled",
+        "projectedFirstHalfTotal": 75.01126428555534,
+        "actualFirstHalfTotal": null,
+        "simpleTotal": 74.38656104824301,
+        "paceAdjustedTotal": 75.94831914152384,
+        "featureKind": "captured_pregame",
+        "featureCapturedAt": "2027-01-01T12:25:34.608Z",
+        "unavailableReason": null,
+        "marketCoverage": {
+          "checkedAt": "2027-01-01T20:12:18.157701Z",
+          "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2027-01-01",
+          "status": "matched",
+          "books": [
+            {
+              "sportsbook": "bet365",
+              "status": "available"
+            },
+            {
+              "sportsbook": "bet_rivers_co",
+              "status": "available"
+            },
+            {
+              "sportsbook": "betmgm",
+              "status": "available"
+            },
+            {
+              "sportsbook": "caesars",
+              "status": "available"
+            },
+            {
+              "sportsbook": "draftkings",
+              "status": "available"
+            },
+            {
+              "sportsbook": "fanatics",
+              "status": "available"
+            },
+            {
+              "sportsbook": "fanduel",
+              "status": "available"
+            },
+            {
+              "sportsbook": "hardrock",
+              "status": "available"
+            }
+          ]
+        },
+        "markets": [
+          {
+            "sportsbook": "bet365",
+            "openingLine": 73.5,
+            "latestLine": 73.5,
+            "capturedAt": "2027-01-01T20:12:18.157701Z",
+            "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2027-01-01",
+            "closingVerified": false
+          },
+          {
+            "sportsbook": "bet_rivers_co",
+            "openingLine": 73.5,
+            "latestLine": 73.5,
+            "capturedAt": "2027-01-01T20:12:18.157701Z",
+            "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2027-01-01",
+            "closingVerified": false
+          },
+          {
+            "sportsbook": "betmgm",
+            "openingLine": 73.5,
+            "latestLine": 73.5,
+            "capturedAt": "2027-01-01T20:12:18.157701Z",
+            "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2027-01-01",
+            "closingVerified": false
+          },
+          {
+            "sportsbook": "caesars",
+            "openingLine": 73.5,
+            "latestLine": 74,
+            "capturedAt": "2027-01-01T20:12:18.157701Z",
+            "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2027-01-01",
+            "closingVerified": false
+          },
+          {
+            "sportsbook": "draftkings",
+            "openingLine": 73.5,
+            "latestLine": 73.5,
+            "capturedAt": "2027-01-01T20:12:18.157701Z",
+            "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2027-01-01",
+            "closingVerified": false
+          },
+          {
+            "sportsbook": "fanatics",
+            "openingLine": 73.5,
+            "latestLine": 73.5,
+            "capturedAt": "2027-01-01T20:12:18.157701Z",
+            "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2027-01-01",
+            "closingVerified": false
+          },
+          {
+            "sportsbook": "fanduel",
+            "openingLine": 73.5,
+            "latestLine": 73.5,
+            "capturedAt": "2027-01-01T20:12:18.157701Z",
+            "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2027-01-01",
+            "closingVerified": false
+          },
+          {
+            "sportsbook": "hardrock",
+            "openingLine": 73.5,
+            "latestLine": 73.5,
+            "capturedAt": "2027-01-01T20:12:18.157701Z",
+            "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2027-01-01",
+            "closingVerified": false
+          }
+        ],
+        "signal": {
+          "method": "model-signal-v1",
+          "score": 19,
+          "label": "Aligned",
+          "reason": "1.51-point gap; scoring and pace components agree. Research score, not a hit percentage.",
+          "fill": "#e7f3df"
+        }
+      },
+      "features": {
+        "kind": "captured_pregame",
+        "capturedAt": "2027-01-01T12:25:34.608Z",
+        "priorAsOf": "2026-04-07",
+        "currentAsOf": "2027-01-01",
+        "modelVersion": "season-bridge-v1",
+        "statsRetrievedAt": "2027-01-01T12:25:07.830162Z",
+        "away": {
+          "id": "drake-bulldogs",
+          "name": "Drake",
+          "firstHalfPoints": 32.7537153067302,
+          "pace": 68.84737581893984,
+          "offensiveEfficiency": 1.0559887313877308,
+          "defensiveEfficiency": 1.05797438951757,
+          "currentWeight": 0.6521739130434783,
+          "currentGames": 15,
+          "priorAvailable": true,
+          "strengthOfSchedule": -2.4,
+          "notes": [
+            "Roster continuity is not measured; league regression reduces reliance on last year's roster."
+          ]
+        },
+        "home": {
+          "id": "murray-st-racers",
+          "name": "Murray St",
+          "firstHalfPoints": 41.6328457415128,
+          "pace": 74.96911494937463,
+          "offensiveEfficiency": 1.1530843835616438,
+          "defensiveEfficiency": 0.9576874329958307,
+          "currentWeight": 0.6521739130434783,
+          "currentGames": 15,
+          "priorAvailable": true,
+          "strengthOfSchedule": 2.2,
+          "notes": [
+            "Roster continuity is not measured; league regression reduces reliance on last year's roster."
+          ]
+        }
+      },
+      "quotes": [
+        {
+          "sportsbook": "bet365",
+          "opening": {
+            "total": 73.5,
+            "overPrice": -110,
+            "underPrice": -120
+          },
+          "latest": {
+            "total": 73.5,
+            "overPrice": -120,
+            "underPrice": -110
+          },
+          "openingCapturedAt": "2027-01-01T18:56:43.439539Z",
+          "latestCapturedAt": "2027-01-01T20:12:18.157701Z",
+          "closingVerified": false,
+          "quoteTimestamp": null,
+          "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2027-01-01"
+        },
+        {
+          "sportsbook": "bet_rivers_co",
+          "opening": {
+            "total": 73.5,
+            "overPrice": -112,
+            "underPrice": -124
+          },
+          "latest": {
+            "total": 73.5,
+            "overPrice": -121,
+            "underPrice": -114
+          },
+          "openingCapturedAt": "2027-01-01T18:56:43.439539Z",
+          "latestCapturedAt": "2027-01-01T20:12:18.157701Z",
+          "closingVerified": false,
+          "quoteTimestamp": null,
+          "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2027-01-01"
+        },
+        {
+          "sportsbook": "betmgm",
+          "opening": {
+            "total": 73.5,
+            "overPrice": -110,
+            "underPrice": -120
+          },
+          "latest": {
+            "total": 73.5,
+            "overPrice": -120,
+            "underPrice": -110
+          },
+          "openingCapturedAt": "2027-01-01T18:56:43.439539Z",
+          "latestCapturedAt": "2027-01-01T20:12:18.157701Z",
+          "closingVerified": false,
+          "quoteTimestamp": null,
+          "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2027-01-01"
+        },
+        {
+          "sportsbook": "caesars",
+          "opening": {
+            "total": 73.5,
+            "overPrice": -110,
+            "underPrice": -120
+          },
+          "latest": {
+            "total": 74,
+            "overPrice": -110,
+            "underPrice": -120
+          },
+          "openingCapturedAt": "2027-01-01T12:25:10.469252Z",
+          "latestCapturedAt": "2027-01-01T20:12:18.157701Z",
+          "closingVerified": false,
+          "quoteTimestamp": null,
+          "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2027-01-01"
+        },
+        {
+          "sportsbook": "draftkings",
+          "opening": {
+            "total": 73.5,
+            "overPrice": -110,
+            "underPrice": -120
+          },
+          "latest": {
+            "total": 73.5,
+            "overPrice": -120,
+            "underPrice": -110
+          },
+          "openingCapturedAt": "2027-01-01T12:25:10.469252Z",
+          "latestCapturedAt": "2027-01-01T20:12:18.157701Z",
+          "closingVerified": false,
+          "quoteTimestamp": null,
+          "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2027-01-01"
+        },
+        {
+          "sportsbook": "fanatics",
+          "opening": {
+            "total": 73.5,
+            "overPrice": 105,
+            "underPrice": -130
+          },
+          "latest": {
+            "total": 73.5,
+            "overPrice": -110,
+            "underPrice": -110
+          },
+          "openingCapturedAt": "2027-01-01T12:25:10.469252Z",
+          "latestCapturedAt": "2027-01-01T20:12:18.157701Z",
+          "closingVerified": false,
+          "quoteTimestamp": null,
+          "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2027-01-01"
+        },
+        {
+          "sportsbook": "fanduel",
+          "opening": {
+            "total": 73.5,
+            "overPrice": -111,
+            "underPrice": -115
+          },
+          "latest": {
+            "total": 73.5,
+            "overPrice": -120,
+            "underPrice": -106
+          },
+          "openingCapturedAt": "2027-01-01T12:25:10.469252Z",
+          "latestCapturedAt": "2027-01-01T20:12:18.157701Z",
+          "closingVerified": false,
+          "quoteTimestamp": null,
+          "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2027-01-01"
+        },
+        {
+          "sportsbook": "hardrock",
+          "opening": {
+            "total": 73.5,
+            "overPrice": -110,
+            "underPrice": -125
+          },
+          "latest": {
+            "total": 73.5,
+            "overPrice": -120,
+            "underPrice": -115
+          },
+          "openingCapturedAt": "2027-01-01T18:56:43.439539Z",
+          "latestCapturedAt": "2027-01-01T20:12:18.157701Z",
+          "closingVerified": false,
+          "quoteTimestamp": null,
+          "source": "https://www.sportsbookreview.com/betting-odds/ncaa-basketball/totals/1st-half/?date=2027-01-01"
+        }
+      ],
+      "participants": {
+        "away": {
+          "espnId": "2181",
+          "modelId": "drake-bulldogs",
+          "name": "Drake Bulldogs"
+        },
+        "home": {
+          "espnId": "93",
+          "modelId": "murray-st-racers",
+          "name": "Murray State Racers"
+        }
+      }
     }
   ],
-  "results": []
+  "results": [
+    {
+      "id": "2026-27:401920284_result1",
+      "season": "2026-27",
+      "gameId": "401920284",
+      "observedAt": "2027-01-01T20:12:31.288Z",
+      "sourceCapturedAt": "2027-01-01T20:12:17.616768Z",
+      "startsAt": "2027-01-01T19:00:00Z",
+      "awayPoints": 28,
+      "homePoints": 33,
+      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard?dates=20270101&groups=50&limit=1000",
+      "participants": {
+        "away": {
+          "espnId": "2099",
+          "modelId": "canisius-golden-griffins",
+          "name": "Canisius Golden Griffins"
+        },
+        "home": {
+          "espnId": "2368",
+          "modelId": "marist-red-foxes",
+          "name": "Marist Red Foxes"
+        }
+      },
+      "context": {
+        "neutralSite": false,
+        "conferenceGame": true,
+        "matchupType": "conference_regular",
+        "eventLabel": null,
+        "venueId": "1934",
+        "venueKey": "id:1934",
+        "venueName": "McCann Arena",
+        "city": "Poughkeepsie",
+        "state": "NY"
+      }
+    },
+    {
+      "id": "2026-27:401924032_result1",
+      "season": "2026-27",
+      "gameId": "401924032",
+      "observedAt": "2027-01-01T20:12:31.288Z",
+      "sourceCapturedAt": "2027-01-01T20:12:17.616768Z",
+      "startsAt": "2027-01-01T19:00:00Z",
+      "awayPoints": 42,
+      "homePoints": 44,
+      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard?dates=20270101&groups=50&limit=1000",
+      "participants": {
+        "away": {
+          "espnId": "2241",
+          "modelId": "gardner-webb-runnin-bulldogs",
+          "name": "Gardner-Webb Runnin' Bulldogs"
+        },
+        "home": {
+          "espnId": "2737",
+          "modelId": "winthrop-eagles",
+          "name": "Winthrop Eagles"
+        }
+      },
+      "context": {
+        "neutralSite": false,
+        "conferenceGame": true,
+        "matchupType": "conference_regular",
+        "eventLabel": null,
+        "venueId": "1922",
+        "venueKey": "id:1922",
+        "venueName": "Winthrop Coliseum",
+        "city": "Rock Hill",
+        "state": "SC"
+      }
+    },
+    {
+      "id": "2026-27:401924034_result1",
+      "season": "2026-27",
+      "gameId": "401924034",
+      "observedAt": "2027-01-01T20:12:31.288Z",
+      "sourceCapturedAt": "2027-01-01T20:12:17.616768Z",
+      "startsAt": "2027-01-01T19:00:00Z",
+      "awayPoints": 31,
+      "homePoints": 39,
+      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard?dates=20270101&groups=50&limit=1000",
+      "participants": {
+        "away": {
+          "espnId": "2427",
+          "modelId": "unc-asheville-bulldogs",
+          "name": "UNC Asheville Bulldogs"
+        },
+        "home": {
+          "espnId": "2908",
+          "modelId": "south-carolina-upstate-spartans",
+          "name": "South Carolina Upstate Spartans"
+        }
+      },
+      "context": {
+        "neutralSite": false,
+        "conferenceGame": true,
+        "matchupType": "conference_regular",
+        "eventLabel": null,
+        "venueId": "2070",
+        "venueKey": "id:2070",
+        "venueName": "G.B. Hodge Center",
+        "city": "Spartanburg",
+        "state": "SC"
+      }
+    },
+    {
+      "id": "2026-27:401924783_result1",
+      "season": "2026-27",
+      "gameId": "401924783",
+      "observedAt": "2027-01-01T20:12:31.288Z",
+      "sourceCapturedAt": "2027-01-01T20:12:17.616768Z",
+      "startsAt": "2027-01-01T19:00:00Z",
+      "awayPoints": 37,
+      "homePoints": 28,
+      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard?dates=20270101&groups=50&limit=1000",
+      "participants": {
+        "away": {
+          "espnId": "2771",
+          "modelId": "merrimack-warriors",
+          "name": "Merrimack Warriors"
+        },
+        "home": {
+          "espnId": "2363",
+          "modelId": "manhattan-jaspers",
+          "name": "Manhattan Jaspers"
+        }
+      },
+      "context": {
+        "neutralSite": false,
+        "conferenceGame": true,
+        "matchupType": "conference_regular",
+        "eventLabel": null,
+        "venueId": "2062",
+        "venueKey": "id:2062",
+        "venueName": "Draddy Gymnasium",
+        "city": "Riverdale",
+        "state": "NY"
+      }
+    },
+    {
+      "id": "2026-27:401924849_result1",
+      "season": "2026-27",
+      "gameId": "401924849",
+      "observedAt": "2027-01-01T20:12:31.288Z",
+      "sourceCapturedAt": "2027-01-01T20:12:17.616768Z",
+      "startsAt": "2027-01-01T19:00:00Z",
+      "awayPoints": 28,
+      "homePoints": 41,
+      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard?dates=20270101&groups=50&limit=1000",
+      "participants": {
+        "away": {
+          "espnId": "315",
+          "modelId": "niagara-purple-eagles",
+          "name": "Niagara Purple Eagles"
+        },
+        "home": {
+          "espnId": "2529",
+          "modelId": "sacred-heart-pioneers",
+          "name": "Sacred Heart Pioneers"
+        }
+      },
+      "context": {
+        "neutralSite": false,
+        "conferenceGame": true,
+        "matchupType": "conference_regular",
+        "eventLabel": null,
+        "venueId": "1916",
+        "venueKey": "id:1916",
+        "venueName": "William H. Pitt Center",
+        "city": "Fairfield",
+        "state": "CT"
+      }
+    },
+    {
+      "id": "2026-27:401924865_result1",
+      "season": "2026-27",
+      "gameId": "401924865",
+      "observedAt": "2027-01-01T20:12:31.288Z",
+      "sourceCapturedAt": "2027-01-01T20:12:17.616768Z",
+      "startsAt": "2027-01-01T19:00:00Z",
+      "awayPoints": 29,
+      "homePoints": 33,
+      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard?dates=20270101&groups=50&limit=1000",
+      "participants": {
+        "away": {
+          "espnId": "2612",
+          "modelId": "saint-peters-peacocks",
+          "name": "Saint Peter's Peacocks"
+        },
+        "home": {
+          "espnId": "2514",
+          "modelId": "quinnipiac-bobcats",
+          "name": "Quinnipiac Bobcats"
+        }
+      },
+      "context": {
+        "neutralSite": false,
+        "conferenceGame": true,
+        "matchupType": "conference_regular",
+        "eventLabel": null,
+        "venueId": "1907",
+        "venueKey": "id:1907",
+        "venueName": "M&T Bank Arena",
+        "city": "Hamden",
+        "state": "CT"
+      }
+    }
+  ]
 }
